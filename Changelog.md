@@ -4,15 +4,17 @@ Changelog starts at `2017-03-24 16:40 UTC+0100`
 ## Translation Progress
 | Language   | Progress |
 | :------------- | :--- |
-| Chinese        | 0%   |
-| Czech          | 5%   |
-| German         | 77%  |
-| Hungarian      | 0%   |
-| *Polish*       | 0%   |
-| Portuguese     | 98%  |
-| Russian        | 91%  |
-| Spanish        | 4%   |
-| *Turkish*      | 0%   |
+| Chinese        | 84%  |
+| Czech          | 29%  |
+| Dutch          | 00%  |
+| German         | 12%  |
+| Hungarian      | 00%  |
+| Italian        | 00%  |
+| Polish         | 00%  |
+| Portuguese     | 08%  |
+| Russian        | 63%  |
+| Spanish        | 100% |
+| Turkish        | 34%  |
 
 *Italic*  means 'no translator'
 
