@@ -33,14 +33,14 @@ Changelog starts at `2017-03-24 16:40 UTC+0100`
 * Added Level Requirements for Abilities
 
 
-## Update 0.0.1 2017-03-24 
+## [Update 0.0.1](https://github.com/OpenAngelArena/oaa/releases/tag/v0.0.1) 2017-03-24 
 `07a33e56577acdf503c608b4a5a966b5e4d3a403`
 ### Items
 * Buff Travel Boots
   * Increased GPM from `60 90 120 150 180` to `60 120 240 480 960`
 
 
-## Update 0.1.0 2017-03-27
+## [Update 0.1.0](https://github.com/OpenAngelArena/oaa/releases/tag/v0.1.0) 2017-03-27
 `b1ea9ff41c15c80b8ec50186aca7d4fa0e91a890`
 ### Items
 * Buffed Echo Sabre 
@@ -167,13 +167,13 @@ Changelog starts at `2017-03-24 16:40 UTC+0100`
 * Decreased Respawn Time when killed by Creeps from `25` to `10`
 
 
-## Hotfix 0.1.1 2017-03-27
+## [Hotfix 0.1.1](https://github.com/OpenAngelArena/oaa/releases/tag/v0.1.1) 2017-03-27
 `d664aa3b85f464b04ae5fe32a9b9c65fa645c6d9`
 ### Items
 * Fixed Greater Travel Boots not working
 
 
-## Update 0.2.0 2017-03-27
+## [Update 0.2.0](https://github.com/OpenAngelArena/oaa/releases/tag/v0.2.0) 2017-03-27
 `ac9347374cde1186dc45dc9f282f8de5f7be84a7`
 ### Items
 * Added Matyr's Mail
@@ -187,7 +187,7 @@ Changelog starts at `2017-03-24 16:40 UTC+0100`
   * Decreased Hard Camp XP from `40` to `30`
 
 
-## Update 0.3.0 2017-04-03
+## [Update 0.3.0](https://github.com/OpenAngelArena/oaa/releases/tag/v0.3.0) 2017-04-03
 `67397b7a2a648bdafecf645ebb9b6193183eb970`
 ### Creeps
 * Changed Creep XP
@@ -232,13 +232,13 @@ Changelog starts at `2017-03-24 16:40 UTC+0100`
 * Added Automatic Courier Spawning before Game Start
 
 
-## Hotfix 0.3.1 2017-04-04
+## [Hotfix 0.3.1](https://github.com/OpenAngelArena/oaa/releases/tag/v0.3.1) 2017-04-04
 `f40d9fe53d4b75903f68eece7a4a85d6e7e00c63`
 ### Duels
 * Fixed Major Bug in Duels
 
 
-## Update 0.4.0 2017-04-04
+## [Update 0.4.0](https://github.com/OpenAngelArena/oaa/releases/tag/v0.4.0) 2017-04-04
 `d064f0f294f395eb84f0e759fe4a6e178ac7078e`
 ### Items
 * Nerfed Assault Cuirass
@@ -287,12 +287,12 @@ Changelog starts at `2017-03-24 16:40 UTC+0100`
   * Reduced Damage from `1000` to `500-600`
 
 
-## Hotfix 0.4.1 2017-04-04
+## [Hotfix 0.4.1](https://github.com/OpenAngelArena/oaa/releases/tag/v0.4.1) 2017-04-04
 `c5240f33c3f78e8b7760efc2bf0d12e9a0eb0f73`
 ### Duels
 * Made Duels generally more stable
 
-## Hotfix 0.4.2 2017-04-04
+## [Hotfix 0.4.2](https://github.com/OpenAngelArena/oaa/releases/tag/v0.4.2) 2017-04-04
 `d4c5cbcd2948072592be1db4c90ae36c8ebf1d4a`
 ### Items
 * Custom Bottle is now known as Infinity Bottle
@@ -300,7 +300,7 @@ Changelog starts at `2017-03-24 16:40 UTC+0100`
   * Remove Infinity Bottle when reaching zero Charges
 
 
-## Update 0.5.0
+## [Update 0.5.0](https://github.com/OpenAngelArena/oaa/releases/tag/v0.5.0) 2017-04-07
 `622d721b54da759ae3d1cb5aaf668ef0fc5b9036`
 * Updated Translations
 
@@ -352,7 +352,7 @@ Changelog starts at `2017-03-24 16:40 UTC+0100`
 * Decreased ~Increased~ Loading Times
 
 
-## Update 0.5.1
+## [Update 0.5.1](https://github.com/OpenAngelArena/oaa/releases/tag/v0.5.1) 2017-04-08
 `587e82d5460e1dd2a13b5bf343c15a7b46dc0dca`
 * Updated Tooltips
 * Updated Translations
