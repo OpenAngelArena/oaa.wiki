@@ -1,0 +1,18 @@
+# List of Bosses in OAA
+
+## Tier 1
+
+## Tier 1.5
+* [Simple Boss 1](bosses/simple_boss_1)
+* [Simple Boss 2](bosses/simple_boss_2)
+* [Simple Boss 5](bosses/simple_boss_5)
+
+## Tier 2
+
+## Tier 3
+
+## Tier 4
+
+## Tier 5
+
+## Tier 6
