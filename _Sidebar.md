@@ -2,5 +2,3 @@
 * [Changelog](Changelog)
 * [Bosses](List-of-Bosses-in-OAA)
   * [Simple Boss 1](Bosses-Simple-Boss-1)
-  * [Simple Boss 2](Bosses-Simple-Boss-2)
-  * [Simple Boss 5](Bosses-Simple-Boss-5)
