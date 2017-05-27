@@ -1,4 +1,3 @@
-# OAA Changelog
 Changelog starts at `2017-03-24 16:40 UTC+0100`
 
 ## Translation Progress
