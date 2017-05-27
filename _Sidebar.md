@@ -1,5 +1,5 @@
 * [Home](https://github.com/OpenAngelArena/oaa/wiki)
-* [Changelog](changelog)
+* [Changelog](Changelog)
 * [Bosses](List-of-Bosses-in-OAA)
   * [Simple Boss 1](bosses/simple_boss_1)
   * [Simple Boss 2](bosses/simple_boss_2)
