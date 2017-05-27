@@ -1,0 +1,6 @@
+* [Home](/)
+* [Changelog](changelog)
+* [Bosses](List-of-Bosses-in-OAA)
+  * [Simple Boss 1](bosses/simple_boss_1)
+  * [Simple Boss 2](bosses/simple_boss_2)
+  * [Simple Boss 5](bosses/simple_boss_5)
