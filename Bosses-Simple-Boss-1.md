@@ -1,4 +1,3 @@
-# Simple Boss 1
 ## Stats
 Stat | Value
 -----|-----
