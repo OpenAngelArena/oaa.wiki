@@ -1,5 +1,3 @@
-# List of Bosses in OAA
-
 ## Tier 1
 
 ## Tier 1.5
