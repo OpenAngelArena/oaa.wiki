@@ -1,5 +1,5 @@
 ** Lore
-There is no established lore for the Twins yet.
+/There is no established lore for the Twins yet./
 
 ** Stats
 |Health|Armor|Magic Resistance|Damage|Tier|Notes|
