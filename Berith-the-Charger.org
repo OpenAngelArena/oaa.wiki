@@ -1,0 +1,7 @@
+** Lore
+ /Currently being reworked/
+
+** Stats
+|Health|Armor|Magic Resistance|Damage|Tier|Notes|
+|__|__|__|__|3|__|
+*Raging Charge*: Berith focuses his rage into a single devastating charge, dealing massive damage to anyone in the way. 
