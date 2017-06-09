@@ -8,7 +8,7 @@
 ## Tier 2
 * [The Twins](https://github.com/OpenAngelArena/oaa/wiki/The-Twins)
 ## Tier 3
-
+* [Berith the Charger](https://github.com/OpenAngelArena/oaa/wiki/Berith-the-Charger)
 ## Tier 4
 
 ## Tier 5
