@@ -2,8 +2,6 @@
 
 ## Tier 1.5
 * [Simple Boss 1](bosses/simple_boss_1)
-* [Simple Boss 2](bosses/simple_boss_2)
-* [Simple Boss 5](bosses/simple_boss_5)
 
 ## Tier 2
 * [The Twins](https://github.com/OpenAngelArena/oaa/wiki/The-Twins)
