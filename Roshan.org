@@ -1,0 +1,19 @@
+** Lore
+/To be determined./
+
+** Stats
+|Health|Armor|Magic Resistance|Damage|Tier|
+|5500|15|55%|65|1|
+*Spell Block*: Roshan will block one targeted spell every 15 seconds.  
+
+*Bash*: Roshan has a 15% chance to stun for 1.65 seconds on an attack dealing 50 bonus damage.  
+
+*Slam*: Roshan slams the ground, dealing 70 damage and slowing all nearby enemies by 50% for 2 seconds.  
+
+*Strength of the Immortal*: Every illusion attacking Roshan is instantly destroyed. Roshan has phased movement.  
+
+** Strategy
+The strategies used in Dota 2 to defeat Roshan are basically unchanged in Open Angel Arena.
+
+** Notes
+/All values taken from base game Roshan and may not be totally accurate./
