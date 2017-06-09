@@ -1,0 +1,10 @@
+** Lore
+/This is a temporary boss with no lore./
+
+** Stats
+|Health|Armor|Magic Resistance|Damage|Tier|Notes|
+|__|__|__|__|1.5|__|
+Has Juxtapose and Geostrike abilities.
+
+** Notes
+/Juxtapose ability does not work./
