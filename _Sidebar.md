@@ -3,3 +3,4 @@
 * [Bosses](List-of-Bosses-in-OAA)
   * [Simple Boss 1](Bosses-Simple-Boss-1)
   * [The Twins](https://github.com/OpenAngelArena/oaa/wiki/The-Twins)
+  * [Berith the Charger](https://github.com/OpenAngelArena/oaa/wiki/Berith-the-Charger)
