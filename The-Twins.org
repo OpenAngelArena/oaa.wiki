@@ -9,4 +9,4 @@
 ** Strategy
 Damage must be split evenly between both models or killing the boss becomes nearly impossible. If you are trying to solo the boss with a cleave effect simply walk up to the ranged model and alternate attacks between the ranged and melee models for best results. Groups will want to bunch up near the ranged model to make dividing damage easier.
 
-**Notes
+** Notes
