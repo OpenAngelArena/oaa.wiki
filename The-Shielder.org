@@ -1,0 +1,12 @@
+** Lore
+/There is no established lore for this boss yet./
+
+** Stats
+|Health|Armor|Magic Resistance|Damage|Tier|
+|__|__|__|__|2|
+*Shield*: This boss takes almost no damage from the front and sides, but its back is exposed.
+
+** Strategy
+One person should tank the boss while the others attack from behind.
+
+** Notes
