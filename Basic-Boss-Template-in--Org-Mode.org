@@ -1,0 +1,13 @@
+** Lore
+/Put lore here./
+
+** Stats
+|Health|Armor|Magic Resistance|Damage|Tier|
+|__|__|__|__|__|
+*Unique Mechanics*: /Put unique mechanics and abilities here./
+
+** Strategy
+/Put strategies on killing the boss here./
+
+** Notes
+/Put things that don't fit elsewhere here./
