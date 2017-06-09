@@ -2,8 +2,8 @@
 /There is no established lore for the Twins yet./
 
 ** Stats
-|Health|Armor|Magic Resistance|Damage|Tier|Notes|
-|__|__|__|__|2|__|
+|Health|Armor|Magic Resistance|Damage|Tier|
+|__|__|__|__|2|
 *Unique Mechanic*: The boss consists of two models, one melee and one ranged. The melee model will (hopefully?) seek out the furthest hero from the ranged hero so they will not be close together. Every 2 seconds the lower of the two’s health is changed to be the equal of the higher. This changes to every 1.5 seconds in phase 2 and every second in phase 3. /Values are from original boss submission and may have changed./
 
 ** Strategy
