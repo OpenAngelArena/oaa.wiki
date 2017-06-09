@@ -2,8 +2,8 @@
  /Currently being reworked/
 
 ** Stats
-|Health|Armor|Magic Resistance|Damage|Tier|Notes|
-|__|__|__|__|3|__|
+|Health|Armor|Magic Resistance|Damage|Tier|
+|__|__|__|__|3|
 *Raging Charge*: Berith focuses his rage into a single devastating charge, dealing massive damage to anyone in the way. If he strikes one of the pillars scattered around the arena he will be stunned and take more damage for a short time. As his health gets lower he charges more often.
 
 ** Strategy
