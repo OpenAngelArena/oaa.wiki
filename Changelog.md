@@ -1427,7 +1427,7 @@ Changelog starts at `2017-03-24 16:40 UTC+0100`
   * Simple Boss 2
   * Simple Boss 5
 
-  
+
 ## Update 0.34.0
 [`b8a4c62535b2ff12bdbf178e52611faf9eda27c9`](https://github.com/OpenAngelArena/oaa/releases/tag/v0.34.0)
 * Generated Translations
@@ -1447,6 +1447,171 @@ Changelog starts at `2017-03-24 16:40 UTC+0100`
 
 ### Map
 * Cleared out the Area near the new Camp
+
+## Update 3.9.1
+[`72351a04b77d54fa4b3aacadf44d1fa2a0503f10`](https://github.com/OpenAngelArena/oaa/releases/tag/v3.9.1)
+
+### Heroes
+
+#### Abaddon
+* Borrowed Time duration reduced from "4.0 5.0 6.0 7.0 8.0" to "3.0 4.0 5.0 6.0 7.0"
+  - Scepter duration reduced from "5.0 6.0 7.0 8.0 9.0" to "4.0 5.0 6.0 7.0 8.0"
+
+#### Ancient Apparition
+* Ice Blast kill threshold reduced from "10.0 11.0 12.0 13.0 15.0" to "8.0 9.0 10.0 11.0 12.0"
+
+#### Bristleback
+* Bristleback Quill Spray proc cooldown improved from "1" to "0.5"
+
+#### Chatterjee
+* Cleansing Shock move speed bonus increased from "30 40 50 60 70" to "40 50 60 70 80"
+* Electric Shield damage block rescaled from "50" to "10 20 30 40 50 60"
+* Energy Absorption
+  - Mana break increased from "8 10 12 14 16 20" to "16 24 32 40 48 56"
+  - Creep mana restore increased from "12 16 20 24 34 44" to "24 32 40 48 168 288"
+  - Hero mana restore increased from "36 48 60 72 102 132" to "72 96 120 144 204 264"
+
+#### Clinkz
+* Death Pact health gain cap reduced from "750 1050 1350 1950 4250" to "750 1050 1350 1750 3250"
+  - Damage gain cap reduced from "75 105 135 195 425" to "75 105 135 175 325"
+
+#### Death Prophet
+* Exorcism no longer gains more spirits past level 3. The damage done by each spirit increases instead
+  - Minimum spirit damage: "56 56 56 149 242"
+  - Maximum spirit damage: "61 61 61 162 264"
+
+#### Faceless Void
+* Chronosphere duration reduced from "4.0 4.5 5.0 5.5 6.0" to "3.0 3.5 4.0 4.5 5.0"
+
+#### Medusa
+* Mana Shield damage absorbed per mana reduced from "1.6 1.9 2.2 2.5 4.8 6.1" to "1.6 1.9 2.2 2.5 4.1 5.7"
+* Mystic Snake mana steal percentage reduced from "11 14 17 20 26 50" to "11 14 17 20 23 26"
+* Stone Gaze duration reduced from "5 6 7 8 9" to "3 4 5 6 7"
+
+#### Omniknight
+* Guardian Angel
+ - Cooldown increased from "180 170 160 160 160" to "240"
+ - Duration reduced from "6.0 7.0 8.0 8.5 9.0" to "3.0 4.0 5.0 6.0 7.0"
+ - Scepter duration reduced from "8.0 9.0 10.0 10.5 11.0" to "4.0 5.0 6.0 7.0 8.0"
+ - Radius reduced from "600 600 600 800 1000" to "600"
+
+#### Oracle
+* False Promise
+ - Cooldown increased from "100 65 30 30 30" to "100 70 40 40 40"
+ - Duration reduced from "8 9 10 11 13" to "6 7 8 9 10"
+
+#### Phatom Lancer
+* Doppelganger cooldown increased from "25 20 15 10 10 10" to "30 25 20 15 15 15"
+* Juxtapose
+  - Max illusions reduced from "6 8 10 10 10" to "4 6 8 8 8"
+  - Illusion outgoing damage percentage increased from "16 16 16 20 24" to "20 20 20 24 28"
+
+#### Riki
+* Tricks of the Trade
+  - Max channel time reduced from "4 5 6 7 8" to "3 4 5 6 7"
+  - Attack rate reduced from "0.6 0.55 0.5 0.45 0.4" to "0.6 0.55 0.5 0.5 0.5"
+  - Scepter bonus channel duration reduced from "4" to "1" second
+
+#### Shadow Fiend
+* Shadowraze bonus damage per stack rescaled from "50 60 70 80 120 160" to "10 30 50 70 150 230"
+
+#### Sohei
+* Wholeness of Body cooldown increased from "15" to "20"
+
+#### Spectre
+* Haunt duration reduced from "5.0 6.0 7.0 8.0 9.0" to "4.0 5.0 6.0 7.0 8.0"
+
+#### Troll Warlord
+* Battle Trance
+  - Duration reduced from "5.0 5.0 5.0 6.0 7.0" to "5.0"
+  - Attack speed bonus rescaled from "60 120 180 200 220" to "60 100 140 180 220"
+
+#### Ursa
+* Enrage scepter cooldown increased from "30 24 18 15 9" to "30 26 22 17 12"
+
+#### Viper
+* Nethertoxin cooldown increased from "5" to "10"
+
+#### Windrunner
+* Focus Fire
+  - Attack damage reduction rescaled from "50 40 30 20 0" to "50 40 30 20 10"
+  - Scepter attack damage reduction increased "30 15 0 -10 -30" to "30 22 14 6 0"
+    - Focus Fire with Scepter used to increase attack damage at levels 4 and 5. It now scales to 0 reduction instead.
+
+
+### Items
+
+#### Battle Fury
+* Damage bonus decreased from "45 65 95 145 195" to "45 60 85 125 180"
+* Cleave percentage rescaled from "40 45 50 55 65" to "20 30 40 50 65"
+* Quell bonus percentage creep damage reduced from "50" for melee and "25" for ranged to "20" for both
+* Cleave area reduced (basically no longer increases from normal Dota values)
+  - Distance reduced from "625 645 665 685 705" to "625"
+  - Ending width reduced from "330 345 360 375 390" to "330"
+
+#### Bloodthorn
+* Damage bonus reduced from "60 90 135 200 270" to "60 90 125 165 210"
+* Passive critical multiplier reduced from "175 195 215 235 255" to "175 185 195 205 215"
+* Soul Rend (active) critical multiplier reduced from "140 155 170 185 200" to "140 150 160 170 180"
+
+#### Covfefe
+* Damage bonus decreased from "100 200" to "50 100"
+
+#### Greater Tranquil Boots
+* Distance per charge increased from "200" to "400"
+  - This means you build up charges half as fast
+* Max charges increased from "100" to "200" (Naturalize still consumes 100 charges when procced)
+* Maximum registered distance travelled in 1 tick reduced from "2000" to "300"
+  - In effect, this means that blinks and TPs longer than 300 units will count as if you only moved 300 units for the purpose of building charges
+
+#### Heart of Tarrasque
+* Strength bonus reduced from "45 60 75 95 115" to "35 50 65 85 105"
+* Health bonus reduced from "500 700 1200 2000 2800" to "300 700 1200 2000 2700"
+
+#### Heart Transplant
+* Strength bonus increased from "80 85" to "135 170"
+* Health bonus decreased from "2300 3400" to "1000 1400"
+* Transplant reworked slightly
+  - Transplant buff is no longer purgable (was actually not supposed to be purgable in the first place)
+  - Only one active transplant is allowed (reusing the same Transplant item will end the old transplant)
+  - When the owner takes damage, transplant regen will be disabled for 3 seconds
+  - Multiple transplants from different heroes are allowed to stack on one target
+  - Prevent use of multiple Heart Transplant item actives from a single hero (multiple as in from different complete items)
+
+#### Helm of the Dominator
+* Fix missing scaling
+  - All attribute bonus increased from "2" to "2 25 40 55 70"
+
+#### Nullifier
+* Damage bonus reduced from "65 95 140 210 285" to "65 95 130 170 215"
+
+#### Solar Crest
+* Armor bonus reduced from "10 15 23 34 45" to "10 15 20 25 30"
+
+#### Regen Crystal
+* Health bonus increased from "600 1000 1400" to "1300 2300 3200"
+* Strength bonus decreased from "105 145 185" to "60 70 80"
+
+### Bosses
+
+#### Spider Boss
+* Reduced number of units spawned (both regular and tier 5)
+  - Larval Parasite units spawned reduced from "5" to "3"
+  - Summon Eggs and Spiders
+    - Eggs spawned reduced from "8" to "5"
+    - Silkmire Spitters (poison spiders) spawned reduced from "4" to "3"
+    - Spiders spawned per egg reduced from "5-7" to "2-4"
+* Spiders spawned from eggs buffed (regular only)
+  - Attack damage from "550-600" to "1100-1200"
+  - Health from "1000" to "2000"
+
+#### Ogre Boss (tier 5 only)
+* Ogre Seer (small ogres) Ignite damage per second reduced from "10000" to "2000"
+
+#### Uriel (Terrorblade boss) (regular only)
+* Armor reduced from "75" to "25"
+* Magic Resistance reduced from "25" to "-25"
+* Health increased from "10000" to "20000"
 
 
 ## Template
