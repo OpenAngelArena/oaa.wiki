@@ -8,8 +8,8 @@
 Armor Bonus (Active)
 
 **Armor Bonus:**  
-Gives +2 Armor to all allied units. Lasts 25 seconds on heroes, 30 seconds on units.  
-Radius: 900
+Gives +**2** Armor to all allied units. Lasts **25** seconds on heroes, **30** seconds on units.  
+Radius: **900**
 
 **Notes:**  
 Dispellable
