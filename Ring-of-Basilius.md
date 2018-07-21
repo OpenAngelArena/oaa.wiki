@@ -4,7 +4,7 @@
 
 **Stats:**    
 7 Damage  
-Basilius Aura (Toggle/Aura)  
+Basilius Aura (Toggle)  
 
 **Basilius Aura:**  
 Grants **0.5** mana regeneration and **2** armor in a **900** radius.  
