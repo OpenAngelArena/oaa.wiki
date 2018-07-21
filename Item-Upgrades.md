@@ -3,8 +3,7 @@
 [[Magic Wand]]  
 [[Null Talisman]]  
 [[Wraith Band]]  
-[[Bracer]]  
-[[Poor Man's Shield]]  
+[[Bracer]]   
 [[Soul Ring]]  
 [[Phase Boots]]  
 [[Power Treads]]  
@@ -14,7 +13,6 @@
 [[Boots of Travel]]  
 
 ### Support
-[[Iron Talon]]  
 [[Ring of Basilius]]  
 [[Headdress]]  
 [[Buckler]]  
