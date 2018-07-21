@@ -11,7 +11,7 @@ Soul Release (Active)
 **Soul Release:**  
 Provides **35** health regeneration when cast on allies, and deals **25** damage when cast on enemies.  
 Lasts **8** seconds.  
-Gains charges every time an enemy hero dies within 1400 units. Only the closest Urn to the dying hero will gain a charge.  
+Gains charges every time an enemy hero dies within **1400** units. Only the closest Urn to the dying hero will gain a charge.  
 Cast Range: **950**
 Cooldown: **7**
 
