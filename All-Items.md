@@ -85,7 +85,6 @@
 [[Null Talisman]]  
 [[Wraith Band]]  
 [[Bracer]]  
-[[Poor Man's Shield]]  
 [[Soul Ring]]  
 [[Phase Boots]]  
 [[Power Treads]]  
