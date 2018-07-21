@@ -1,6 +1,6 @@
-**Recipe (Tier 1):** Soul Booster + Ogre Axe + Blade of Alacrity + Staff of Wizardry  
+**Recipe (Level 1):** Soul Booster + Ogre Axe + Blade of Alacrity + Staff of Wizardry  
 
-**Recipe (Tiers 2/3/4/5):** Aghanim's Scepter (Tier 1/2/3/4) + Upgrade Core Level 1/2/3/4 + Recipe  
+**Recipe (Level 2/3/4/5):** Aghanim's Scepter (Level 1/2/3/4) + Upgrade Core 1/2/3/4 + Recipe  
 
 **Cost:** 4200/5700/9200/17200/37200 Gold
   
