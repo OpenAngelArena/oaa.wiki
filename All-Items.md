@@ -93,8 +93,7 @@
 [[Hand of Midas]]  
 [[Boots of Travel]]  
 
-### Support
-[[Iron Talon]]  
+### Support  
 [[Ring of Basilius]]  
 [[Headdress]]  
 [[Buckler]]  
