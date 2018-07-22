@@ -206,3 +206,6 @@
 [[Upgrade Core 3]]  
 [[Upgrade Core 4]]  
 [[Vampire Fang]]
+
+# [[Removed Items]]  
+[[Refresher Core]]
