@@ -1,4 +1,5 @@
-**Recipe:** Chainmail + Iron Branch + Recipe
+**Recipe**  
+Chainmail + Iron Branch + Recipe
 
 **Cost:** 800 Gold
 
@@ -10,7 +11,7 @@ Armor Bonus (Active)
 **Armor Bonus:**  
 Gives +**2** Armor to all allied units. Lasts **25** seconds on heroes, **30** seconds on units.  
 Radius: **900**  
-Mana Cost: **10**  
+Manacost: **10**  
 Cooldown: **25**
 
 **Notes:**  
