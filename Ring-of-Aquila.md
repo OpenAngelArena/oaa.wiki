@@ -1,8 +1,7 @@
-**Recipe (Level 1):** Wraith Band + Ring of Basilius
-
-**Recipe (Level 2/Staquila):** 2x Ring of Aquila
-
-**Recipe (Level 3/Spectaquila):** 2x Staquila + Recipe
+**Recipes**  
+Level 1 - Wraith Band + Ring of Basilius  
+Level 2 (Staquila) - 2x Ring of Aquila  
+Level 3 (Spectaquila): 2x Staquila + Recipe
 
 **Cost:** 965/1930/4360
 
