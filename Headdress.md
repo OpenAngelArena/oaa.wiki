@@ -4,7 +4,7 @@
 
 **Stats:**  
 2 All Attributes  
-Regeneration Aura (Passive)
+Regeneration Aura (Aura)
 
 **Regeneration Aura:**  
 Grants **2** health regeneration to allies.  
