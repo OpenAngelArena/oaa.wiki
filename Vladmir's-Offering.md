@@ -5,6 +5,8 @@ Level 3 - Vladimir's Offering Level 2 + Upgrade Core 2 + Recipe
 Level 4 - Vladimir's Offering Level 3 + Upgrade Core 3 + Recipe  
 Level 5 - Vladimir's Offering Level 4 + Upgrade Core 4 + Recipe  
 
+**Cost:** 2250/3750/7250/15250/35250 Gold
+
 **Stats**  
 2/4/8/16/32 All Attributes  
 Vladimir's Aura (Passive)
