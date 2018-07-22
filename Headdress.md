@@ -14,5 +14,5 @@ Radius: 900
 **Notes**  
 Multiple instances of Regeneration Aura do not stack.
 
-**Flavor Text:**  
+**Flavor Text**  
 *Creates a soothing aura that restores allies in battle.*
