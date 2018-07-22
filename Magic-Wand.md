@@ -1,16 +1,16 @@
-**Recipe (Level 1):** Magic Stick + 2x Iron Branch + Recipe
-
-**Recipe (Level 2/3/4/5):**  Magic Wand (Level 1/2/3/4) + Upgrade Core 1/2/3/4 + Recipe
+**Recipes**  
+Level 1 - Magic Stick + 2x Iron Branch + Recipe  
+Level 2-5 - Magic Wand Level 1/2/3/4 + Upgrade Core 1/2/3/4 + Recipe
 
 **Cost:**  450/1950/4450/7950/13450/33450 Gold
 
-**Stats:**  
+**Stats**  
 3/20/40/60/90 All Attributes  
 Energy Charge (Active)
 
-**Energy Charge:**  
-Instantly restores **15/30/60/120/240** health and mana per charge stored.  
-Max **20** charges. Gains a charge whenever a visible enemy within **1200** range uses an ability.
+**Energy Charge**  
+Instantly restores 15/30/60/120/240 health and mana per charge stored.  
+Max 20 charges. Gains a charge whenever a visible enemy within 1200 range uses an ability.
 
-**Flavor Text:**  
+**Flavor Text**  
 *A simple wand used to channel magic energies, it is favored by apprentice wizards and great warlocks alike.*
