@@ -8,7 +8,7 @@
 Break (Passive)
 
 **Break:**  
-Whenever you attack or are attacked, the bonus 13 HP regen is lost and the movement speed bonus is reduced to 65 for 13 seconds.
+Whenever you attack or are attacked, the bonus **13** HP regen is lost and the movement speed bonus is reduced to **65** for **13** seconds.
 
 
 **Notes:**  
