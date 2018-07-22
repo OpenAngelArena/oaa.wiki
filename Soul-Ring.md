@@ -1,8 +1,9 @@
-**Recipe:** Ring of Regeneration + 2x Gauntlets of Strength + Recipe
+**Recipe**  
+Ring of Regeneration + 2x Gauntlets of Strength + Recipe
 
 **Cost:** 770
 
-**Stats:**  
+**Stats**  
 6 Strength  
 2 HP Regeneration  
 Sacrifice (Active)  
@@ -13,5 +14,5 @@ If mana gains cannot fit in your mana pool, it creates a buffer of mana that wil
 If this mana is not used before the duration ends, the extra mana is lost.  
 Cooldown: 25
 
-**Flavor Text:**  
+**Flavor Text**  
 *A ring that feeds on the souls of those who wears it.*
