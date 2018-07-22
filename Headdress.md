@@ -1,16 +1,17 @@
-**Recipe:** Ring of Regeneration + Iron Branch + Recipe
+**Recipe**  
+Ring of Regeneration + Iron Branch + Recipe
 
 **Cost:**  650
 
-**Stats:**  
+**Stats**  
 2 All Attributes  
 Regeneration Aura (Aura)
 
-**Regeneration Aura:**  
-Grants **2** health regeneration to allies.  
-Radius: **900**
+**Regeneration Aura**  
+Grants 2 health regeneration to allies.  
+Radius: 900
 
-**Notes:**  
+**Notes**  
 Multiple instances of Regeneration Aura do not stack.
 
 **Flavor Text:**  
