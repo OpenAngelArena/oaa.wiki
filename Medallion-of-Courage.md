@@ -8,10 +8,10 @@
 Valor (Active)
 
 **Valor:**  
-If cast on an ally, grants them the 7 armor, and removing it from the caster.  
-If cast on an enemy, reduces 7 armor on both the enemy and the caster.  
+If cast on an ally, grants them the **7** armor, and removing it from the caster.  
+If cast on an enemy, reduces **7** armor on both the enemy and the caster.  
 Cannot target magic immune enemies.  
-Range: 1000
+Range: **1000**
 
 **Notes:**  
 Dispellable
