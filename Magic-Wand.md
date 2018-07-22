@@ -1,6 +1,6 @@
-**Recipe (Tier 1):** Magic Stick + Iron Branch + Iron Branch + Recipe
+**Recipe (Level 1):** Magic Stick + 2x Iron Branch + Recipe
 
-**Recipe (Tier 2/3/4/5):**  Magic Wand (Tier 1/2/3/4) + Upgrade Core Level 1/2/3/4 + Recipe
+**Recipe (Level 2/3/4/5):**  Magic Wand (Level 1/2/3/4) + Upgrade Core 1/2/3/4 + Recipe
 
 **Cost:**  450/1950/4450/7950/13450/33450 Gold
 
