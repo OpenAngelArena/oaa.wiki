@@ -8,10 +8,9 @@
 Sacrifice (Active)  
 
 **Sacrifice**  
-Consume **170** health to temporarily gain **150** mana. Lasts **10** seconds.  
+Consume 170 health to temporarily gain 150 mana. Lasts 10 seconds.  
 If mana gains cannot fit in your mana pool, it creates a buffer of mana that will be used before your mana pool.  
-If this mana is not used before the duration ends, the extra mana is lost.
-
+If this mana is not used before the duration ends, the extra mana is lost.  
 Cooldown: 25
 
 **Flavor Text:**  
