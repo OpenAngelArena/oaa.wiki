@@ -14,5 +14,5 @@ Gives 20% increased movement speed on melee heroes, and 16% increased movement s
 **Notes:**  
 Flat movement speed bonuses from multiple pairs of boots do not stack.
 
-**Flavor Text:**  
+**Flavor Text**  
 *Boots that allow the wearer to travel within the ether.*
