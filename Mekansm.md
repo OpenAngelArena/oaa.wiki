@@ -11,12 +11,12 @@ Restore (Active)
 Mekansm Aura (Passive)
 
 **Restore**  
-Heals **250/500/800/1200/1800** health and gives +**2/4/6/8/10** armor to allied units in a **900** radius.  
-Manacost: **225**  
-Cooldown: **65**
+Heals 250/500/800/1200/1800 health and gives +2/4/6/8/10 armor to allied units in a 900 radius.  
+Manacost: 225  
+Cooldown: 65
 
 **Mekansm Aura**  
-Grants **3.5/7/14/21/28** health regeneration to allied units in a **900** radius.
+Grants 3.5/7/14/21/28 health regeneration to allied units in a 900 radius.
 
 **Notes**  
 Restore does not affect units that have been affected by Restore in the last 25 seconds.
