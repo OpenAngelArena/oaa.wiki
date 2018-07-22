@@ -1,4 +1,4 @@
-**Recipe:** Ring of Regeneration + Ironwood Branch + Recipe
+**Recipe:** Ring of Regeneration + Iron Branch + Recipe
 
 **Cost:**  650
 
