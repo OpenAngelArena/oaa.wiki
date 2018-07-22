@@ -1,4 +1,4 @@
-**Recipe:** Chainmail + Ironwood Branch + Recipe
+**Recipe:** Chainmail + Iron Branch + Recipe
 
 **Cost:** 800 Gold
 
