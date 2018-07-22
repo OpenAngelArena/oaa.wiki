@@ -11,13 +11,13 @@ Barrier (Active)
 Insight Aura (Passive)
 
 **Barrier**  
-Gives a shield that blocks **400/500/700/1000/1400** magic damage to all nearby allies. Lasts **12** seconds.  
-Radius: **900**  
-Manacost: **100**  
-Cooldown: **60**  
+Gives a shield that blocks 400/500/700/1000/1400 magic damage to all nearby allies. Lasts 12 seconds.  
+Radius: 900  
+Manacost: 100  
+Cooldown: 60  
 
 **Insight Aura**  
-Gives allied units **2/3/5/7/11** health regeneration and **10%/11%/12%/14%/16%** magic resistance.  
+Gives allied units 2/3/5/7/11 health regeneration and 10%/11%/12%/14%/16% magic resistance.  
 Radius: **900**
 
 **Notes**  
