@@ -1,6 +1,6 @@
 **Recipe:** Chainmail + Sage's Mask + Blight Stone
-
-**Cost:** 1175
+ 
+**Cost:** 1175 Gold
 
 **Stats:**  
 7 Armor  
@@ -11,7 +11,8 @@ Valor (Active)
 If cast on an ally, grants them the **7** armor, and removing it from the caster.  
 If cast on an enemy, reduces **7** armor on both the enemy and the caster.  
 Cannot target magic immune enemies.  
-Range: **1000**
+Range: **1000**  
+Cooldown: **7**
 
 **Notes:**  
 Dispellable
