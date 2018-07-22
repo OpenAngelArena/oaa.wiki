@@ -1,11 +1,12 @@
-**Recipe:** Circlet + Mantle of Intelligence + Recipe
+**Recipe**  
+Circlet + Mantle of Intelligence + Recipe
 
 **Cost:** 465
 
-**Stats:**  
+**Stats**  
 3 Strength  
 3 Agility  
 7 Intelligence
 
-**Flavor Text**:  
+**Flavor Text**  
 *A small gemstone attached to several chains.*
