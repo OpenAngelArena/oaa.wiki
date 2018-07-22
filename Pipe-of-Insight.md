@@ -18,7 +18,7 @@ Cooldown: 60
 
 **Insight Aura**  
 Gives allied units 2/3/5/7/11 health regeneration and 10%/11%/12%/14%/16% magic resistance.  
-Radius: **900**
+Radius: 900
 
 **Notes**  
 Multiple instances of Insight Aura do not stack.  
