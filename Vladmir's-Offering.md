@@ -1,1 +1,20 @@
-Txt Soon
+**Recipe**  
+Level 1 - Headdress + Ring of Basilius + Morbid Mask  
+Level 2 - Vladimir's Offering Level 1 + Upgrade Core 1 + Recipe  
+Level 3 - Vladimir's Offering Level 2 + Upgrade Core 2 + Recipe  
+Level 4 - Vladimir's Offering Level 3 + Upgrade Core 3 + Recipe  
+Level 5 - Vladimir's Offering Level 4 + Upgrade Core 4 + Recipe  
+
+**Stats**  
+2/4/8/16/32 All Attributes  
+Vladimir's Aura (Passive)
+
+**Vladimir's Aura**  
+Grants lifesteal (**15%/18%/21%/25%/30%** for melee heroes, **10%/12%/14%/17%/20%** for ranged), **2.5/5/10/15/20** health regeneration, **1/1.6/3.2/4.8/6.5** mana regeneration, **15%/22%/30%/39%/50%** bonus attack damage, and **4/8/12/16/20** armor to nearby allies.  
+Radius: **900**  
+
+**Notes**  
+Multiple instances of Vladimir's Aura does not stack  
+
+**Flavor Text**  
+*An eerie mask that is haunted with the malice of a fallen vampire.*
