@@ -16,7 +16,7 @@ Reveal (Active)
 Provides flying vision and true sight in target area for **10** seconds  
 Radius: **750**  
 Range: Global  
-Mana Cost: **100**  
+Manacost: **100**  
 Cooldown: **90**
 
 **Flavor Text**  
