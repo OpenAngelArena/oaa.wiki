@@ -1,6 +1,6 @@
 **Recipes**  
-Farsight Level 1     = Veil of Discord Level 1 + Upgrade Core 1 + Recipe  
-Farsight Level 2/3/4 = Farsight Level 1/2/3 + Upgrade Core 2/3/4 + Recipe
+Level 1.. - Veil of Discord Level 1 + Upgrade Core 1 + Recipe  
+Level 2-4 - Farsight Level 1/2/3 + Upgrade Core 2/3/4 + Recipe
 
 **Cost:** 3830/7330/15330/35330
 
