@@ -13,11 +13,11 @@ Level 2-4 - Farsight Level 1/2/3 + Upgrade Core 2/3/4 + Recipe
 Reveal (Active)
 
 **Reveal**  
-Provides flying vision and true sight in target area for **10** seconds  
-Radius: **750**  
+Provides flying vision and true sight in target area for 10 seconds  
+Radius: 750  
 Range: Global  
-Manacost: **100**  
-Cooldown: **90**
+Manacost: 100  
+Cooldown: 90
 
 **Flavor Text**  
 *Once used on Kunkka's fleet for spotting enemies.*
