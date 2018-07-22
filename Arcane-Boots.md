@@ -1,19 +1,20 @@
-**Recipe:**  Boots of Speed + Energy Booster
+**Recipe**  
+Boots of Speed + Energy Booster
 
 **Cost:**  1400 Gold
 
-**Stats:**  
+**Stats**  
 50 Movement Speed  
 250 Mana  
 Replenish Mana (Active)
 
-**Replenish Mana:**  
-Restores **135** Mana to all nearby allies.  
-Radius: **900**  
-Cooldown: **55**
+**Replenish Mana**  
+Restores 135 Mana to all nearby allies.  
+Radius: 900  
+Cooldown: 55
 
-**Notes:**  
+**Notes**  
 Does not work on Meepo clones.
 
-**Flavor Text:**  
+**Flavor Text**  
 *Magi equipped with these boots are valued in battle.*
