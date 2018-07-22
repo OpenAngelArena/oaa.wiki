@@ -18,7 +18,7 @@ Dispel Type: **Basic Dispel**
 Cooldown: **40**  
 
 **Guardian Aura**  
-Provides nearby allies with **3.5** health regeneration and **2** bonus armor. If an allied hero's health falls below **20%**, they receive **12** health regeneration and **15** armor.  
+Provides nearby allies with 3.5 health regeneration and 2 bonus armor. If an allied hero's health falls below 20%, they receive 12 health regeneration and 15 armor.  
 
 **Notes**  
 Flat movement speed bonuses from multiple pairs of boots do not stack.  
