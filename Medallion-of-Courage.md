@@ -1,21 +1,22 @@
-**Recipe:** Chainmail + Sage's Mask + Blight Stone
+**Recipe**  
+Chainmail + Sage's Mask + Blight Stone
  
 **Cost:** 1175 Gold
 
-**Stats:**  
+**Stats**  
 7 Armor  
 0.5 Mana Regeneration  
 Valor (Active)
 
-**Valor:**  
-If cast on an ally, grants them the **7** armor, and removing it from the caster.  
-If cast on an enemy, reduces **7** armor on both the enemy and the caster.  
+**Valor**  
+If cast on an ally, grants them the 7 armor, and removing it from the caster.  
+If cast on an enemy, reduces 7 armor on both the enemy and the caster.  
 Cannot target magic immune enemies.  
-Range: **1000**  
-Cooldown: **7**
+Range: 1000  
+Cooldown: 7
 
-**Notes:**  
+**Notes**  
 Dispellable
 
-**Flavor Text:**  
+**Flavor Text**  
 *The bearer has no fear of combat.*
