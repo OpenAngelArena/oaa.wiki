@@ -1,6 +1,6 @@
 **Recipes**  
 Level 1 - [[Medallion of Courage]] + [[Talisman of Evasion]]  
-Level 2-5 - Solar Crest 1/2/3/4 + [[Upgrade Core 1/2/3/4]] + Recipe
+Level 2-5 - Solar Crest 1/2/3/4 + [[Upgrade Core]] 1/2/3/4 + Recipe
 
 **Cost:** 2575/4075/7575/15575/35574
 
