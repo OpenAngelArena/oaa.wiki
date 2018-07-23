@@ -1,5 +1,5 @@
 **Recipes**  
-Mekansm + Arcane Boots + Recipe
+[[Mekansm]] + [[Arcane Boots]] + Recipe
 
 **Cost:** 5450
 
