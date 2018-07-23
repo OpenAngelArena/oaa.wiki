@@ -202,9 +202,6 @@
 [[Staquila]]  
 [[Spectaquila]]   
 [[Upgrade Core 1]]  
-[[Upgrade Core 2]]  
-[[Upgrade Core 3]]  
-[[Upgrade Core 4]]  
 [[Vampire Fang]]
 
 # [[Removed Items]]  
