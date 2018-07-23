@@ -1,1 +1,27 @@
-Txt Soon
+**Recipes**   
+Level 1 - Shadow Amulet + Cloak  
+Level 2-5 - Glimmer Cape Level 1/2/3/4 + Upgrade Core 1/2/3/4 + Recipe
+
+**Cost:** 
+
+**Stats**  
+20/25/30/35/40 Attack Speed  
+15%/16%/17%/18%/20% Magic Resistance  
+Glimmer (Active)  
+
+**Glimmer**  
+After a 0.6 second delay, grants invisibility and 45%/48%/51%/55%/60% magic resistance to you or a target allied unit for 5 seconds.  
+Range: 800  
+Manacost: 90  
+Cooldown: 14  
+
+**Notes**  
+Dispellable  
+
+**Flavor Text**  
+*The stolen cape of a master illusionist.*
+
+
+
+
+
