@@ -1,8 +1,8 @@
 **Recipes**   
-Level 1 - Shadow Amulet + Cloak  
-Level 2-5 - Glimmer Cape Level 1/2/3/4 + Upgrade Core 1/2/3/4 + Recipe
+Level 1 - [[Shadow Amulet]] + [[Cloak]]  
+Level 2-5 - Glimmer Cape 1/2/3/4 + [[Upgrade Core]] 1/2/3/4 + Recipe
 
-**Cost:** 1950/3450/6950/14950/34950
+**Cost:** 1950/3450/6950/14950/34950 Gold
 
 **Stats**  
 20/25/30/35/40 Attack Speed  
