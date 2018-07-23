@@ -1,3 +1,5 @@
+![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/veil_of_discord_1.png)![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/veil_of_discord_2.png)![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/veil_of_discord_3.png)![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/veil_of_discord_4.png)![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/veil_of_discord_5.png)
+
 **Recipes**  
 Level 1 - Helm of Iron Will + 2x Null Talisman + Recipe  
 Level 2-5 - Veil of Discord Level 1/2/3/4 + Upgrade Core 1/2/3/4 + Recipe  
