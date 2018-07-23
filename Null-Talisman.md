@@ -1,5 +1,5 @@
 **Recipe**  
-Circlet + Mantle of Intelligence + Recipe
+[[Circlet]] + [[Mantle of Intelligence]] + Recipe
 
 **Cost:** 465
 
