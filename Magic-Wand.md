@@ -1,6 +1,6 @@
 **Recipes**  
 Level 1 - [[Magic Stick]] + 2x [[Iron Branch]] + Recipe  
-Level 2-5 - Magic Wand Level 1/2/3/4 + [[Upgrade Core]] 1/2/3/4 + Recipe
+Level 2-5 - Magic Wand 1/2/3/4 + [[Upgrade Core]] 1/2/3/4 + Recipe
 
 **Cost:**  450/1950/4450/7950/13450/33450 Gold
 
