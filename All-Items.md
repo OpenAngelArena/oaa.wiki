@@ -201,7 +201,7 @@
 [[Stoneskin Armor]]  
 [[Staquila]]  
 [[Spectaquila]]   
-[[Upgrade Core 1]]  
+[[Upgrade Core]]  
 [[Vampire Fang]]
 
 # [[Removed Items]]  
