@@ -13,7 +13,7 @@ Endurance (Active)
 Swiftness Aura (Passive)
 
 **Endurance**  
-Gives +35/50/65/80/95** attack speed and +**13%/16%/19%/22%/25% movement speed to nearby allies for 6 seconds.  
+Gives +35/50/65/80/95 attack speed and +13%/16%/19%/22%/25% movement speed to nearby allies for 6 seconds.  
 Radius 900  
 Cooldown: 30  
 
