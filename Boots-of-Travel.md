@@ -12,8 +12,8 @@ Teleport (Active)
 Level 1 - Teleports you to an allied non-hero unit or structure. Teleporting to a unit is interrupted if the target dies.  
 Level 2 - Teleports you to any allied unit or structure, including heroes. Teleporting to a unit is interrupted if the target dies.  
 Shares a cooldown with Town Portal Scroll  
-Manacost: 
-Cooldown: 
+Manacost: 75  
+Cooldown: 40  
 
 **Notes**  
 Flat movement speed bonus from multiple pairs of boots do not stack.
