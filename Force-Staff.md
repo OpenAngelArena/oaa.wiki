@@ -1,6 +1,6 @@
 **Recipes**  
-Level 1 - Staff of Wizardry + Ring of Health + Recipe  
-Level 2-5 - Force Staff Level 1/2/3/4 + Upgrade Core 1/2/3/4 + Recipe
+Level 1 - [[Staff of Wizardry]] + [[Ring of Health]] + Recipe  
+Level 2-5 - Force Staff 1/2/3/4 + Upgrade Core 1/2/3/4 + Recipe
 
 **Cost:** 2250/3750/7250/15250/35250  
 
