@@ -1,3 +1,5 @@
+![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/arcane_boots.png)
+
 **Recipe**  
 Boots of Speed + Energy Booster
 
