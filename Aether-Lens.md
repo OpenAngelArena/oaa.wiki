@@ -1,3 +1,5 @@
+![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/aether_lens_1.png)![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/aether_lens_2.png)![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/aether_lens_3.png)![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/aether_lens_4.png)![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/aether_lens_5.png)
+
 **Recipes**  
 Level 1 - [[Energy Booster]] + [[Void Stone]] + Recipe  
 Level 2-5 - Aether Lens 1/2/3/4 + [[Upgrade Core]] 1/2/3/4 + Recipe
