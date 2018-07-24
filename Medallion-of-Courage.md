@@ -13,7 +13,7 @@ If cast on an ally, grants them the 7 armor, and removing it from the caster.
 If cast on an enemy, reduces 7 armor on both the enemy and the caster.  
 Cannot target magic immune enemies.  
 Range: 1000  
-Cooldown: 7
+![](https://github.com/Rakkis157/oaa/blob/Rakkis157-patch-1/game/resource/flash3/images/items/cooldown.png): 7
 
 **Notes**  
 Dispellable
