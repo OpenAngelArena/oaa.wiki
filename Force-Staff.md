@@ -14,8 +14,8 @@ Force (Active)
 **Force**  
 Pushes any target unit 600 units in the direction it is facing.  
 Range: 750  
-Manacost: 100  
-Cooldown: 23
+![](https://github.com/Rakkis157/oaa/blob/Rakkis157-patch-1/game/resource/flash3/images/items/manacost.png): 100  
+![](https://github.com/Rakkis157/oaa/blob/Rakkis157-patch-1/game/resource/flash3/images/items/cooldown.png): 23
 
 **Notes**  
 Self-cast will cause you to use Force on yourself.  
