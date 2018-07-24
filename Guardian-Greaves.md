@@ -3,7 +3,7 @@
 **Recipes**  
 [[Mekansm]] + [[Arcane Boots]] + Recipe
 
-**Cost:** 5450
+**Cost:** 5450 Gold
 
 **Stats**  
 55 Movement Speed  
