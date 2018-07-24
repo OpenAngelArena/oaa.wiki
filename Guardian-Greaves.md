@@ -17,7 +17,7 @@ Guardian Aura (Passive)
 Restores **250** health and **160** mana to nearby allies, and removes most negative effects from the caster.  
 Radius: **900**  
 Dispel Type: **Basic Dispel**  
-Cooldown: **40**  
+![](https://d1u5p3l4wpay3k.cloudfront.net/dota2_gamepedia/thumb/b/b7/Cooldown_symbol.png/16px-Cooldown_symbol.png?version=3b4c08070ee8ea44968b27b6062de603): **40**  
 
 **Guardian Aura**  
 Provides nearby allies with 3.5 health regeneration and 2 bonus armor. If an allied hero's health falls below 20%, they receive 12 health regeneration and 15 armor.  
