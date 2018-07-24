@@ -1,3 +1,5 @@
+![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/vladmir_1.png)![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/vladmir_2.png)![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/vladmir_3.png)![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/vladmir_4.png)![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/vladmir_5.png)
+
 **Recipe**  
 Level 1 - Headdress + Ring of Basilius + Morbid Mask  
 Level 2-5 - Vladimir's Offering Level 1/2/3/4 + Upgrade Core 1/2/3/4 + Recipe  
