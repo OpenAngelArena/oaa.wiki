@@ -1,3 +1,5 @@
+![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/glimmer_cape_1.png)![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/glimmer_cape_2.png)![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/glimmer_cape_3.png)![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/glimmer_cape_4.png)![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/glimmer_cape_5.png)
+
 **Recipes**   
 Level 1 - [[Shadow Amulet]] + [[Cloak]]  
 Level 2-5 - Glimmer Cape 1/2/3/4 + [[Upgrade Core]] 1/2/3/4 + Recipe
