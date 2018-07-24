@@ -1,6 +1,8 @@
+![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/drums_1.png)![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/drums_2.png)![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/drums_3.png)![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/drums_4.png)![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/drums_5.png)
+
 **Recipes**  
-Level 1 - Sage's Mask + Bracer + Windlace + Recipe  
-Level 2-5 - Drum of Endurance (Level 1/2/3/4) + Upgrade Core 1/2/3/4 + Recipe
+Level 1 - [[Sage's Mask]] + [[Bracer]] + [[Windlace]] + Recipe  
+Level 2-5 - Drum of Endurance 1/2/3/4 + [[Upgrade Core]] 1/2/3/4 + Recipe
 
 **Cost:** 1615/3115/6615/14615/34615 Gold
 
@@ -15,7 +17,7 @@ Swiftness Aura (Passive)
 **Endurance**  
 Gives +35/50/65/80/95 attack speed and +13%/16%/19%/22%/25% movement speed to nearby allies for 6 seconds.  
 Radius 900  
-Cooldown: 30  
+![](https://github.com/Rakkis157/oaa/blob/Rakkis157-patch-1/game/resource/flash3/images/items/cooldown.png): 30  
 
 **Swiftness Aura**  
 Gives 20/25/30/35/40 movement speed to nearby allies.  
