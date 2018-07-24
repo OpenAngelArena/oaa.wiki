@@ -14,8 +14,8 @@ Glimmer (Active)
 **Glimmer**  
 After a 0.6 second delay, grants invisibility and 45%/48%/51%/55%/60% magic resistance to you or a target allied unit for 5 seconds.  
 Range: 800  
-Manacost: 90  
-Cooldown: 14  
+![](https://d1u5p3l4wpay3k.cloudfront.net/dota2_gamepedia/thumb/f/f3/Mana_symbol.png/16px-Mana_symbol.png?version=11126a829f2cb4903aa116f0c9d706ee): 90  
+![Cooldown](https://d1u5p3l4wpay3k.cloudfront.net/dota2_gamepedia/thumb/b/b7/Cooldown_symbol.png/16px-Cooldown_symbol.png?version=3b4c08070ee8ea44968b27b6062de603): 14  
 
 **Notes**  
 Dispellable  
