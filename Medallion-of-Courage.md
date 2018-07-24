@@ -1,3 +1,5 @@
+![](https://github.com/Rakkis157/oaa/blob/master/game/resource/flash3/images/items/basic/60px-Medallion_of_Courage_icon.png)
+
 **Recipe**  
 Chainmail + Sage's Mask + Blight Stone
  
