@@ -1,3 +1,5 @@
+![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/guardian_greaves.png)
+
 **Recipes**  
 [[Mekansm]] + [[Arcane Boots]] + Recipe
 
