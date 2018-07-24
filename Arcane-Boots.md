@@ -13,7 +13,7 @@ Replenish Mana (Active)
 **Replenish Mana**  
 Restores 135 Mana to all nearby allies.  
 Radius: 900  
-Cooldown: 55
+![](https://github.com/Rakkis157/oaa/blob/Rakkis157-patch-1/game/resource/flash3/images/items/cooldown.png): 55
 
 **Notes**  
 Does not work on Meepo clones.
