@@ -1,6 +1,9 @@
 **Cost:** 50 Gold  
 
-**On Use**  
+**Stats**  
+Replenish (Use)
+
+**Replenish**  
 Grants 3 mana regeneration to the target for 50 seconds.  
 If the unit is attacked by an enemy hero or Roshan, the effect is lost.  
 Range: 250
