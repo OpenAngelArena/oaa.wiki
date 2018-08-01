@@ -1,0 +1,7 @@
+![UC 1](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/angels_blood.png)
+> Managing your cores and upgrading your items is essential to victory.
+### Details
+* When combined with certain items, can upgrade them by one level, up to Level 2. 
+* You can use any higher level core as an Upgrade Core 1. 
+* Upgrade Cores are not shareable or sold at shops.
+* Roshan, Simple Boss 1, and Simple Boss 5 drop Upgrade Core 1.
