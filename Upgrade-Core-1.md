@@ -4,4 +4,4 @@
 * When combined with certain items, can upgrade them by one level, up to Level 2. 
 * You can use any higher level core as an Upgrade Core 1. 
 * Upgrade Cores are not shareable or sold at shops.
-* Roshan, Simple Boss 1, and Simple Boss 5 drop Upgrade Core 1.
+* You can obtain Upgrade Core 1 from slaying Tier 1 Bosses (Roshan, Simple Boss 1, or Simple Boss 5)
