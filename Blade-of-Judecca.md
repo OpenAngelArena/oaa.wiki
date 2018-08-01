@@ -5,7 +5,7 @@ Level 1 | Level 2
 > The ancient frozen hatred within this sacred blade has the power to cease bloodflow to the extremities of its victims.
 ### Recipes
 Level 1 - [Eye of Skadi](https://github.com/OpenAngelArena/oaa/wiki/Eye-of-Skadi) (_Level 3_) + [Upgrade Core 3](https://github.com/OpenAngelArena/oaa/wiki/Upgrade-Core-3) + Recipe  
-Level 2 - Blade of Judecca (_Level 1_) + [Upgrade Core 4](https://github.com/OpenAngelArena/oaa/wiki/Upgrade-Core-4) + Recipe
+Level 2 - [Blade of Judecca](https://github.com/OpenAngelArena/oaa/wiki/Blade-of-Judecca) (_Level 1_) + [Upgrade Core 4](https://github.com/OpenAngelArena/oaa/wiki/Upgrade-Core-4) + Recipe
 
 **Cost:** 18500/38500
 
