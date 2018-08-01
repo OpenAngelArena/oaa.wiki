@@ -1,4 +1,5 @@
 **Cost:** 50 Gold  
+
 **On Use** 
 Restores 190 mana to target over 50 seconds. If the unit is attacked by an enemy hero or Roshan the effect is lost.  
 Range: 250
