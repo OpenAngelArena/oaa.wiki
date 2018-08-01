@@ -1,4 +1,5 @@
 ![UC 3](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/angels_soul.png)
+> Managing your cores and upgrading your items is essential to victory.
 ### Details
 * When combined with certain items, can upgrade them by one level, up to Level 4. 
 * You can use any higher level core as an Upgrade Core 3. 
