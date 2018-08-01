@@ -3,6 +3,7 @@
 ### Details
 * When combined with certain items, can upgrade them by one level, up to Level 3. 
 * You can use any higher level core as an Upgrade Core 2. 
+* Generally, items that upgraded to Level 4 has a recipe that costs 3500 gold.
 * Upgrade Cores are not shareable or sold at shops.
 * You can obtain Upgrade Core 2 from: 
   * Capturing the first Capture Points,
