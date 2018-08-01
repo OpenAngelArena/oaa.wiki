@@ -164,6 +164,7 @@
 [[Dragon Lance]]  
 [[Sange]]  
 [[Yasha]]  
+[[Kaya]]  
 [[Mask of Madness]]  
 [[Helm of the Dominator]]  
 [[Echo Sabre]]  
