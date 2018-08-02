@@ -12,7 +12,7 @@ Lifesteal (Passive)
 Gives 110/135/160/185/210 attack speed and 12%/17%/22%/27%/32% movement speed, but reduces your armor by 8 and silences you.  
 Lasts 8 seconds.  
 Dispellable  
-![](https://github.com/Rakkis157/oaa/raw/Rakkis157-patch-1/game/resource/flash3/images/items/manacost.png) 25 ![](https://github.com/Rakkis157/oaa/raw/Rakkis157-patch-1/game/resource/flash3/images/items/cooldown.png) 22  
+**![](https://github.com/Rakkis157/oaa/raw/Rakkis157-patch-1/game/resource/flash3/images/items/manacost.png) 25 ![](https://github.com/Rakkis157/oaa/raw/Rakkis157-patch-1/game/resource/flash3/images/items/cooldown.png) 22**  
 
 **Lifesteal**  
 Heals the attacker by 15% of attack damage dealt  
