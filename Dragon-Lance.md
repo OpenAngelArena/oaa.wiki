@@ -1,8 +1,6 @@
-**Recipe**  
+**Recipe** *(Cost: 1900/1900/3400/6900/14900/34900)*  
 Level 1 - [[Ogre Club]] + 2x [[Band of Elvenskin]]  
 Level 2-5 - Dragon Lance 1/2/3/4 + [[Upgrade Core]] 1/2/3/4 + Recipe
-
-**Cost:** 1900/3400/6900/14900/34900  
 
 **Stats**  
 12/15/18/25/40 Strength  
