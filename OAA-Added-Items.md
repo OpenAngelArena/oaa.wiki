@@ -1,3 +1,4 @@
+[[Blade of Judecca]]
 [[Bubble Orb]]  
 [[Charge BKB]]  
 [[Cores]]  
