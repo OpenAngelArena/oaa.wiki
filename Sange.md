@@ -1,7 +1,5 @@
-**Recipe**  
+**Recipe** *(Cost: 2150)*  
 [[Ogre Club]] + [[Belt of Strength]] + Recipe  
-
-**Cost:** 2150
 
 **Stats**  
 10 Damage  
