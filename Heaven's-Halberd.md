@@ -1,4 +1,4 @@
-**Recipe** *(3550/5050/8550/16550/36550)*  
+**Recipe** *(3550/5050/8550/16550/36550 Gold)*  
 Level 1 - [[Sange]] + [[Talisman of Evasion]]  
 Level 2-5 - Heaven's Halberd 1/2/3/4 + [[Upgrade Core]] 1/2/3/4 + Recipe  
 
