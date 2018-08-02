@@ -1,8 +1,6 @@
-**Recipe**  
+**Recipe** *(Cost: 2000/3500/7000/15000/35000)*  
 Level 1 - [[Gloves of Haste]] + [[Headdress]] + [[Ring of Health]]  
 Level 2-5 - Helm of the Dominator 1/2/3/4 + [[Upgrade Core]] 1/2/3/4 + Recipe  
-
-**Cost:** 2000/3500/7000/15000/35000  
 
 **Stats**  
 2/25/40/55/70 All Attributes  
