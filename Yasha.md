@@ -1,7 +1,5 @@
-**Recipe**  
-[[Ogre Club]] + [[Blade of Alacrity]] + [[Staff of Wizardry]]
-
-**Cost:** 2150
+**Recipe** *(Cost: 2150)*  
+[[Blade of Alacrity]] + [[Band of Elvenskin]] + Recipe
 
 **Stats**  
 16 Agility  
