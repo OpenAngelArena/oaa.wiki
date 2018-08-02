@@ -10,10 +10,13 @@ Level 2 - [Blade of Judecca](https://github.com/OpenAngelArena/oaa/wiki/Blade-of
 **Cost:** 18500/38500
 
 ### Stats  
-50/100 Damage  
-45/55 All Stats  
-750/1250 Health  
-800/1000 Mana  
+Stats | Numbers
+---|---
+Damage | 50/100  
+All Stats | 45/55  
+Health | 750/1250  
+Mana | 800/1000  
+
 _Passive:_ Frostburn
 
 **Frostburn**  
@@ -22,3 +25,4 @@ The heal reduction decays linearly with the duration.
 
 ### Notes
 * If you are aware of the regeneration isn't reduced from the Health bar when affected, it is not a bug, it is intended.
+* Command for the item is trumps_fists.
