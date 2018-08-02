@@ -18,3 +18,6 @@ Dispellable
 Each attack burns 50/60/80/100/120 mana from the target, and deals 0.8 damage per burned mana.
 Burns 16/24/33/50/75 mana per attack from melee illusions and 8/12/16/20/30 mana per attack from ranged illusions.  
 Does not stack with other manabreak abilities.
+
+**Flavor Text**  
+*An enchanted blade that allows the user to cut straight into the enemy's soul.*
