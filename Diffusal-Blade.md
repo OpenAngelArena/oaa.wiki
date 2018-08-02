@@ -15,6 +15,6 @@ Dispellable
 ![](https://github.com/Rakkis157/oaa/raw/Rakkis157-patch-1/game/resource/flash3/images/items/cooldown.png) **15**  
 
 **Manabreak**  
-Each attack burns 50/60/80/100/120 mana from the target, and deals 0.8 damage per burned mana.  
+Each attack burns 50/60/80/100/120 mana from the target, and deals 0.8 damage per burned mana.
 Burns 16/24/33/50/75 mana per attack from melee illusions and 8/12/16/20/30 mana per attack from ranged illusions.  
 Does not stack with other manabreak abilities.
