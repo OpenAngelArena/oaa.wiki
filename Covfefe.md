@@ -1,0 +1,1 @@
+Changed to [Blade of Judecca](https://github.com/OpenAngelArena/oaa/wiki/Blade-of-Judecca) due to dead meme and soon(TM) becoming standalone
