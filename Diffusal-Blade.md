@@ -3,7 +3,7 @@ Level 1 - 2x [[Blade of Alacrity]] + [[Robe of the Magi]] + Recipe
 Level 2-5 - Diffusal Blade 1/2/3/4 + [[Upgrade Core]] 1/2/3/4 + Recipe  
 
 **Stats**  
-20/30/45/70/105 Agility
+20/30/45/70/105 Agility  
 10/15/25/35/50 Intelligence  
 Inhibit (Active)  
 Manabreak (Passive)  
