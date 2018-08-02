@@ -1,4 +1,4 @@
-**Recipe** (Cost: 2700)  
+**Recipe** *(Cost: 2700)*  
 [[Mithril Hammer]] + [[Javelin]] + Recipe  
 
 **Stats**  
