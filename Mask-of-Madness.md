@@ -1,4 +1,4 @@
-**Recipe** *(Cost: 1975/3475/6975/14975/34975)*  
+**Recipe** *(Cost: 1975/3475/6975/14975/34975 Gold)*  
 Level 1 - [[Morbid Mask]] + [[Quarterstaff]]  
 Level 2 - Mask of Madness 1/2/3/4 + [[Upgrade Core]] 1/2/3/4 + Recipe
 
