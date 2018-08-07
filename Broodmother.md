@@ -1,7 +1,7 @@
 **Black Arachnid**, the **Broodmother**, is a melee agility hero who is pretty mobile and capable to dish out lots of damage with lifesteal and burst in hand.
 
 ## Difference to vanilla
-* 
+* No notable changes
 
 ## Abilities
 ### Q: Spawn Spiderlings
