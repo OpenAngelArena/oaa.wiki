@@ -63,9 +63,12 @@ Batrider takes to the skies, laying down a trail of flames from the air. The fir
 \---
 
 ### R: Flaming Lasso
-225 mana || 100/80/60/60/60 cooldown
-
-Ability: Target Unit || Affects: Enemies || Damage Type: Magical || Pierces Spell Immunity: Yes || Dispellable: with strong dispels
+Ability: Target Unit  
+Affects: Enemies  
+Damage Type: Magical  
+Pierces Spell Immunity: Yes  
+Dispellable: with strong dispels  
+225 mana || 100/80/60/60/60 cooldown  
 
 Lassoes an enemy and drags them in Batrider's wake. Victims cannot be dragged over impassable terrain. Dragged units cannot move, attack, or use abilities. Teleporting or blinking will break the lasso.
 
