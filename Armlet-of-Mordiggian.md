@@ -1,6 +1,6 @@
 **Recipes** (Cost: 2380/3880/7380/15380/35380)  
 Level 1 - [[Helm of Iron Will]] + [[Gloves of Haste]] + [[Blades of Attack]] + Recipe  
-Level 2-5 - [[Armlet of Mordiggan]] 1/2/3/4 + [[Upgrade Core]] 1/2/3/4 + Recipe  
+Level 2-5 - Armlet of Mordiggan 1/2/3/4 + [[Upgrade Core]] 1/2/3/4 + Recipe  
 
 **Stats**  
 9/15/20/30/45 Damage  
