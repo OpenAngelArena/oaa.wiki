@@ -154,6 +154,7 @@
 [[Hurricane Pike]]  
 [[Shiva's Guard]]  
 [[Bloodstone]]  
+[[Aeon Disk]]  
 [[Linken's Sphere]]  
 [[Manta Style]]  
 [[Heart of Tarrasque]]  
@@ -180,9 +181,8 @@
 # [[OAA Added Items]]
 ***
 [[Bubble Orb]]  
+[[Blade of Judecca]]
 [[Charge BKB]]  
-[[Cores]]  
-[[Covfefe]]  
 [[Dagger of Moriah]]  
 [[Dispel Orb]]     
 [[Divine Reflection Shard]]  
