@@ -1,5 +1,5 @@
 **Recipe** (Cost:)  
-Level 3-5 - [[Eye of Skadi]] Level 2/3/4  + [[Upgrade Core]] 2/3/4 + Recipe
+Level 3-5 - [[Eye of Skadi]] Level 2/3/4  + [[Upgrade Core]] 2/3/4 + Recipe  
 Level 3-5 - [[Heaven's Halberd]] Level 2/3/4  + [[Upgrade Core]] 2/3/4 + Recipe  
 
 **Stats**  
