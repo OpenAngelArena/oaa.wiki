@@ -52,10 +52,9 @@ The life blood of the Dragon improves health regeneration and strengthens armor.
 \---
 
 ### R: Elder Dragon Form
-50 mana || 115 cooldown
-
 Ability: No Target (<u>Max level</u>: Passive)  
 Affects: Self  
+50 mana || 115 cooldown  
 
 Dragon Knight takes the form of one of three powerful elder dragons, increasing his speed, and Dragon Tail's range, while granting him new powers.
 
