@@ -1,6 +1,7 @@
 **Clinkz**, the **Bone Fletcher**, is a ranged agility hero who is capable to kill a lone enemy while taking no damage and quickly escape from threats.
 
 ## Difference to vanilla
+* Strafe attack speed bonus reduced.
 * Added Dark Pact max health gain and damage gain.
 * Talent changes for balancing.
 
@@ -14,7 +15,7 @@ Dispellable: Yes
 Clinkz nimbly attacks with a barrage of arrows. Dramatically increases attack speed for a short time and grants Clinkz the ability to automatically dodge projectiles.
 
 **Cast Point**: 0  
-**Attack Speed Bonus**: 110/160/210/260/320/380  
+**Attack Speed Bonus**: 80/130/180/230/280/330  
 **Duration**: 3.5  
 
 \---
