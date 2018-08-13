@@ -64,15 +64,15 @@ Splits Brewmaster into elements, forming 3 specialized warriors, adept at surviv
 
 **Cast Point**: 0.65  
 **Split Time**: 0.6  
-Duration: 16/18/20/22/25  
+**Duration**: 16/18/20/22/24  
 _Aghanim's Scepter_ grants Earth Thunder Clap, Storm Drunken Haze, and Fire Drunken Brawler  
 
 \---
 
 #### Earth
-Health: 1500/2200/3000/4500/10500 (Talent 3000/3700/4500/6000/12000)  
+Health: 1500/2200/3000/8000/15000 (Talent 3000/3700/4500/9500/16500)  
 Mana: 400/500/600/600/600  
-Damage: 25/55/85/145/385 ‒ 35/65/95/155/395  
+Damage: 25/55/85/245/585 ‒ 35/65/95/255/595  
 **Spell Immunity**: Immune to spells (100% magic resistance).  
 **Hurl Boulder**: Throws a boulder at a unit, doing damage and stunning it. 
 * Ability: Target Unit  
@@ -87,9 +87,10 @@ Damage: 25/55/85/145/385 ‒ 35/65/95/155/395
 \---
 
 #### Storm
-Health: 1000/1500/1900/2800/6400 (Talent 2500/3000/3400/4300/7900)  
+Health: 1000/1500/1900/6000/10000 (Talent 2500/3000/3400/4300/7900)  
 Mana: 500/750/750/1000/1600  
-Damage: 15/35/55/95/255 ‒ 25/45/65/105/265  
+Range: 600
+Damage: 15/35/55/195/355 ‒ 25/45/65/205/365  
 **Dispel Magic**: Damages summoned units in an area and purges most buffs or debuffs.  
 * Ability: Target Area  
 * Affects: Allies/Enemies  
@@ -126,9 +127,10 @@ Damage: 15/35/55/95/255 ‒ 25/45/65/105/265
 \---
 
 #### Fire
-Health: 1300/1300/1300/2600/5200 (Talent 2800/2800/2800/3100/6700)  
+Health: 1300/1300/1300/4000/5200 (Talent 2800/2800/2800/5500/6700)  
 Mana: 0  
-Damage: 75/115/155/235/555 ‒ 85/125/165/245/565  
+Base Attack Time: 1.35/1.35/1.35/1.05/0.75
+Damage: 75/115/155/335/655 ‒ 85/125/165/345/665  
 **Permanent Immolation**: Burns nearby enemy units.  
 * Ability: Aura  
 * Affects: Enemies  
