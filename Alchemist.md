@@ -1,7 +1,9 @@
 **Razzil Darkbrew**, the **Alchemist**, is a melee strength hero who is capable to farm quickly and dominate as he gets bigger and bigger every second. He has an innate ability which allows you to give _Aghanim's Scepter_ to allies and gives the ally Scepter upgrade and stats.
 
 ## Difference to vanilla
-* No notable changes.
+* Greevil's Greed bonus gold increased.
+* Greevil's Greed has no bonus gold cap. 
+* Greevil's Greed bounty multiplier greatly increased.
 
 ## Abilities
 ### Q: Acid Spray
@@ -58,9 +60,8 @@ Alchemist synthesizes additional gold from his enemies and bounty runes. With ea
 
 **Stack Duration**: 40  
 **Base Gold Bonus**: 4  
-**Extra Gold Bonus per Stack**: 4  
-**Gold Bonus Cap**: 20/24/28/32/60/88  
-**Bounty Rune Multiplier**: 3.5  
+**Extra Gold Bonus per Stack**: 4/8/12/16/32/64  
+**Bounty Rune Multiplier**: 10  
 **Note**:  
 - All stacks work fully independently from each other. They last 30 seconds each and do not refresh each other.
 - Alchemist himself has to last hit to gain a stack, last hits with other owned units does not add to his stack.  
