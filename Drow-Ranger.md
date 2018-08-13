@@ -2,6 +2,7 @@
 
 ## Difference to vanilla
 * Gust silence duration reduced.
+* Markmanship Agility bonus increased.
 
 ## Abilities
 ### Q: Frost Arrows 
@@ -56,7 +57,7 @@ Affects: Self
 Drow's experiences in battle improve her accuracy and effectiveness in combat, providing a passive bonus to Agility. Grants no bonus if there are enemy heroes within 400 range.
 
 **Enemy Hero Search Radius**: 400  
-**Agility Bonus**: 40/60/80/180/280 (Talent 60/80/100/200/300)  
+**Agility Bonus**: 40/80/120/200/280 (Talent 60/100/140/220/300)  
 **Splinter Search Radius**: 0 (_Aghanim's Scepter_: 375)  
 **Max Splinter Targets**: 0 (_Aghanim's Scepter_: 2)  
 **Splinter Damage Reduction**: 0 (_Aghanim's Scepter_: 50%)  
