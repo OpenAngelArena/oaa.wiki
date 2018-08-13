@@ -1,6 +1,7 @@
 **Davion**, the **Dragon Knight**, is a melee strength hero who is capable to carry the team while being tanky as well.
 
 ## Difference to vanilla
+* Dragon Blood regen and armor increased.
 * Elder Dragon Form has proc chance at level 4 and turn into passive at level 5.
 * XP or gold talent changes.
 
@@ -46,8 +47,8 @@ Affects: Self
 
 The life blood of the Dragon improves health regeneration and strengthens armor.
 
-**Health Regen Bonus**: 4/6/8/10/20/30 (Talent 8/12/16/20/40/60)  
-**Armor Bonus**: 3/6/9/12/26/42 (Talent 6/12/18/24/52/84)  
+**Health Regen Bonus**: 6/8/10/12/24/36 (Talent 8/12/16/20/40/60)  
+**Armor Bonus**: 6/9/12/15/30/45 (Talent 6/12/18/24/52/84)  
 
 \---
 
@@ -61,7 +62,7 @@ Dragon Knight takes the form of one of three powerful elder dragons, increasing 
 * LEVEL 1 Green Dragon - Corrosive Breath: attacks deal 20 poison damage per second for 5 seconds. Works on structures.
 * LEVEL 2 Red Dragon - Splash Attack: attacks damage all enemy units in a 300 radius, with Corrosive Breath added to the targets.
 * LEVEL 3 Blue Dragon - Frost Breath: slows movement speed by 30% and attack speed by 30 of enemy units in Splash Attack range for 3 seconds, with Corrosive Breath added to the targets.
-* LEVEL 4 King Blue Dragon - Draconic Rage: attacks have a 20% chance to transform Dragon Knight for 2 seconds. During Elder Dragon Form, its duration is extended instead.
+* LEVEL 4 King Blue Dragon - Draconic Rage: attacks have a 40% chance to transform Dragon Knight for 2 seconds. During Elder Dragon Form, its duration is extended instead.
 * LEVEL 5 Emperor King Blue Dragon - Draconic Rebirth: Elder Dragon Form becomes permanent, losing Dragonic Rage.  
 
 **Cast Point**: 0  
@@ -74,7 +75,7 @@ Dragon Knight takes the form of one of three powerful elder dragons, increasing 
 **Frost Move Speed Slow**: 30%  
 **Frost Attack Speed Slow**: 30  
 **Frost Duration**: 3  
-**Rage Chance**: 20%  
+**Rage Chance**: 40%  
 **Rage Duration**: 2  
 
 ## Talents
