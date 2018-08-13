@@ -1,7 +1,9 @@
 **Dazzle**, the **Shadow Priest**, is a ranged intelligence hero whose abilities are used to save teammates and help them finish in the fight.
 
 ## Difference to vanilla
-* No notable changes.
+* Poison Touch target increased.
+* Shadow Wave bounce reduced.
+* Shadow Wave Heal and Damage increased.
 
 ## Abilities
 ### Q: Poison Touch
@@ -19,7 +21,7 @@ Releases a cone of poisonous magic that strikes multiple enemy units. Deals dama
 **Starting Radius**: 200  
 **Max Distance**: 500  
 **End Radius**: 300  
-**Number of Targets**: 2/4/6/8/10/12  
+**Number of Targets**: 8  
 **Damage per Second**: 16/28/40/52/136/220 (Talent 61/73/85/97/181/265)  
 **Movement Speed Slow**: 14%/16%/18%/20%/22%/24%  
 **Duration**: 4/5/6/7/9/11  
@@ -54,8 +56,8 @@ Sends out a bolt of power that arcs between allies, healing them while damaging 
 **Cast Point**: 0.3  
 **Damage Radius**: 185  
 **Bounce Distance**: 475  
-**Number of Bounces**: 3/4/5/6/8/16  
-**Heal and Damage**: 80/100/120/140/310/480 (Talent 100/120/140/160/330/500)  
+**Number of Bounces**: 2/3/4/5/6/7  
+**Heal and Damage**: 80/120/160/200/400/600 (Talent 100/140/180/220/420/620)  
 
 \---
 
