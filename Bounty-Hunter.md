@@ -1,6 +1,7 @@
 **Gondar**, the **Bounty Hunter**, is a melee agility hero whose abilities are pretty good at knowing enemy positions and finishing them off.
 
 ## Difference to vanilla
+* Shadow Walk duration decreased.
 * Track bonus gold increased.
 
 ## Abilities
@@ -48,7 +49,7 @@ Bounty Hunter becomes invisible and gains the ability to move through other unit
 **Cast Point**: 0  
 **Fade Time**: 1/0.75/0.5/0.25/0.1/0  
 **Damage**: 30/60/90/120/260/400  
-**Duration**: 20/25/30/35/45/85  
+**Duration**: 30  
 
 ### R: Track
 Ability: Target Unit  
@@ -63,8 +64,8 @@ Tracks an enemy hero, granting True Sight of the target, and information on how 
 **Cast Point**: 0.3  
 **Speed Radius**: 900  
 **Move Speed Bonus**: 16%/18%/20%/25%/30%  
-**Self Bonus Gold**: 500/1000/1500/3000/4500 (Talent 800/1300/1800/3300/4800)  
-**Allies Bonus Gold**: 250/500/750/1500/2250 (Talent 550/800/1050/1800/2550)  
+**Self Bonus Gold**: 1000/2000/3000/6000/9000 (Talent 1300/2300/3300/6300/9300)  
+**Allies Bonus Gold**: 500/1000/1500/3000/4500 (Talent 800/1300/1800/3300/4800)  
 **Debuff Duration**: 30  
 
 ## Talents
