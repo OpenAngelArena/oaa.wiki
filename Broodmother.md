@@ -1,7 +1,7 @@
 **Black Arachnid**, the **Broodmother**, is a melee agility hero who is pretty mobile and capable to dish out lots of damage with lifesteal and burst in hand.
 
 ## Difference to vanilla
-* No notable changes
+* Max amount of Spin Web rescaled.
 
 ## Abilities
 ### Q: Spawn Spiderlings
@@ -40,7 +40,7 @@ Spins a large web that grants Broodmother a passive movement speed increase, giv
 **Cast Range**: 1000  
 **Cast Point**: 0.4  
 **Number of Web Charges**: 2/4/6/8/12/28  
-**Max Amount of Webs**: 2/4/6/8/12/28  
+**Max Amount of Webs**: 6/8/10/12/14/16  
 **Health Regen Bonus**: 3/5/7/9/19/29  
 **Move Speed Bonus**: 25%/40%/55%/70%/90%/120%  
 **Note**:  
