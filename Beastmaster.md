@@ -1,6 +1,7 @@
 Karroch, The Beastmaster, is a melee strength hero that needs little bit of micro so you can gain more advantage.
 
 ## Difference to vanilla
+* Wild Axes Damage increased.
 * XP or gold talent changes.
 
 ## Abilities
@@ -18,7 +19,7 @@ Beastmaster sends his axes flying and calls them home again, slicing through ene
 **Axes Radius**: 175  
 **Axes Spread Distance**: 450  
 **Axes Travel Distance**: 1500  
-**Damage per Axe**: 30/60/90/120/270/420 (Talent 110/140/170/200/350/500)  
+**Damage per Axe**: 40/80/120/160/360/560 (Talent 120/160/200/240/440/640)  
 **Damage Amplification per Stack**: 6%/8%/10%/12%/15%/18%  
 **Stack Duration**: 10  
 **Note**:
@@ -48,10 +49,11 @@ Neutral spawns one of these:
 
 **Cast Point**: 0.3  
 **Duration**: 60  
-**Boar HP**: 200/300/400/500/1000/3000  
-**Boar Damage**: 20/30/40/50/150/500  
+**Boar HP**: 200/300/400/500/2500/5000  
+**Boar Damage**: 20/30/40/50/250/500  
 **Boar Slow**: 10/20/30/40/100/160 
-**Hawk HP**: 350
+**Hawk HP**: 350  
+**Hawk Vision**: 1000/1000/1000/1000/2000/3000  
 
 \---
 
