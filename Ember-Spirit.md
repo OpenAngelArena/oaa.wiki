@@ -1,7 +1,7 @@
 **Xin**, the **Ember Spirit**, is a melee agility hero who shows up when you least expect it.
 
 ## Difference to vanilla
-* 
+* No notable changes.
 
 ## Abilities
 ### Q: Searing Chains
