@@ -4,6 +4,6 @@
 * When combined with certain items, can upgrade them by one level, up to Level 2. 
 * This is the Lowest Upgrade Core level.
 * You can use any higher level core as an Upgrade Core 1. 
-* Generally, items that upgraded to Level 4 has a recipe that costs 1500 gold.
+* Upgrade Cores tell the cost of recipe from Upgrade Core gold cost.
 * Upgrade Cores are not shareable or sold at shops.
 * You can obtain Upgrade Core 1 from slaying Tier 1 Bosses (Roshan, Simple Boss 1, or Simple Boss 5).
