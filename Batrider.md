@@ -1,7 +1,9 @@
 Batrider is a ranged intelligence hero that is very good to isolate a hero with ease.
 
 ## Difference to vanilla
-* No notable changes.
+* Firefly Damage slightly increased.
+* Flamebreak Damage increased.
+* Flaming Lasso cooldown reduced.
 
 ## Abilities
 ### Q: Sticky Napalm
@@ -37,7 +39,7 @@ Hurls an explosive cocktail that explodes when it reaches the target location, k
 
 **Cast Range**: 1500  
 **Cast Point**: 0.2  
-**Damage per Second**: 25/30/35/40/65/90  
+**Damage per Second**: 25/30/45/55/95/135  
 **Damage Duration**: 4/5/6/7/8/9 (Talent 6/7/8/9/10/11)  
 **Radius**: 375  
 **Max Knockback Distance**: 400  
@@ -56,7 +58,7 @@ Dispellable: No
 Batrider takes to the skies, laying down a trail of flames from the air. The fire damages any enemies it touches, and destroys trees below Batrider. While flying, Batrider gains unobstructed movement and vision.
 
 **Cast Point**: 0  
-**Damage per Second**: 10/30/50/70/170/270  
+**Damage per Second**: 20/40/60/80/180/280  
 **Radius**: 200  
 **Duration**: 18 (Talent 26)  
 
@@ -68,7 +70,7 @@ Affects: Enemies
 Damage Type: Magical  
 Pierces Spell Immunity: Yes  
 Dispellable: with strong dispels  
-225 mana || 100/80/60/60/60 cooldown  
+225 mana || 60 cooldown  
 
 Lassoes an enemy and drags them in Batrider's wake. Victims cannot be dragged over impassable terrain. Dragged units cannot move, attack, or use abilities. Teleporting or blinking will break the lasso.
 
