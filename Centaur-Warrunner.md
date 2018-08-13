@@ -1,7 +1,7 @@
 Bradwarden, the Centaur Warrunner is a melee strength hero that is able to tank damage and going quick as if it just happened.
 
 ## Difference to vanilla
-* No notable changes.
+* Hoof Stomp stun reduced.
 
 ## Abilities
 ### Q: Hoof Stomp
@@ -16,7 +16,7 @@ Slams the ground, stunning and damaging nearby enemy units.
 **Cast Point**: 0.5  
 **Radius**: 315  
 **Damage**: 100/150/200/250/500/750  
-**Stun Duration**: 2.0/2.25/2.5/2.75/2.75/2.75 (Talent 3.5/3.75/4/4.25/4.25/4.25)
+**Stun Duration**: 1.75/2/2.25/2.5/2.5/2.5 (Talent 3.25/3.5/3.75/4/4/4)
 
 \---
 
