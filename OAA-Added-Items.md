@@ -18,7 +18,6 @@
 [[Refresher Orb]]  
 [[Regeneration Crystal]]  
 [[Satanic Core]]    
-[[Shroud of Shadows]]  
 [[Stoneskin Armor]]  
 [[Staquila]]  
 [[Spectaquila]]   
