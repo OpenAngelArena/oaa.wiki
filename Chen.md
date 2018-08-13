@@ -1,7 +1,8 @@
 **Chen**, the **Holy Knight**, is a ranged intelligence hero that only be able to reach his maximum potential if one managed to micro perfectly.
 
 ## Difference to vanilla.
-* Holy Persuasion scales as the creeps also scaling if stacked.
+* Holy Persuasion health min increased to scale with the creeps.
+* Hand of God cooldown decreased.
 
 ## Abilities
 ### Q: Penitence
@@ -49,7 +50,7 @@ Chen takes control of an enemy or neutral creep. If the persuaded creep's base h
 **Cast Range**: 600  
 **Cast Point**: 0.3  
 **Max Units**: 1/2/3/4/5/6 (Talent 5/6/7/8/9/10)  
-**Minimum Base Health**: 700/800/900/1000/5000/10000 (Talent 1700/1800/1900/2000/6000/11000)  
+**Minimum Base Health**: 700/1400/2100/2800/5000/10000 (Talent 1700/2400/3100/3800/6000/11000)  
 **Teleport Delay**: 6  
 **Note**:  
 - Aghanim's Scepter allows ancient creeps to be persuaded per 1 level of Hand of God.
@@ -59,7 +60,7 @@ Chen takes control of an enemy or neutral creep. If the persuaded creep's base h
 ### R: Hand of God
 Ability: No Target  
 Affects: Allied Heroes  
-200/300/400/900/1400 mana || 160/140/120/115/110 cooldown  
+200/300/400/900/1400 mana || 80 cooldown  
 
 Heals all allied heroes on the map as well as all units under Chen's control.
 
