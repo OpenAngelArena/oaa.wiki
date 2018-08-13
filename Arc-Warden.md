@@ -1,7 +1,7 @@
-Zet, The Arc Warden, is an agility hero that requires good micromanagement to win the game easily.
+**Zet**, The **Arc Warden**, is an agility hero that requires good micromanagement to win the game easily.
 
 ## Difference to vanilla
-* No notable changes.
+* Spark Wraith damage increased.
 
 ## Abilities
 ### Q: Flux 
@@ -56,7 +56,7 @@ Summons a Spark Wraith that slowly materializes and patrols a targeted area unti
 **Search Radius**: 375  
 **Wraith Duration**: 50  
 **Wraith Speed**: 400  
-**Damage**: 100/160/220/280/560/880 (Talent 450/510/570/630/910/1230)  
+**Damage**: 150/225/300/375/775/1175 (Talent 500/575/650/725/1125/1525)  
 **Slow Duration**: 0.4/0.5/0.6/0.7/1.2/1.7  
 
 \---
