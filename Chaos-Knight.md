@@ -1,7 +1,7 @@
 **Chaos Knight** is a melee strength hero that has lots of RNG and damage output.
 
 ## Difference to vanilla
-* No notable changes.
+* Phantasm cooldown reduced.
 
 ## Abilities
 ### Q: Chaos Bolt
@@ -18,7 +18,7 @@ Throws a mysterious bolt of energy at the target unit. It stuns for a random dur
 **Stun min**: 1/1/1/2/2/2  
 **Stun max**: 2/3/4/4/5/5 (Talent 4/5/6/6/7/7)  
 **Damage min**:75/100/125/150/200/400  
-**Damage max**: 200/225/250/275/325/525   
+**Damage max**: 200/225/250/275/425/575   
 
 \---
 
@@ -54,7 +54,7 @@ Each of Chaos Knight's attacks has a chance to deal bonus damage, also causing t
 ### R: Phantasm
 Ability: No Target (_Aghanim's Scepter_: Target Unit)  
 Affects: Self (_Aghanim's Scepter_: Allied Heroes)  
-125/200/275/625/1025 mana || 145 cooldown (_Aghanim's Scepter_: 110)  
+125/200/275/475/675 mana || 100 cooldown (_Aghanim's Scepter_: 70)  
 
 Summons several phantasmal copies of the Chaos Knight from alternate dimensions. There is a 50% chance an extra phantasm will be summoned. The phantasms deal 100% damage, but take 260% damage.
 
