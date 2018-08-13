@@ -1,7 +1,7 @@
 **Mogul Khan**, the **Axe**, is a melee strength hero that is excel at tanking, initiating, and finishing off enemies.
 
 ## Difference to vanilla
-* No notable changes.
+* Culling Blade kill threshold increased.
 
 ## Abilities
 ### Q: Berserker's Call
@@ -70,7 +70,7 @@ Axe spots a weakness and strikes, instantly killing an enemy unit with low healt
 **Cast Range**: 150  
 **Cast Point**: 0.3  
 **Damage**: 150/250/300/550/800  
-**Insta-Kill Health Threshold**: 250/325/400/775/1150  
+**Insta-Kill Health Threshold**: 350/550/750/1050/1450  
 **Insta-Kill Battle Hunger Apply Range**: 0 (_Aghanim's Scepter_: 700)  
 **Insta-Kill Movement speed Bonus Radius**: 900  
 **Insta-Kill Movement Speed Bonus**: 30%  
