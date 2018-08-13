@@ -1,7 +1,8 @@
 **Rylai**, the **Crystal Maiden**, is a ranged intelligence who is well-known for being a support hero in town.
 
 ## Difference to vanilla
-* No notable changes.
+* Crystal Nova cooldown reduced.
+* Crystal Nova damage increased.
 
 ## Abilities
 ### Q: Crystal Nova
@@ -9,14 +10,14 @@ Ability: Target Area
 Affects: Enemies  
 Damage Type: Magical  
 Pierces Spell Immunity: No  
-130/140/150/160/200/240 mana || 11/10/9/8/8/8 cooldown  
+130/140/150/160/200/240 mana || 8 cooldown  
 
 A burst of damaging frost slows enemy movement and attack rate in the targeted area.
 
 **Cast Range**: 700  
 **Cast Point**: 0.3  
 **Radius**: 425  
-**Damage**: 130/170/210/260/520/780 (Talent 430/470/510/560/820/1080)  
+**Damage**: 130/200/270/340/740/1140 (Talent 430/500/570/640/1040/1440)  
 **Move Speed Slow**: 20%/30%/40%/50%/55%/65%  
 **Attack Speed Slow**: 20/30/40/50/55/65  
 **Slow Duration**: 4.5  
