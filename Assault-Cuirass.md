@@ -1,7 +1,7 @@
 **Recipe**  
-Level 1 - [[Platemail]] + [[Chainmail]] + [[Hyperstone]] + [[Recipe]]  
+Level 1 - [[Platemail]] + [[Chainmail]] + [[Hyperstone]] + Recipe  
 Level 2-5 - Assault Cuirass 1/2/3/4 + [[Upgrade Core]] 1/2/3/4 + Recipe  
-Level 3-5 - [[Blademail]] 2/3/4 + Upgrade Core 2/3/4 + Recipe  
+Level 3-5 - [[Blade Mail]] 2/3/4 + Upgrade Core 2/3/4 + Recipe  
 
 **Stats**  
 30/40/50/65/80 Attack Speed  
