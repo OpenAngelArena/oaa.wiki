@@ -1,21 +1,19 @@
-**Recipe (Level 1):** Soul Booster + Ogre Axe + Blade of Alacrity + Staff of Wizardry  
-
-**Recipe (Level 2/3/4/5):** Aghanim's Scepter (Level 1/2/3/4) + Upgrade Core 1/2/3/4 + Recipe  
-
-**Cost:** 4200/5700/9200/17200/37200 Gold
+**Recipe** (Cost: 4200/5700/9200/17200/37200 Gold)  
+Level 1 - [[Soul Booster]] + [[Ogre Club]] + [[Blade of Alacrity]] + [[Staff of Wizardry]]  
+Level 2-5 - Aghanim's Scepter (Level 1/2/3/4) + [[Upgrade Core]] 1/2/3/4 + Recipe  
   
-**Stats:**  
+**Stats**  
 10/20/30/40/50 All Attributes  
 175/250/400/600/800 Health  
 175/250/400/600/800 Mana  
 Ultimate Upgrade (Passive)  
 Talent Booster (Passive) 
  
-**Ultimate Upgrade:**  
+**Ultimate Upgrade**  
 Upgrades the ultimate, and some abilities, of certain heroes.  
 
-**Talent Booster:**  
+**Talent Booster**  
 Enables both talent options for up to level 0/10/15/20/25  
 
-**Flavor Text:**  
+**Flavor Text**  
 _The scepter of a wizard with demigod-like powers._
