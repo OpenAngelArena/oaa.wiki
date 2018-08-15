@@ -2,6 +2,7 @@
 
 ## Difference to vanilla
 * Phantasm cooldown reduced.
+* Phantasm illusion duration reduced.
 
 ## Abilities
 ### Q: Chaos Bolt
@@ -62,7 +63,7 @@ Summons several phantasmal copies of the Chaos Knight from alternate dimensions.
 **Cast Point**: 0.4  
 **Number of Illusions**: 1/2/3/4/6  
 **Extra Illusion Chance**: 50%  
-**Illusion Duration**: 42  
+**Illusion Duration**: 28  
 
 ## Talents
 <br> | Talents | <br>
