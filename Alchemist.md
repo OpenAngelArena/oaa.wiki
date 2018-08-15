@@ -60,7 +60,7 @@ Alchemist synthesizes additional gold from his enemies and bounty runes. With ea
 
 **Stack Duration**: 40  
 **Base Gold Bonus**: 4  
-**Extra Gold Bonus per Stack**: 4/8/12/16/32/64  
+**Extra Gold Bonus per Stack**: 4/6/8/10/24/48  
 **Bounty Rune Multiplier**: 10  
 **Note**:  
 - All stacks work fully independently from each other. They last 30 seconds each and do not refresh each other.
