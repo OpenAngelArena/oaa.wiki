@@ -1,6 +1,7 @@
 Anti-Mage is an melee agility hero who, as the name says, has abilities that tortures spellcasters.
 
 ## Difference from vanilla
+* Base Attack Time reduced from 1.4 to 1.5
 * Spell Shield Magic Resistance slightly reduced.
 * Spell Shield Shield duration increased.
 * Mana Void radius reduced.
