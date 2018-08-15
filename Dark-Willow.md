@@ -1,6 +1,8 @@
 **Mireska Sunbreeze**, the **Dark Willow**, is a ranged intelligence hero who excels at disabling enemies.
 
 ## Difference to vanilla
+* Movement Speed increased to 320.
+* Attack Range increased to 550.
 * XP or gold talent changes.
 
 ## Abilities
