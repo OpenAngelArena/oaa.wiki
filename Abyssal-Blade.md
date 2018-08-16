@@ -1,8 +1,9 @@
 ![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/abyssal_blade.png)![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/abyssal_blade_2.png)![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/abyssal_blade_3.png)![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/abyssal_blade_4.png)![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/abyssal_blade_5.png)
 
 **Recipe** (Cost:)  
-Level 3-5 - [[Eye of Skadi]] Level 2/3/4  + [[Upgrade Core]] 2/3/4 + Recipe  
-Level 3-5 - [[Heaven's Halberd]] Level 2/3/4  + [[Upgrade Core]] 2/3/4 + Recipe  
+Level 3-5 - [[Eye of Skadi]] 2/3/4  + [[Upgrade Core]] 2/3/4 + Recipe  
+Level 3-5 - [[Heaven's Halberd]] 2/3/4  + Upgrade Core 2/3/4 + Recipe  
+Level 4-5 - Abyssal Blade 3/4 + Upgrade Core 3/4 + Recipe 
 
 **Stats**  
 25/45/70/105/140 Damage  
