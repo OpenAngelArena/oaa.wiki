@@ -1,3 +1,5 @@
+![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/battle_fury.png)![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/battle_fury_2.png)![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/battle_fury_3.png)![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/battle_fury_4.png)![](https://github.com/OpenAngelArena/oaa/blob/master/game/resource/flash3/images/items/custom/battle_fury_5.png)
+
 **Recipe** (Cost:)  
 Level 2-5 - [[Desolator]] 1/2/3/4 + [[Upgrade Core]] 1/2/3/4 + Recipe  
 Level 3-5 - Battle Fury 2/3/4 + Upgrade Core 2/3/4 + Recipe  
