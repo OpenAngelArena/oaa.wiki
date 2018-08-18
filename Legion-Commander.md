@@ -1,6 +1,7 @@
 **Tresdin**, the **Legion Commander**, is a melee strength hero who excels at attacking one enemy, one at a time or lots of weak enemies.
 
 ## Difference to vanilla
+* Moment of Courage cooldown to proc reduced.
 * XP or gold talent changes.
 
 ## Abilities
