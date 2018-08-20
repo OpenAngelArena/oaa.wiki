@@ -1,4 +1,4 @@
-**Sylla**, the **Lone Druid**, is a melee agility hero who has a companion, which doesn't really make him lonely.
+**Sylla**, the **Lone Druid**, is a ranged agility hero who has a companion, which doesn't really make him lonely.
 
 ## Difference to vanilla
 * Huge buff to bear and summon cooldown reduced.
