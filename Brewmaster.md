@@ -58,20 +58,21 @@ Gives a chance to avoid attacks and to deal critical damage. Drunken Brawler wil
 ### R: Primal Split
 Ability: No Target  
 Affects: Self  
-125/150/175/300/425 mana || 140/120/100/95/90 cooldown  
+125/150/175/300/425 mana || 140/120/100/100/100 cooldown  
 
 Splits Brewmaster into elements, forming 3 specialized warriors, adept at survival. If any of them survive until the end of their summoned timer, the Brewmaster is reborn.
 
 **Cast Point**: 0.65  
 **Split Time**: 0.6  
-**Duration**: 16/18/20/22/24  
+**Duration**: 16/18/20/20/20  
 _Aghanim's Scepter_ grants Earth Thunder Clap, Storm Drunken Haze, and Fire Drunken Brawler  
 
 \---
 
 #### Earth
 Health: 1500/2200/3000/8000/15000 (Talent 3000/3700/4500/9500/16500)  
-Mana: 400/500/600/600/600  
+Mana: 400/500/600/800/1400  
+Armor: 5/5/5/10/15  
 Damage: 25/55/85/245/585 ‒ 35/65/95/255/595  
 **Spell Immunity**: Immune to spells (100% magic resistance).  
 **Hurl Boulder**: Throws a boulder at a unit, doing damage and stunning it. 
