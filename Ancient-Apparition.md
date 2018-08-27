@@ -30,7 +30,7 @@ Places a frozen hex on an enemy unit that deals damage over time, but can be dis
 Ability: Target Area  
 Affects: Enemies/Self  
 Pierces Spell Immunity: No  
-65/80/95/110/220/440 mana || 4 cooldown (Talent 1.5)  
+65/80/95/110/220/440 mana || 6 cooldown (Talent 3.5)  
 
 Creates a vortex of icy energy that slows movement speed and increases magic damage done in its range. Ancient Apparition gains movement speed in its range.
 
@@ -80,7 +80,7 @@ Launches a tracer towards any location of the battlefield, which must be trigger
 **Max Blast Radius**: 1000  
 **Projectile Radius**: 275  
 **Damage per Second**: 12.5/20/32/46/60  
-**Health Shatter Threshold**: 8%/9%/10%/11%/12% (Talent 12%/13%/14%/15%/16%)  
+**Health Shatter Threshold**: 0% (Talent 4%)  
 **Frostbitten Duration**: 9/10/11/12/13 (_Aghanim's Scepter_: 17)   
 **Note**:
 - After casting Ice Blast, it can be casted again to release the Ice Blast.
