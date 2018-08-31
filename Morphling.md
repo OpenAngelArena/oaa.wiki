@@ -1,7 +1,7 @@
 **Morphling** is a ranged agility hero who is very slippery with the skills available.
 
 ## Difference to vanilla
-* No notable changes.
+* Waveform damage increased.
 
 ## Abilities
 ### Q: Waveform
