@@ -20,7 +20,7 @@ Morphling dissolves into liquid and surges forward, damaging enemy units in his 
 **Damage**: 100/175/250/325/675/1050  
 **Number of Charges**: 0 (Talent 2)  
 **Note**:  
-* If level 20 talent is taken, waveform performs right click attacks to enemies in range.
+* If the level 20 left talent is taken, waveform performs right click attacks to enemies in range.
 
 \---
 
@@ -36,12 +36,13 @@ Launches a surge of water toward an enemy unit, dealing base damage plus additio
 **Cast Range**: 600/700/800/900/1000/1250  
 **Cast Point**: 0.25  
 **Number of Targets**: 1 (Talent 4)  
-**Other Target Range Buffer**: 300  
+**Other Target Range Buffer**: 0 (Talent 300)  
 **Base Damage**: 100  
 **Min Bonus Damage Agility Multiplier**: 0.5  
 **Max Bonus Damage Agility Multiplier**: 1/1.5/2/2.5/4/6  
 **Note**:  
 - If another adaptive strike is casted, this adaptive strike goes under cooldown for 3 seconds if it's not on cooldown.  
+- If the level 25 talent is taken, Adaptive Strike hits 3 random enemies in range of cast range + 300.
 
 \---
 
@@ -64,6 +65,7 @@ Launches a surge of water toward an enemy unit, stunning and knocking back the t
 **Max Stun Duration**: 1.5/2/2.5/3/3.5/4  
 **Note**:  
 - If another adaptive strike is casted, this adaptive strike goes under cooldown for 3 seconds if it's not on cooldown.  
+- If the level 25 talent is taken, Adaptive Strike hits 3 random enemies in range of cast range + 300.
 
 \---
 
@@ -108,6 +110,7 @@ Dispel Type: Basic Dispel
 **Duration**: 20 (Talent 35)  
 **Note**:  
 - Morph is replaced to Morph Replicate after casted until the duration.
+- If the level 20 right talent is taken, Morph can target allies.
 
 ## Talents
 <br> | Talents | <br>
