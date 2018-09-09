@@ -54,7 +54,7 @@ Puck briefly shifts into another dimension where it is immune from harm.
 Ability: Target Area  
 Affects: Enemy Heroes  
 Damage Type: Magical  
-Pierces Spell Immunity: No  
+Pierces Spell Immunity: No (_Aghanim's Scepter_: Yes)  
 100/150/200/650/1100 mana || 70/65/60/60/60 cooldown
 
 Creates a coil of volatile magic that latches onto enemy Heroes, stunning them for 0.5 seconds and damaging them. If the enemy hero stretches the coil by moving too far away, it snaps, stunning and dealing additional damage.
