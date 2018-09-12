@@ -10,7 +10,7 @@ Ability: Target Area
 Affects: Enemies  
 Damage Type: Magical  
 Pierces Spell Immunity: No  
-130/140/150/160/200/240 mana || 8 cooldown  
+130/145/160/175/200/240 mana || 8 cooldown  
 
 A burst of damaging frost slows enemy movement and attack rate in the targeted area.
 
