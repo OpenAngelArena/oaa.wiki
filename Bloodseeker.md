@@ -18,7 +18,7 @@ Drives a unit into a bloodthirsty rage during which a unit deals, and takes, inc
 **Enemy Death Heal Radius**: 300  
 **Enemy Death Heal Percentage**: 50%  
 **Damage Amplification**: 25%/30%/35%/40%/45%/50%  
-**Max HP as Heal**: 19%/21%/23%/25%/35%/70%  
+**Max HP as Heal**: 16%/19%/22%/25%/35%/70%  
 **Duration**: 9/10/11/12/13/14  
 
 \---
