@@ -55,7 +55,7 @@ Pierces Spell Immunity: No
 Dark Willow casts an ancient fae curse on the target. After a delay, the target and nearby enemies are stunned.
 
 **Cast Range**: 600  
-**Cast Point**: 0.1  
+**Cast Point**: 0.2  
 **Radius**: 325  
 **Delay**: 4  
 **Stun Duration**: 2/2.5/3/3.5/4/4.5  
