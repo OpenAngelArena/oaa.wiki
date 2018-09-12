@@ -31,7 +31,7 @@ Ability: No Target
 Affects: Enemies  
 Damage Type: Magical  
 Pierces Spell Immunity: No  
-120/130/140/150/160/170 mana || 20/18/16/14/14/14 cooldown  
+120/130/140/150/160/170 mana || 26/22/18/14/14/14 cooldown  
 
 Summon five particle spirits that dance in a circle around Io. If a particle collides with an enemy hero, it explodes, damaging and slowing all enemy units in an area around it. Creeps take minor damage from touching a particle spirit, but do not cause them to explode. When its duration ends, any remaining Spirits explode.
 
