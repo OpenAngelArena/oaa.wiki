@@ -70,7 +70,7 @@ Clinkz consumes the target friendly or enemy creep, gaining a percent of its hit
 <br> | Talents | <br>
 ---|---|---
 Searing Arrows Multishot | <p align="center">25 | -5s Strafe Cooldown
-+20 Health Regen | <p align="center">20 | +100 Attack Range
++16 Health Regen | <p align="center">20 | +100 Attack Range
 +30 Searing Arrows<br> Damage | <p align="center">15 | 20% Evasion
 +5 Armor | <p align="center">10 | +12% Magic Resistance 
 
