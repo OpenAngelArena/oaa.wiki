@@ -98,7 +98,7 @@ The Phoenix willingly ends its current life for the chance to be reborn. Transfo
 ---|---|---
 +2% Max Health<br>Sun Ray Damage | <p align="center">25 | +3 Supernova<br>Hit Count
 +1.25s Supernova<br>Stun Duration | <p align="center">20 | +1400 Icarus Dive<br>Cast Range
-+500 Health | <p align="center">15 | +50 Fire Spirits DPS
++500 Health | <p align="center">15 | +40 Fire Spirits DPS
 +8% Spell Amplification | <p align="center">10 | +15% Magic Resistance
 
 ## Trivia
