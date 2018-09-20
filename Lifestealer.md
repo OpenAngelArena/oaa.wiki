@@ -1,7 +1,7 @@
 **N'aix**, the **Lifestealer**, is a melee strength hero who is capable to kill the most durable hero by hit them hard and get some health back for it.
 
 ## Difference to vanilla
-* No notable changes.
+* Infest works on buildings.
 
 ## Abilities
 ### Q: Rage
@@ -59,6 +59,8 @@ Lifestealer infests the body of a target unit, becoming undetectable inside. He 
 **Cast Range**: 150  
 **Radius**: 700  
 **Damage**: 150/275/400/1000/1650  
+**Note**:  
+- Infest works on buildings, except pillars and fountain.  
 
 \---
 
