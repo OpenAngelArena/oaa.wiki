@@ -3,6 +3,7 @@
 ## Difference to vanilla
 * Shadow Strike Cast Range increased.
 * Shadow Strike MS slow increased.
+* Scream of Pain mana cost rescaled.
 
 ## Abilities
 ### Q: Shadow Strike
@@ -46,7 +47,7 @@ Ability: No Target
 Affects: Enemies  
 Damage Type: Magical  
 Pierces Spell Immunity: No  
-110/120/130/140/190/240 mana || 7 cooldown  
+100/130/160/190/340/490 mana || 7 cooldown  
 
 The Queen of Pain lets loose a piercing scream around her, damaging nearby enemies.
 
