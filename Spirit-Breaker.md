@@ -1,7 +1,7 @@
 **Barathum**, the **Spirit Breaker**, is a melee strength hero who has unique bash mechanic.
 
 ## Difference to vanilla
-* Charge of Darkness cooldown reduced.
+* Charge of Darkness cooldown increased.
 * Charge of Darkness charge speed increased.
 * Greater Bash damage increased.
 * Nether Strike cooldown reduced.
@@ -11,7 +11,7 @@
 Ability: Target Unit  
 Affects: Self/Enemies  
 Pierces Spell Immunity: No  
-100 mana || 8 cooldown  
+100 mana || 17/14/11/8/8/8 cooldown  
 
 Spirit Breaker fixes his sight on an enemy unit and starts charging through all objects. All enemy units passed through and the targeted unit will be hit by a Greater Bash. If the targeted unit dies, Spirit Breaker will change his target to the nearest enemy unit to that location.
 
@@ -52,7 +52,7 @@ Dispellable: with strong dispels
 Gives a chance to stun and knockback an enemy unit on an attack, as well as gaining bonus movement speed after a bash occurs. Deals a percentage of movement speed as damage.
 
 **Proc Chance**: 17% (Talent 42%)  
-**Move Speed as Damage**: 30%/50%/70%/90%/150%/210% (Talent 60%/80%/100%/120%/180%/240%)  
+**Move Speed as Damage**: 20%/40%/40%/80%/140%/200% (Talent 60%/80%/100%/120%/180%/240%)  
 **Move Speed Bonus**: 17%  
 **Speed Duration**: 3  
 **Knockback Distance**: 143/152/158/162/166/170  
