@@ -23,7 +23,7 @@ Dark Willow creates a maze of brambles that grow in the target area after 0.5 se
 **Bramble Spawn Interval**: 0.075  
 **Bramble Activation Delay**: 0.1  
 **Number of Brambles**: 8  
-**Damage per Second**: 140/180/220/260/520/760  
+**Total Damage**: 125/150/175/200/520/760  
 **Root Duration**: 1/1.5/2/2.5/3/3.5  
 **Bramble Duration**: 15  
 
@@ -34,7 +34,7 @@ Ability: No Target
 Affects: Self/Enemies  
 Damage Type: Magical  
 Dispellable: No  
-70/80/90/100/150/200 mana || 30/24/18/12/12/12 cooldown  
+70/80/90/100/150/200 mana || 32/26/20/14/12/12 cooldown  
 
 Dark Willow recedes into the shadows, becoming untargetable. Her next attack has increased attack range and deals bonus magic damage, and will end Shadow Realm. Damage scales based on how long she remains under the effects of Shadow Realm, the maximum being reached after 3 seconds.
 
@@ -58,7 +58,7 @@ Dark Willow casts an ancient fae curse on the target. After a delay, the target 
 **Cast Point**: 0.2  
 **Radius**: 325  
 **Delay**: 4  
-**Stun Duration**: 2/2.5/3/3.5/4/4.5  
+**Stun Duration**: 1.75/2.25/2.75/3.25/4/4.5  
 **Note**:  
 - Cursed Crown is dispellable during the delay, but after the delay, the stun is dispellable with strong dispels  
 
