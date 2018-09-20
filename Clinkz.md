@@ -25,7 +25,7 @@ Ability: Target Unit/Autocast
 Affects: Enemies  
 Damage Type: Physical  
 Pierces Spell Immunity: Yes  
-10 mana  
+12 mana  
 
 Imbues Clinkz's arrows with fire for extra damage.
 
