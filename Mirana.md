@@ -3,6 +3,7 @@
 ## Difference to vanilla
 * Sacred Arrow bonus damage increased.
 * Leap cooldown/charge reduced.
+* Talent changes for balancing.
 
 ## Abilities
 ### Q: Starstorm
@@ -40,6 +41,9 @@ Fires a long-range arrow with deadly precision, which stuns and damages the firs
 **Maximum Bonus Damage**: 100/175/250/300/500/700  
 **Min Stun Duration**: 0.01  
 **Max Stun Duration**: 5  
+**Note**:  
+- If the level 25 left talent is taken, Sacred Arrow doesn't stop on units, instead it pierces until it hit a hero or travel distance exceeded.
+- If the level 25 right talent is taken, Mirana shoots 3 Sacred Arrows.
 
 \---
 
@@ -74,10 +78,10 @@ Turns Mirana and all allied heroes invisible. If a hero is revealed, invisibilit
 ## Talents
 <br> | Talents | <br>
 ---|---|---
--70s Moonlight Shadow<br>Cooldown | <p align="center">25 | +2 Multishot<br>Sacred Arrows
+Sacred Arrow Pierces Units | <p align="center">25 | +2 Multishot Sacred Arrows
 +25 Mana Break | <p align="center">20 | +12% Spell Amplification
-+100 Leap Attack Speed | <p align="center">15 | -5s Sacred Arrow<br>cooldown
++100 Leap Attack Speed | <p align="center">15 | -5s Sacred Arrow cooldown
 +200 Health | <p align="center">10 | +15 Damage
 
 ## Trivia
-* There is this abuse where moonlight shadow got reduced so much that it can be casted multiple times so the heroes can be fully invisible. The devs are working to replace the talent.
+* There is this abuse where moonlight shadow got reduced so much that it can be casted multiple times so the heroes can be fully invisible. The devs have changed the talent.
