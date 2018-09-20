@@ -2,6 +2,7 @@
 
 ## Difference to vanilla
 * Poison Touch target increased.
+* Poison Touch Max distance increased.
 * Shadow Wave bounce reduced.
 * Shadow Wave Heal and Damage increased.
 
@@ -19,7 +20,7 @@ Releases a cone of poisonous magic that strikes multiple enemy units. Deals dama
 **Cast Range**: 600/700/800/900/1000/1100  
 **Cast Point**: 0.3  
 **Starting Radius**: 200  
-**Max Distance**: 500  
+**Max Distance**: 600/700/800/900/1000/1100  
 **End Radius**: 300  
 **Number of Targets**: 8  
 **Damage per Second**: 16/28/40/52/136/220 (Talent 61/73/85/97/181/265)  
