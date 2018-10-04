@@ -86,3 +86,4 @@ Skywrath Mage uses his ultimate magical ability to conjure a precise and violent
 +8 Intelligence | <p align="center">10 | +25 Movement Speed
 
 ## Trivia
+* Currently none, for now.
