@@ -66,6 +66,7 @@ Ability: Target Area
 Affects: Enemy Heroes  
 Damage Type: Magical  
 Pierces Spell Immunity: No  
+300/550/800/1200/2400 mana || 60/40/20/20/20 cooldown  
 
 Skywrath Mage uses his ultimate magical ability to conjure a precise and violent mystical field that lays waste to his adversaries. Deals massive damage distributed evenly among any Heroes in the area over 2.4 seconds.
 
