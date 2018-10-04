@@ -2,6 +2,7 @@
 
 ## Difference to vanilla
 * Glaives of Wisdom deals physical damage.
+* XP or gold talent changes.
 
 ## Abilities
 ### Q: Arcane Curse
