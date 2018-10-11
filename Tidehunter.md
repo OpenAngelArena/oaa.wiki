@@ -1,7 +1,7 @@
 **Leviathan**, the **Tidehunter**, is a melee strength hero who sticks with his name, could turn the tide of the fight.
 
 ## Difference to vanilla
-* No notable changes.
+* XP or gold talent changes.
 
 ## Abilities
 ### Q: Gush
