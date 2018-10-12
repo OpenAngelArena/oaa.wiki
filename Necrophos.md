@@ -77,9 +77,9 @@ Stuns the target enemy hero, then deals damage based on how much life it is miss
 <br> | Talents | <br>
 ---|---|---
 -2.5s Death Pulse<br>Cooldown | <p align="center">25 | +0.8 Heartstopper Aura
-+80 Attack Speed | <p align="center">20 | +20% Magic Resistance
++70 Attack Speed | <p align="center">20 | +20% Magic Resistance
 +40 Death Pulse Heal | <p align="center">15 | +20% Ghost Shroud Slow
-+10 Strength | <p align="center">10 | +40 Damage
++10 Strength | <p align="center">10 | +30 Damage
 
 ## Trivia
 * There was an exploit to rush bosses with Necrophos since Reaper's scythe was castable on bosses.
