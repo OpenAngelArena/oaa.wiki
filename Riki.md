@@ -69,8 +69,8 @@ Riki phases out of the world while striking random enemy heroes from behind in a
 ## Talents
 <br> | Talents | <br>
 ---|---|---
-Cloak and Dagger<br>Doesn't Reveal | <p align="center">25 | +400 Tricks of the Trade AoE
-+900 Blink Strike Cast Range | <p align="center">20 | +0.20 Backstab Multiplier
+Cloak and Dagger<br>Doesn't Reveal | <p align="center">25 | +300 Tricks of the Trade AoE
++700 Blink Strike Cast Range | <p align="center">20 | +0.20 Backstab Multiplier
 -7s Smoke Screen Cooldown | <p align="center">15 | +20% Critical Strike (1.5x)
 +8 Agility | <p align="center">10 | +5 Health Regen
 
