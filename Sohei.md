@@ -39,7 +39,7 @@ Grants Sohei status resistance for 2 seconds. When the buff expires, Sohei will 
 \---
 
 ### E: Momentum
-Ability: Passive  
+Ability: Toggle  
 Affects: Enemy Units and Heroes  
 Damage Type: Physical  
 Pierces Spell Immunity: Yes  
@@ -71,6 +71,9 @@ CHANNELED - Sohei becomes invulnerable, randomly attacking all targets in the Ao
 **Attacks**: 4/8/12/16/20  
 **Max Duration**: 4/6/8/10/12  
 **Attack Interval**: 0.6  
+**Note**:  
+- Momentum if learned and toggled off will be toggled on automatically when Flurry of Blows is casted.
+- Flurry of Blows grants sohei vision in the radius.
 
 \---
 
