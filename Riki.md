@@ -14,8 +14,8 @@ Throws down a smoke bomb, silencing enemies, and causing them to miss most attac
 **Cast Range**: 550  
 **Cast Point**: 0.2  
 **Radius**: 325  
-**Move Speed Slow**: 10%/15%/20%/25%/30%/35%  
-**Miss Chance**: 40%/50%/60%/70%/80%/90%  
+**Move Speed Slow**: 8%/12%/16%/20%/30%/35%  
+**Miss Chance**: 10%/30%/50%/70%/80%/90%  
 **Aura Linger Duration**: 0.5  
 **Duration**: 6  
 
@@ -61,7 +61,7 @@ Riki phases out of the world while striking random enemy heroes from behind in a
 **Cast Range**: 0 (_Aghanim's Scepter_: 1000)  
 **Cast Point**: 0.3  
 **Max Channel Time**: 3/4/5/6/7 (_Aghanim's Scepter_: 4/5/6/7/8)  
-**Radius**: 500 (Talent 900)  
+**Radius**: 450 (Talent 750)  
 **Attack Interval**: 0.6/0.55/0.5/0.5/0.5  
 **Note**:  
 - _Aghanim's Scepter_ Effect: Allows Riki to hide in an allied hero for the duration, duration also increased.
