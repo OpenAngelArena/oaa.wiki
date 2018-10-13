@@ -54,7 +54,7 @@ Enchants a target, causing them to be damaged and silenced if they cast a spell 
 **Cast Range**: 900  
 **Cast Point**: 0.3  
 **Initial Debuff Duration**: 4  
-**Damage**: 120/180/240/300/600/900  
+**Damage**: 75/150/225/300/600/900  
 **Silence Duration**: 3/4/5/6/7/8  
 
 \---
