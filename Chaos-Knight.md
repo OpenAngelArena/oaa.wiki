@@ -1,6 +1,7 @@
 **Chaos Knight** is a melee strength hero that has lots of RNG and damage output.
 
 ## Difference to vanilla
+* Reality Rift cooldown reduced.
 * Phantasm cooldown reduced.
 * Phantasm illusion duration reduced.
 
@@ -28,7 +29,7 @@ Ability: Target Unit
 Affects: Enemies  
 Damage Type: Magical  
 Pierces Spell Immunity: No  
-50 mana || 18/14/10/6/6/6 cooldown  
+50 mana || 6 cooldown  
 
 Teleports you, any images you have and the target unit to a random point along the line between the two of you. Reduces the target's armor for 8 seconds.
 
@@ -55,7 +56,7 @@ Each of Chaos Knight's attacks has a chance to deal bonus damage, also causing t
 ### R: Phantasm
 Ability: No Target (_Aghanim's Scepter_: Target Unit)  
 Affects: Self (_Aghanim's Scepter_: Allied Heroes)  
-125/200/275/475/675 mana || 100 cooldown (_Aghanim's Scepter_: 70)  
+125/200/275/475/675 mana || 80 cooldown (_Aghanim's Scepter_: 70)  
 
 Summons several phantasmal copies of the Chaos Knight from alternate dimensions. There is a 50% chance an extra phantasm will be summoned. The phantasms deal 100% damage, but take 260% damage.
 
