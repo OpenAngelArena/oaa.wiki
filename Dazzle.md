@@ -3,8 +3,11 @@
 ## Difference to vanilla
 * Poison Touch target increased.
 * Poison Touch Max distance increased.
+* Shallow Grave _Aghanim's Scepter_ radius increased.
 * Shadow Wave bounce reduced.
 * Shadow Wave Heal and Damage increased.
+* Weave armor per second increased.
+* Weave duration decreased.
 
 ## Abilities
 ### Q: Poison Touch
@@ -39,7 +42,7 @@ An ally blessed with Shallow Grave, no matter how close to death, cannot die whi
 
 **Cast Range**: 550/700/850/1000/1150/1450  
 **Cast Point**: 0.4  
-**Radius**: 0 (_Aghanim's Scepter_: 450)  
+**Radius**: 0 (_Aghanim's Scepter_: 700)  
 **Duration**: 5  
 
 \---
@@ -74,8 +77,8 @@ Applies a buff that increases the armor of allied heroes while decreasing the ar
 **Cast Range**: 2000  
 **Cast Point**: 0.3  
 **Radius**: 575  
-**Armor per Second**: 0.75/1/1.25/2.75/3.75 (Talent 1.25/1.5/1.75/3.25/4.25)  
-**Duration**: 24  
+**Armor per Second**: 1.5/3/4.5/6/7.5 (Talent 2/3.5/5/6.5/8)  
+**Duration**: 12  
 
 ## Talents
 <br> | Talents | <br>
