@@ -3,6 +3,8 @@
 ## Difference to vanilla
 * Dragon Blood regen and armor increased.
 * Elder Dragon Form has proc chance at level 4 and turn into passive at level 5.
+* Elder Dragon Form cooldown reduced.
+* Elder Dragon Form duration reduced.
 * XP or gold talent changes.
 
 ## Abilities
@@ -55,7 +57,7 @@ The life blood of the Dragon improves health regeneration and strengthens armor.
 ### R: Elder Dragon Form
 Ability: No Target (<u>Max level</u>: Passive)  
 Affects: Self  
-50 mana || 115 cooldown  
+50 mana || 70 cooldown  
 
 Dragon Knight takes the form of one of three powerful elder dragons, increasing his speed, and Dragon Tail's range, while granting him new powers.
 
@@ -68,7 +70,7 @@ Dragon Knight takes the form of one of three powerful elder dragons, increasing 
 **Cast Point**: 0  
 **Attack Range Bonus**: 350  
 **Move Speed Bonus**: 30  
-**Dragon Form Duration**: 60  
+**Dragon Form Duration**: 45  
 **Corrosive Breath Damage**: 20  
 **Corrosive Breath Duration**: 5  
 **Splash Damage Radius**: 0/225/300/350/375  
