@@ -2,6 +2,7 @@
 
 ## Difference to vanilla
 * Devour bonus gold buffed and removed devour delay.
+* Scorched Earth cooldown reduced.
 
 ## Abilities
 ### Q: Devour
@@ -26,7 +27,7 @@ Ability: No Target
 Affects: Enemies/Self  
 Damage Type: Magical  
 Dispellable: No    
-60/65/70/75/100/125 mana || 55 cooldown  
+60/65/70/75/100/125 mana || 40 cooldown  
 
 Carpets the nearby earth in flames which damage enemies and heal Doom, while also granting him increased movement speed.
 
