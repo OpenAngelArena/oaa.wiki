@@ -4,6 +4,7 @@
 * Boulder Smash damage increased.
 * Rolling Boulder damage increased.
 * Magnetize damage increased.
+* Magnetize cooldown reduced.
 * XP or gold talent changes.
 
 ## Abilities
@@ -86,7 +87,7 @@ Ability: No Target
 Affects: Enemies  
 Damage Type: Magical  
 Dispellable: Yes  
-100 mana || 100/90/80/80/80 cooldown  
+100 mana || 60 cooldown  
 
 Magnetizes units in a small nearby area, causing them to take damage for a short duration. Magnetized heroes cause nearby Stone Remnants to explode, destroying the remnant and refreshing Magnetize's duration on all nearby enemies. This process can repeat multiple times. If an enemy hero is affected by silence or slows as a result of Geomagnetic Grip or Rolling Boulder, all magnetized heroes share the effects.
 
