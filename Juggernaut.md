@@ -2,6 +2,7 @@
 
 ## Difference to vanilla
 * Blade Fury cooldown reduced.
+* Omnislash cooldown reduced along with _Aghanim's Scepter_ cooldown.
 
 ## Abilities
 ### Q: Blade Fury
@@ -52,7 +53,7 @@ Ability: Target Unit
 Affects: Enemies  
 Damage Type: Physical  
 Pierces Spell Immunity: Yes  
-200/275/350/725/1000 mana || 130/120/110/105/100 cooldown (_Aghanim's Scepter_: 70)  
+200/275/350/725/1000 mana || 80 cooldown (_Aghanim's Scepter_: 50)  
 
 Juggernaut leaps towards the target enemy unit with a damaging attack, and then slashes other nearby enemy units, dealing between 200-225 damage per slash. Juggernaut is invulnerable for the duration.
 
