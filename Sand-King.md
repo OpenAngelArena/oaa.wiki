@@ -3,6 +3,8 @@
 ## Difference to vanilla
 * Burrowstrike cast range increased.
 * Sand Storm cooldown reduced.
+* Caustic Finale Expire damage deals the same damage as Explosion damage.
+* Caustic Finale duration decreased.
 
 ## Abilities
 ### Q: Burrowstrike
@@ -51,13 +53,12 @@ Ability: Passive
 Affects: Enemies  
 Damage Type: Magical  
 
-Sand King's attacks inject a venom that causes enemy units to violently explode when its timer expires, or when the unit dies, damaging and slowing nearby enemies. Deals less damage if its timer expires.
+Sand King's attacks inject a venom that causes enemy units to violently explode when its timer expires, or when the unit dies, damaging and slowing nearby enemies.
 
 **Effect Radius**: 400  
 **Explosion Damage**: 90/130/170/220/520/820  
-**Expire Damage**: 20/50/80/110/260/410  
 **Movement Speed Slow**: 15%/20%/25%/30%/35%/40%  
-**Debuff Duration**: 6  
+**Debuff Duration**: 4  
 **Slow Duration**: 3  
 
 \---
