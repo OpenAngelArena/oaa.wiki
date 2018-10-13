@@ -3,7 +3,6 @@
 ## Difference to vanilla
 * Time Lock has cooldown to proc.
 * Chronosphere cooldown reduced.
-* Chronosphere duration reduced.
 
 ## Abilities
 ### Q: Time Walk
@@ -64,7 +63,7 @@ Creates a blister in spacetime, trapping all units caught in its sphere of influ
 **Cast Point**: 0.35  
 **Radius**: 425 (Talent 600)  
 **Haste Speed**: 1000  
-**Duration**: 3/3.5/4/4.5/5
+**Duration**: 4/4.5/5/5.5/6  
 
 ## Talents
 <br> | Talents | <br>
