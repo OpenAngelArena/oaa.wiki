@@ -1,7 +1,7 @@
 **Rattletrap**, the **Clockwerk**, is a melee strength hero who excels at initiating and making space.
 
 ## Difference to vanilla
-* No notable changes.
+* Rocket Flare cooldown reduced.
 
 ## Abilities
 ### Q: Battery Assault
@@ -43,7 +43,7 @@ Ability: Target Area
 Affects: Enemies  
 Damage Type: Magical  
 Pierces Spell Immunity: No  
-50 mana || 20/18/16/14/14/14 cooldown  
+50 mana || 14 cooldown  
 
 Fires a global range flare that explodes over a given area, damaging enemies and providing vision for 10 seconds.
 
