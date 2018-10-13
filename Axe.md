@@ -1,6 +1,7 @@
 **Mogul Khan**, the **Axe**, is a melee strength hero that is excel at tanking, initiating, and finishing off enemies.
 
 ## Difference to vanilla
+* Battle Hunger cooldown reduced.
 * Culling Blade kill threshold increased.
 
 ## Abilities
@@ -26,7 +27,7 @@ Affects: Enemies/Self
 Damage Type: Magical  
 Pierces Spell Immunity: No  
 Dispellable: Yes  
-50/60/70/80/80/80 mana || 20/15/10/5/5/5 cooldown  
+50/60/70/80/80/80 mana || 5 cooldown  
 
 Enrages an enemy unit, causing it to be slowed and take damage over time until it kills another unit or the duration ends. Axe gains movement speed for each unit affected with Battle Hunger.
 
