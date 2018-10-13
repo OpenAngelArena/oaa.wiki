@@ -1,7 +1,7 @@
 **Nevermore**, the **Shadow Fiend**, is a ranged agility hero whose skills deals a lot of damage if it hits.
 
 ## Difference to vanilla
-* Shadowraze bonus damage per stack increased.
+* Shadowraze bonus damage per stack decreased.
 
 ## Abilities
 ### Q: Shadowraze (Near)
@@ -18,7 +18,7 @@ Shadow Fiend razes the ground directly in front of him, dealing damage to enemy 
 **Distance**: 200  
 **Radius**: 250  
 **Base Damage**: 90/160/230/300/650/1000 (Talent 240/310/380/450/800/1150)  
-**Damage Increase per Stack**: 10/30/50/70/150/230  
+**Damage Increase per Stack**: 20/40/60/80/160/240  
 **Stack Duration**: 8  
 **Stack Duration Increase on hit**: 3  
 
@@ -38,7 +38,7 @@ Shadow Fiend razes the ground a short distance away from him, dealing damage to 
 **Distance**: 450  
 **Radius**: 250  
 **Base Damage**: 90/160/230/300/650/1000 (Talent 240/310/380/450/800/1150)  
-**Damage Increase per Stack**: 10/30/50/70/150/230  
+**Damage Increase per Stack**: 20/40/60/80/160/240  
 **Stack Duration**: 8  
 **Stack Duration Increase on hit**: 3  
 
@@ -58,7 +58,7 @@ Shadow Fiend razes the ground a longer distance away from him, dealing damage to
 **Distance**: 700  
 **Radius**: 250  
 **Base Damage**: 90/160/230/300/650/1000 (Talent 240/310/380/450/800/1150)  
-**Damage Increase per Stack**: 10/30/50/70/150/230  
+**Damage Increase per Stack**: 20/40/60/80/160/240  
 **Stack Duration**: 8  
 **Stack Duration Increase on hit**: 3  
 
