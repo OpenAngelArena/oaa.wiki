@@ -2,6 +2,7 @@
 
 ## Difference to vanilla
 * Unstable Current movement speed increased.
+* Eye of the Storm Armor reduction per Strike increased.
 
 ## Abilities
 ### Q: Plasma Field
@@ -70,7 +71,7 @@ A powerful lightning storm strikes out at enemy units with the lowest health, de
 **Search Radius**: 500  
 **Strike Interval**: 0.7/0.6/0.5/0.5/0.5 (_Aghanim's Scepter_: 0.6/0.5/0.4/0.4/0.4) (Talent -0.1)  
 **Damage per Strike**: 40/55/70/145/220  
-**Armor Reduction per Strike**: 1  
+**Armor Reduction per Strike**: 1/1/2/2/3  
 **Duration**: 30  
 
 ## Talents
