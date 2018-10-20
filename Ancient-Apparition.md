@@ -4,7 +4,7 @@
 * Increased Cold Feet cooldown.
 * Decreased Ice Vortex slow and resistance reduction.
 * Decreased Ice Blast Kill Threshold
-* XP or gold talent changes.
+* Talent changes for balance.
 
 ## Abilities
 ### Q: Cold Feet
@@ -88,7 +88,7 @@ Launches a tracer towards any location of the battlefield, which must be trigger
 ## Talents
 <br> | Talents | <br>
 ---|---|---
-+4% Ice Blast Kill Threshold | <p align="center">25 | 900 AoE Cold Feet
++4% Ice Blast Kill Threshold | <p align="center">25 | 450 AoE Cold Feet
 +80 Chilling Touch Damage | <p align="center">20 | +8% Ice Vortex <br> Slow/Resistance
 +20 Health Regen | <p align="center">15 | -2.5s Ice Vortex Cooldown
 +10% Spell Amplification | <p align="center">10 | +3 Mana Regen
