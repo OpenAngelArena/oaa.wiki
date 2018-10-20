@@ -5,6 +5,7 @@ Anti-Mage is an melee agility hero who, as the name says, has abilities that tor
 * Spell Shield Magic Resistance slightly reduced.
 * Spell Shield Shield duration increased.
 * Mana Void radius reduced.
+* Talent changes for balance.
 * Late game is not as impactful as vanilla.
 
 ## Abilities
@@ -24,7 +25,7 @@ Burns an opponent's mana on each attack. Mana Break deals 50% of the mana burned
 ### W: Blink
 Ability: Target Point  
 Affects: Self  
-60 mana || 15/12/9/6/6/6 cooldown  
+60 mana || 15/12/9/6/6/6 cooldown (Talent 13.5/10.5/7.5/4.5/4.5/4.5)  
 
 Short distance teleportation that allows Anti-Mage to move in and out of combat.
 
@@ -71,7 +72,7 @@ For each point of mana missing by the target unit, damage is dealt to it and sur
 <br> | Talents | <br>
 ---|---|---
 -50s Mana Void Cooldown | <p align="center">25 | +25% Spell Shield 
--2.5s Blink Cooldown | <p align="center">20 | Blink Uncontrollable Illusion
+-1.5s Blink Cooldown | <p align="center">20 | Blink Uncontrollable Illusion
 +15 Agility | <p align="center">15 | +400 Blink Cast Range
 +20 Attack Speed | <p align="center">10 | +10 Strength
 
