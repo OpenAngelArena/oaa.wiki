@@ -22,7 +22,7 @@ Places a frozen hex on an enemy unit that deals damage over time, but can be dis
 **Break Distance**: 740  
 **Damage per Tick**: 30/50/70/90/190/290  
 **Stun Duration**: 2.0/2.5/3.0/3.5/3.5/3.5  
-**Radius**: 0 (Talent 900)  
+**Radius**: 0 (Talent 450)  
 
 \---
 
