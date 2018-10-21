@@ -1,7 +1,8 @@
-**Nevermore**, the **Shadow Fiend**, is a ranged agility hero whose skills deals a lot of damage if it hits.
+**Nevermore**, the **Shadow Fiend**, is a ranged agility hero who hungers for souls of the living and his skills need precision but deals a lot of damage on hits.
 
 ## Difference to vanilla
 * Shadowraze bonus damage per stack decreased.
+* Talent changes for balancing.
 
 ## Abilities
 ### Q: Shadowraze (Near)
@@ -86,7 +87,7 @@ Pierces Spell Immunity: Yes
 Shadow Fiend's presence reduces the armor of nearby enemies.
 
 **Radius**: 900  
-**Armor Reduction**: 3/4/5/6/10/16 (Talent 8/9/10/11/15/21)  
+**Armor Reduction**: 3/4/5/6/10/16 (Talent 23/24/25/26/30/36)  
 **Aura Linger Duration**: 0.5  
 
 \---
@@ -115,7 +116,7 @@ Shadow Fiend gathers his captured souls to release them as lines of demonic ener
 ## Talents
 <br> | Talents | <br>
 ---|---|---
-40% Cooldown Reduction | <p align="center">25 | -5 Armor Presence Aura
+40% Cooldown Reduction | <p align="center">25 | -20 Armor Presence Aura
 +150 Shadowraze Damage | <p align="center">20 | +2 Damage Per Soul
 +30 Movement Speed | <p align="center">15 | +300 Health
 +20 Attack Speed | <p align="center">10 | +8% Spell Amplification
