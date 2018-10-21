@@ -1,7 +1,7 @@
 **Leshrac**, the **Tormented Soul**, is a ranged intelligence hero whose skills excels at dealing magical area damage.
 
 ## Difference to vanilla
-* No notable changes.
+* Talent changes for balance.
 
 ## Abilities
 ### Q: Split Earth
@@ -33,7 +33,7 @@ Saturates the area around Leshrac with magical explosions that deal physical dam
 
 **Cast Point**: 0.5  
 **Radius**: 500  
-**Number of Explosions**: 40 (Talent 90)  
+**Number of Explosions**: 40 (Talent 140)  
 **Unit Damage per Explosion**: 9/18/27/36/81/126  
 **Building Damage Bonus**: 40%  
 **Duration**: 10  
@@ -80,7 +80,7 @@ Creates waves of damaging energy around Leshrac, one per second, to damage nearb
 ## Talents
 <br> | Talents | <br>
 ---|---|---
-+3s Lightning Storm<br>Slow Duration | <p align="center">25 | +50 Diabolic Edict<br>Explosions
++3s Lightning Storm<br>Slow Duration | <p align="center">25 | +100 Diabolic Edict<br>Explosions
 +50 Pulse Nova<br>Damage | <p align="center">20 | 25% Evasion
 +30 Movement Speed | <p align="center">15 | +15 Strength
 +250 Mana | <p align="center">10 | +5 Armor
