@@ -1,7 +1,7 @@
 **Squee, Spleen, and Spoon**, the **Techies**, are ranged Intelligence heroes, well known for giving crippling fear to the enemies and make them watch their step for their mines will eliminate those who step on it.
 
 ## Difference to vanilla
-* XP or gold talent changes.
+* Talent changes for balance.
 
 ## Abilities
 ### Q: Proximity Mines
@@ -99,15 +99,18 @@ Plant an invisible explosive that will only detonate after a brief delay when tr
 **Mine Duration**: 600  
 **Note**:  
 - _Aghanim's Scepter_ Effect: Increased Damage and Cast Range.
-- Remote mines can be detonated by using pinpoint detonate on the Remote mines or use Focused Detonate on techies's skills.
+- Remote mines can be detonated by using "Pinpoint Detonate" on the Remote mines or use "Focused Detonate" on techies's skills.
 
 ## Talents
 <br> | Talents | <br>
 ---|---|---
-+25 Mines Movement Speed | <p align="center">25 | +251 Damage
++200 Mines Movement<br>Speed | <p align="center">25 | +251 Damage
 +100 Attack Range | <p align="center">20 | +60 Movement Speed
 +4 Mana Regen | <p align="center">15 | +300 Blast Off Damage
 -4s Proximity Mines<br>Cooldown | <p align="center">10 | +10% Spell Amplification
+
+### Level 25 Talent: Mobile Mines
+Mines, including statis traps, can move with 200 move speed.
 
 ## Trivia
 * If you're a techies player, now is the time to shine.
