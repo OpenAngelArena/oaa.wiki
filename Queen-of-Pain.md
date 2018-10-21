@@ -4,6 +4,7 @@
 * Shadow Strike Cast Range increased.
 * Shadow Strike MS slow increased.
 * Scream of Pain mana cost rescaled.
+* Talent changes for balance.
 
 ## Abilities
 ### Q: Shadow Strike
@@ -54,7 +55,7 @@ The Queen of Pain lets loose a piercing scream around her, damaging nearby enemi
 **Cast Point**: 0  
 **Search Radius**: 475  
 **Damage**: 75/150/225/300/650/1000  
-**Fear Duration**: 0 (Talent 1.5)  
+**Fear Duration**: 0 (Talent 1)  
 
 \---
 
@@ -77,7 +78,7 @@ Creates a gigantic wave of sound in front of Queen of Pain, dealing heavy damage
 ## Talents
 <br> | Talents | <br>
 ---|---|---
-15s Spell Block | <p align="center">25 | Scream of Pain 1.5s Fear
+15s Spell Block | <p align="center">25 | Scream of Pain 1s Fear
 650 AoE Shadow Strike | <p align="center">20 | 30% Spell Lifesteal
 +40 Attack Speed | <p align="center">15 | 12% Cooldown Reduction
 +10 Strength | <p align="center">10 | +25 Damage
