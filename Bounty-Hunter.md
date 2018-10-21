@@ -3,6 +3,7 @@
 ## Difference to vanilla
 * Shadow Walk duration decreased.
 * Track bonus gold increased.
+* Talent changes for balance.
 
 ## Abilities
 ### Q: Shuriken Toss
@@ -16,7 +17,7 @@ Hurls a deadly shuriken at an enemy unit, dealing damage and mini-stunning the t
 
 **Cast Range**: 400  
 **Cast Point**: 0.3  
-**Damage**: 150/225/300/375/750/1125 (Talent 225/300/375/450/825/1200)  
+**Damage**: 150/225/300/375/750/1125 (Talent 325/400/475/550/925/1300)  
 **Bounce Range**: 1200  
 **Stun Duration**: 0.1 (_Aghanim's Scepter_: 0.75)  
 **Note**:  
@@ -64,14 +65,14 @@ Tracks an enemy hero, granting True Sight of the target, and information on how 
 **Cast Point**: 0.3  
 **Speed Radius**: 900  
 **Move Speed Bonus**: 16%/18%/20%/25%/30%  
-**Self Bonus Gold**: 1000/2000/3000/6000/9000 (Talent 1300/2300/3300/6300/9300)  
-**Allies Bonus Gold**: 500/1000/1500/3000/4500 (Talent 800/1300/1800/3300/4800)  
+**Self Bonus Gold**: 1000/2000/3000/6000/9000 (Talent 4000/5000/6000/9000/12000)  
+**Allies Bonus Gold**: 500/1000/1500/3000/4500 (Talent 3500/4000/4500/6000/7500)  
 **Debuff Duration**: 30  
 
 ## Talents
 <br> | Talents | <br>
 ---|---|---
-+300 Track Gold | <p align="center">25 | 50% Evasion
-+125% Jinada Critical<br> Strike  | <p align="center">20 | +75 Shuriken<br>Toss Damage 
++3000 Track Gold | <p align="center">25 | 50% Evasion
++125% Jinada Critical<br> Strike  | <p align="center">20 | +175 Shuriken<br>Toss Damage 
 +350 Health | <p align="center">15 | +50 Attack Speed
 +30 Damage | <p align="center">10 | +25 Movement Speed 
