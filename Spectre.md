@@ -3,6 +3,7 @@
 ## Difference to vanilla
 * Dispersion damage reflection reduced.
 * Haunt duration reduced.
+* Talent changes for balance.
 
 ## Abilities
 ### Q: Spectral Dagger
@@ -18,7 +19,7 @@ Spectre flings a dagger to draw a Shadow Path, dealing damage and slowing the mo
 **Cast Point**: 0.3  
 **Effect Radius**: 125  
 **Damage**: 90/140/190/240/490/740  
-**Move Speed Slow/Bonus**: 8%/12%/16%/20%/20%/20% (Talent 28%/32%/36%/40%/40%/40%)  
+**Move Speed Slow/Bonus**: 8%/12%/16%/20%/20%/20% (Talent 18%/22%/26%/30%/30%/30%)  
 **Path Duration**: 12  
 **Path Creator Duration**: 7  
 
@@ -81,7 +82,7 @@ Spectre exchanges places with a chosen Haunt.
 <br> | Talents | <br>
 ---|---|---
 +6% Dispersion | <p align="center">25 | +40% Haunt<br>Illusion Damage
-+20% Spectral Dagger<br>Slow/Bonus | <p align="center">20 | +500 Health
++10% Spectral Dagger<br>Slow/Bonus | <p align="center">20 | +500 Health
 -10s Spectral Dagger<br>Cooldown | <p align="center">15 | +15 Desolate Damage
 +4 All Stats | <p align="center">10 | +5 Health Regen
 
