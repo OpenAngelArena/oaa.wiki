@@ -3,6 +3,7 @@
 ## Difference to vanilla
 * Guardian Angel cooldown greatly increased.
 * Guardian Angel duration reduced.
+* Talent changes for balance.
 
 ## Abilities
 ### Q: Purification
@@ -32,7 +33,7 @@ Creates a divine barrier around an ally which grants them Spell Immunity and 100
 
 **Cast Range**: 500  
 **Cast Point**: 0.35  
-**Duration**: 4/5/6/7/8/9 (Talent 7/8/9/10/11/12)  
+**Duration**: 4/5/6/7/8/9 (Talent 6/7/8/9/10/11)  
 
 \---
 
@@ -65,7 +66,7 @@ Omniknight summons a Guardian Angel that grants immunity from physical damage.
 ## Talents
 <br> | Talents | <br>
 ---|---|---
-+3s Repel Duration | <p align="center">25 | +200 Purification<br>Damage/Heal
++2s Repel Duration | <p align="center">25 | +200 Purification<br>Damage/Heal
 +3 Mana Regen | <p align="center">20 | -12% Degen Aura
 +90 Damage | <p align="center">15 | +12 All Stats
 +75 Purification AoE | <p align="center">10 | +4 Armor
