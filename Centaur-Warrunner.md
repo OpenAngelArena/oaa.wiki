@@ -1,7 +1,8 @@
-Bradwarden, the Centaur Warrunner is a melee strength hero that is able to tank damage and going quick as if it just happened.
+**Bradwarden**, the **Centaur Warrunner**, is a melee strength hero that is able to tank damage and going quick as if it just happened.
 
 ## Difference to vanilla
 * Hoof Stomp stun reduced.
+* Talent changes for balance.
 
 ## Abilities
 ### Q: Hoof Stomp
@@ -16,7 +17,7 @@ Slams the ground, stunning and damaging nearby enemy units.
 **Cast Point**: 0.5  
 **Radius**: 315  
 **Damage**: 100/150/200/250/500/750  
-**Stun Duration**: 1.75/2/2.25/2.5/2.5/2.5 (Talent 3.25/3.5/3.75/4/4/4)
+**Stun Duration**: 1.75/2/2.25/2.5/2.5/2.5 (Talent 2.75/3/3.25/3.5/3.5/3.5)  
 
 \---
 
@@ -75,7 +76,7 @@ Centaur leads all allies into a vicious charge causing them to move through unit
 ## Talents
 <br> | Talents | <br>
 ---|---|---
-+1.5s Hoof Stomp Duration | <p align="center">25 | Gains Return Aura
++1s Hoof Stomp Duration | <p align="center">25 | Gains Return Aura
 +20 Strength | <p align="center">20 | +300 Double Edge Damage 
 +15% Return <br>Strength Damage  | <p align="center">15 | +75 Damage
 +10% Magic Resistance | <p align="center">10 | 10% Evasion
