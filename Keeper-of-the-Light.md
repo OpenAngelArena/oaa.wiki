@@ -1,7 +1,7 @@
 **Ezalor**, the **Keeper of the Light**, is a ranged intelligence hero who is excel at burst damage, creating space, and supporting at the same time.
 
 ## Difference to vanilla
-* XP or gold talent changes.
+* Talent changes for balance.
 
 ## Abilities
 ### Q: Illuminate
