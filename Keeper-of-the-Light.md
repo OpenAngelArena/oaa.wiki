@@ -19,8 +19,8 @@ Channels light energy, building power the longer it's channeled. Once released, 
 **Wave Radius**: 375  
 **Max Channel Time**: 2/3/4/5/5/5  
 **Damage/Heal Increase per Second**: 100/100/100/100/200/300  
-**Max Damage**: 200/300/400/500/1000/1500 (Talent 400/500/600/700/1200/1700)  
-**Max Heal**: 0 (_Aghanim's Scepter_: 200/300/400/500/1000/1500, Talent 400/500/600/700/1200/1700)  
+**Max Damage**: 200/300/400/500/1000/1500 (Talent 700/800/900/1000/1500/2000)  
+**Max Heal**: 0 (_Aghanim's Scepter_: 200/300/400/500/1000/1500, Talent 700/800/900/1000/1500/2000)  
 
 \---
 
@@ -106,7 +106,7 @@ A blinding light flashes over the targeted area, knocking back and blinding the 
 ## Talents
 <br> | Talents | <br>
 ---|---|---
-+200 Illuminate<br>Damage/Heal | <p align="center">25 | +2s Mana Leak Stun
++500 Illuminate<br>Damage/Heal | <p align="center">25 | +2s Mana Leak Stun
 +300 Chakra Magic Mana | <p align="center">20 | +40% Magic Resistance
 +350 Cast Range | <p align="center">15 | +200 Health
 +25 Movement Speed | <p align="center">10 | 8% Spell Lifesteal
