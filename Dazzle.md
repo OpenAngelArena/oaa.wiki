@@ -8,6 +8,7 @@
 * Shadow Wave Heal and Damage increased.
 * Weave armor per second increased.
 * Weave duration decreased.
+* Talent changes for balance.
 
 ## Abilities
 ### Q: Poison Touch
@@ -61,7 +62,7 @@ Sends out a bolt of power that arcs between allies, healing them while damaging 
 **Damage Radius**: 185  
 **Bounce Distance**: 475  
 **Number of Bounces**: 2/3/4/5/6/7  
-**Heal and Damage**: 80/120/160/200/400/600 (Talent 100/140/180/220/420/620)  
+**Heal and Damage**: 80/120/160/200/400/600 (Talent 180/220/260/300/500/700)  
 
 \---
 
@@ -77,15 +78,15 @@ Applies a buff that increases the armor of allied heroes while decreasing the ar
 **Cast Range**: 2000  
 **Cast Point**: 0.3  
 **Radius**: 575  
-**Armor per Second**: 1.5/3/4.5/6/7.5 (Talent 2/3.5/5/6.5/8)  
+**Armor per Second**: 1.5/3/4.5/6/7.5 (Talent 4/5.5/7/8.5/10)  
 **Duration**: 12  
 
 ## Talents
 <br> | Talents | <br>
 ---|---|---
-+0.5 Weave<br>Armor Per Second | <p align="center">25 | -4s Shadow Wave<br>Cooldown
++2.5 Weave<br>Armor Per Second | <p align="center">25 | -4s Shadow Wave<br>Cooldown
 +45 Poison Touch DPS | <p align="center">20 | +50 Movement Speed
-+20 Shadow Wave<br>Heal/Damage | <p align="center">15 | +125 Cast Range
++100 Shadow Wave<br>Heal/Damage | <p align="center">15 | +125 Cast Range
 +200 Health | <p align="center">10 | +75 Damage
 
 ## Trivia
