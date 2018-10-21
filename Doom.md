@@ -15,7 +15,7 @@ Consumes an enemy or neutral creep, acquiring any special abilities that it poss
 
 **Cast Range**: 300  
 **Cast Point**: 0.3  
-**Gold Bonus**: 125/250/500/750/1500/3000 (Talent 275/400/650/800/1650/3150)  
+**Gold Bonus**: 125/250/500/750/1500/3000 (Talent 875/1000/1250/1500/2250/3750)  
 **Note**:  
 - Creeps are instantly devoured and bonus gold are acquired  
 - If the level 20 talent is taken, Devour can target ancient creeps. 
@@ -66,6 +66,8 @@ Dispellable: No
 
 Inflicts a curse that prevents an enemy Hero from casting spells or using items, while taking damage over time.
 
+Dispel Type: Basic Dispel
+
 **Cast Range**: 550  
 **Cast Point**: 0.5  
 **Damage per Second**: 25/40/55/130/205 (Talent 65/80/95/170/245)  
@@ -79,7 +81,7 @@ Inflicts a curse that prevents an enemy Hero from casting spells or using items,
 ---|---|---
 +100% Cleave | <p align="center">25 | +3% Infernal Blade Damage
 Devour Can Target Ancients | <p align="center">20 | +40 Doom DPS
-+150 Devour Bonus Gold | <p align="center">15 | 20% Evasion
++750 Devour Bonus Gold | <p align="center">15 | 20% Evasion
 +16% Scorched Earth<br>Movement Speed | <p align="center">10 | +10 Scorched Earth<br>Damage/Heal 
 
 ## Trivia
