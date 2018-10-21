@@ -4,6 +4,7 @@
 * Whirling Death damage increased.
 * Timber Chain damage increased.
 * Chakram (both orange and blue) damage increased.
+* Talent changes for balance.
 
 ## Abilities
 ### Q: Whirling Death
@@ -19,7 +20,7 @@ Timbersaw whirls extremely sharp edges, damaging enemies and destroying trees ar
 **Cast Point**: 0  
 **Radius**: 300  
 **Damage**: 100/200/250/300/600/900  
-**Primary Attribute Reduction**: 15% (Talent 23%)  
+**Primary Attribute Reduction**: 15% (Talent 30%)  
 **Attribute Reduction Duration**: 14  
 
 \---
@@ -107,7 +108,7 @@ Fires a secondary saw blade at the target location where it will spin in place, 
 ## Talents
 <br> | Talents | <br>
 ---|---|---
-+1400 Timber Chain<br>Range | <p align="center">25 | +8% Whirling Death<br>Attribute Reduction
++1400 Timber Chain<br>Range | <p align="center">25 | +15% Whirling Death<br>Attribute Reduction
 10% Cooldown Reduction | <p align="center">20 | +15 Strength
 +5 Reactive Armor Stacks | <p align="center">15 | +100 Damage
 +150 Mana | <p align="center">10 | +6% Spell Amplification
