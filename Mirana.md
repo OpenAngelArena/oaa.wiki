@@ -3,7 +3,7 @@
 ## Difference to vanilla
 * Sacred Arrow bonus damage increased.
 * Leap cooldown/charge reduced.
-* Talent changes for balancing.
+* Talent changes for balance.
 
 ## Abilities
 ### Q: Starstorm
@@ -34,7 +34,7 @@ Fires a long-range arrow with deadly precision, which stuns and damages the firs
 
 **Cast Range**: 3000  
 **Cast Point**: 0.5  
-**Max Travel Distance**: 3067  
+**Max Travel Distance**: 3067 (Talent Global)  
 **Arrow Collision Radius**: 96  
 **Number of Arrows**: 1 (Talent 3)  
 **Base Damage**: 50/140/230/320/720/1120  
@@ -42,8 +42,8 @@ Fires a long-range arrow with deadly precision, which stuns and damages the firs
 **Min Stun Duration**: 0.01  
 **Max Stun Duration**: 5  
 **Note**:  
-- If the level 25 left talent is taken, Sacred Arrow doesn't stop on units, instead it pierces until it hit a hero or travel distance exceeded.
-- If the level 25 right talent is taken, Mirana shoots 3 Sacred Arrows.
+- If the level 25 right talent is taken, Sacred Arrow doesn't expire on one units, instead it pierces until it hit 4 units or travel distance exceeded.
+- If the level 25 left talent is taken, Sacred Arrow now travels until the map border.
 
 \---
 
@@ -78,7 +78,7 @@ Turns Mirana and all allied heroes invisible. If a hero is revealed, invisibilit
 ## Talents
 <br> | Talents | <br>
 ---|---|---
-Sacred Arrow Pierces Units | <p align="center">25 | +2 Multishot Sacred Arrows
+Global Range Sacred Arrow | <p align="center">25 | Sacred Arrow Pierces Units
 +25 Mana Break | <p align="center">20 | +12% Spell Amplification
 +100 Leap Attack Speed | <p align="center">15 | -5s Sacred Arrow cooldown
 +200 Health | <p align="center">10 | +15 Damage
