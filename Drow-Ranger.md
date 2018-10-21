@@ -1,8 +1,9 @@
-**Traxex**, the **Drow Ranger**, is a ranged agility hero who deals lots of damage while she can knock the enemies away from her and buffs allies.
+**Traxex**, the **Drow Ranger**, is a ranged agility hero who deals lots of damage while she can knock the enemies away from her and buffs allies ranged damage to devastate the enemies more.
 
 ## Difference to vanilla
 * Gust silence duration reduced.
 * Markmanship Agility bonus increased.
+* Talent changes for balance.
 
 ## Abilities
 ### Q: Frost Arrows 
@@ -34,7 +35,7 @@ Releases a wave that silences and knocks back enemy units. Knockback distance is
 **Wave Width**: 250  
 **Max Knockback Distance**: 350 (Talent 900)  
 **Knockback Duration**: 0.6/0.7/0.8/0.9/1/1.1  
-**Silence Duration**: 3/3.5/4/4.5/5/5.5 (Talent 6/6.5/7/7.5/8/8.5)  
+**Silence Duration**: 3/3.5/4/4.5/5/5.5 (Talent 5/5.5/6/6.5/7/7.5)  
 
 \---
 
@@ -57,7 +58,7 @@ Affects: Self
 Drow's experiences in battle improve her accuracy and effectiveness in combat, providing a passive bonus to Agility. Grants no bonus if there are enemy heroes within 400 range.
 
 **Enemy Hero Search Radius**: 400  
-**Agility Bonus**: 35/75/120/200/280 (Talent 55/95/140/220/300)  
+**Agility Bonus**: 35/75/120/200/280 (Talent 75/115/160/240/320)  
 **Splinter Search Radius**: 0 (_Aghanim's Scepter_: 375)  
 **Max Splinter Targets**: 0 (_Aghanim's Scepter_: 2)  
 **Splinter Damage Reduction**: 0 (_Aghanim's Scepter_: 50%)  
@@ -68,7 +69,7 @@ Note:
 <br> | Talents | <br>
 ---|---|---
 50% Cooldown Reduction | <p align="center">25 | +20% Precision Aura <br> Damage 
-+3s Gust Silence Duration | <p align="center">20 | +20 Marksmanship Agility
++2s Gust Silence Duration | <p align="center">20 | +40 Marksmanship Agility
 +550 Gust <br> Distance/Knockback  | <p align="center">15 | +25 Attack Speed
 +5 All Stats | <p align="center">10 | +20 Movement Speed
 
