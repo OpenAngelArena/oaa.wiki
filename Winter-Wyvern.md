@@ -21,7 +21,7 @@ Winter Wyvern soars upon an arctic wind, granting her unobstructed movement and 
 **Debuff Duration**: 5  
 **Arctic Burn Duration**: 8 (_Aghanim's Scepter_: Indefinite)  
 **Note**:  
-- _Aghanim's Scepter_ Effect: Turns Arctic Burn into toggle, draining 40 mana/second while active.
+- _Aghanim's Scepter_ Effect: Turns Arctic Burn into toggle, draining 40 mana/second while active and removes limit on number of attacks per target.
 
 \---
 
