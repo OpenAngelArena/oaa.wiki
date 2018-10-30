@@ -24,11 +24,11 @@ Affects: Self (Talent: Allied Heroes)
 Dispellable: No
 80 mana || 20 cooldown  
 
-Grants Sohei status resistance for 2 seconds. When the buff expires, Sohei will be healed for a base amount plus a percentage of the damage he took while the buff was active.
+Grants Sohei status resistance for 5 seconds. When the buff expires, Sohei will be healed for a base amount plus a percentage of the damage he took while the buff was active.
 
 **Cast Point**: 0  
 **Status Resistance**: 100%  
-**Duration**: 2  
+**Duration**: 5  
 **Post Heal**: 75/150/225/300/600/900  
 **Damage Taken as Heal**: 25%  
 **Note**:  
