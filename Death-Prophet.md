@@ -1,7 +1,8 @@
-**Krobelus**, the **Death Prophet**, is a ranged intelligence hero who does well at farming and fighting.
+**Krobelus**, the **Death Prophet**, is a ranged intelligence hero whose skills could damage multiple enemies and silence an area where the enemies stand.
 
 ## Difference to vanilla
-* Changed silence scaling.
+* Silence duration rescaled.
+* Exorcism cooldown reduced.
 
 ## Abilities
 ### Q: Crypt Swarm
@@ -62,7 +63,7 @@ Creates a spirit link between Death Prophet and an enemy unit, draining 14 + 1%/
 Ability: No Target  
 Affects: Enemies/Self  
 Damage Type: Physical  
-200/300/400/900/1400 mana || 145 cooldown  
+200/300/400/900/1400 mana || 90 cooldown  
 
 Unleashes evil spirits to drain the life of nearby enemy units and structures. At the end of the spell's duration, Death Prophet is healed in proportion to the damage dealt. Lasts 35 seconds.
 
