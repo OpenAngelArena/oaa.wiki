@@ -116,7 +116,7 @@ Shadow Fiend gathers his captured souls to release them as lines of demonic ener
 ## Talents
 <br> | Talents | <br>
 ---|---|---
-40% Cooldown Reduction | <p align="center">25 | -20 Armor Presence Aura
+40% Cooldown Reduction | <p align="center">25 | -16 Armor Presence Aura
 +150 Shadowraze Damage | <p align="center">20 | +2 Damage Per Soul
 +30 Movement Speed | <p align="center">15 | +300 Health
 +20 Attack Speed | <p align="center">10 | +8% Spell Amplification
