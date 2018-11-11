@@ -75,7 +75,7 @@ Infinite channel which reduces all cooldowns by few seconds per channel. Multipl
 **Cooldown Reduced per Channel**: 10/14/18/22/26  
 **Cooldown Sharing Penalty**: 75%/68%/61%/55%/50%  
 **Note**:  
-- Rearm so far rearms everything, even the one that is disabled in vanilla.
+- Rearm also doesn't rearm items that is unable to be rearmed in vanilla, including their upgrades.
 
 ## Talents
 <br> | Talents | <br>
