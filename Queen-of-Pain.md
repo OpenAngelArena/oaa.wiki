@@ -62,7 +62,7 @@ The Queen of Pain lets loose a piercing scream around her, damaging nearby enemi
 ### R: Sonic Wave
 Ability: Target Point  
 Affects: Enemies  
-Damage Type: Magical  
+Damage Type: Pure  
 Pierces Spell Immunity: Yes  
 250/360/500/1175/1750 mana || 135 cooldown (_Aghanim's Scepter_: 40)  
 
