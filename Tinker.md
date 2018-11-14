@@ -69,7 +69,7 @@ Ability: Channeled, No Target
 Affects: Self  
 50 + 3%/5%/7%/9%/11% mana/second  
 
-Infinite channel which reduces all cooldowns by few seconds per channel. Multiple cooldowns have percentage of sharing penalty. Costs percentage of mana per second channeled.
+Infinite channel which reduces all cooldowns by few seconds per channel. Multiple cooldowns have percentage of sharing penalty. Costs percentage of mana per second channeled.  
 
 **Cast Point**: 0.53  
 **Cooldown Reduced per Channel**: 10/14/18/22/26  
