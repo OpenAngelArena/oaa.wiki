@@ -16,7 +16,7 @@ Axe taunts nearby enemy units, forcing them to attack him, while he gains bonus 
 
 **Cast Point**: 0.4  
 **Radius**: 300 (Talent 400)  
-**Armor Bonus**: 40/40/40/40/60/100  
+**Armor Bonus**: 30/30/30/30/60/100  
 **Duration**: 2/2.4/2.8/3.2/3.4/3.6  
 
 \---
@@ -87,8 +87,8 @@ Axe spots a weakness and strikes, instantly killing an enemy unit with low healt
 <br> | Talents | <br>
 ---|---|---
 +120 Battle Hunger DPS | <p align="center">25 | +100 Berserker's Call AoE
-Attacking Procs <br> Counter Helix | <p align="center">20 | +20 Health Regen
-+40 Movement Speed | <p align="center">15 | +3 Mana Regen
+Attacking Procs <br> Counter Helix | <p align="center">20 | +25 Health Regen
++30 Movement Speed | <p align="center">15 | +4 Mana Regen
 +40 Attack Speed | <p align="center">10 | +8 Strength
 
 ## Trivia
