@@ -10,7 +10,7 @@
 Ability: Target Area  
 Affects: Enemies  
 Damage Type: Physical  
-Pierces Spell Immunity: Yes  
+Pierces Spell Immunity: No  
 130/140/150/160/210/260 mana || 22 cooldown  
 
 Sprays high-pressure acid across a target area. Enemy units who step across the contaminated terrain take damage per second and have their armor reduced.
@@ -41,7 +41,7 @@ Alchemist brews up an unstable concoction that he can throw at an enemy hero, to
 **Maximum Brew Time**: 5  
 **Maximum Throw Time**: 5.5  
 **Minimum Damage**: 0 (Talent 400)  
-**Maximum Damage**: 160/240/320/400/660/920 (Talent 560/640/720/800/1060/1320)  
+**Maximum Damage**: 150/220/290/360/660/960 (Talent 550/620/690/760/1060/1360)  
 **Minimum Stun Duration**: 0.25  
 **Maximum Stun Duration**: 1.75/2.5/3.25/4.0/4.75/5.5  
 **Note**:  
@@ -81,8 +81,8 @@ Dispel Type: Basic Dispel
 **Cast Point**: 0  
 **Transformation Time**: 0.35  
 **Base Attack Time**: 1.3/1.15/1.0/0.9/0.8 (Talent 1.1/0.95/0.8/0.7/0.6)  
-**Bonus Health Regen**: 40/55/70/104/152 (Talent 70/85/100/134/182)  
-**Bonus Mana Regen**: 3/7.5/12/32/56  
+**Bonus Health Regen**: 50/75/100/150/250 (Talent 70/85/100/134/182)  
+**Bonus Mana Regen**: 4/10/16/38/66  
 **Movement Speed Bonus**: 40/50/60/70/80  
 **Duration**: 25  
 **Note**:  
