@@ -53,11 +53,12 @@ Affects: Enemies/Self (_Aghanim's Scepter_: Allied Heroes)
 
 Nearby enemy units are weakened, losing a portion of their base damage. If a unit dies while under this effect, Underlord gains bonus damage.
 
-**Radius**: 900  
+**Radius**: 1200  
 **Attack Damage Reduction**: 7%/18%/29%/40%/40%/40%  
 **Attack Damage Bonus per Hero Death**: 30/35/40/45/90/150 (Talent 45/50/55/60/105/165)  
 **Attack Damage Bonus per Non-Hero Death**: 5  
 **Attack Damage Bonus Duration**: 70 (_Aghanim's Scepter_: 110)  
+**Attack Damage Gain per Hero Death**: 2/3/4/5/10/20  
 **Aura Linger Duration**: 0.5  
 **Note**:  
 - _Aghanim's Scepter_ Effect: Bonus Attack Damage affects nearby allied heroes for half the value.
@@ -87,9 +88,9 @@ Opens up two linked portals, one at Underlord's position and one at the target p
 <br> | Talents | <br>
 ---|---|---
 +15% Spell Amplification | <p align="center">25 | +0.8s Pit of Malice Root
-+20 Health Regen | <p align="center">20 | +70 Attack Speed
++25 Health Regen | <p align="center">20 | +70 Attack Speed
 +15 Atrophy Bonus Damage<br>From Heroes | <p align="center">15 | +100 Cast Range
-+30 Movement Speed | <p align="center">10 | +18 Firestorm Wave Damage
++25 Movement Speed | <p align="center">10 | +18 Firestorm Wave Damage
 
 ## Trivia
 * Original Dark Rift would be used for escape only or team is forced to use hero that has unit or item that makes unit, which isn't really good. Hence the rework.
