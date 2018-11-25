@@ -38,28 +38,27 @@ Creates a vortex of icy energy that slows movement speed and increases magic dam
 **Cast Point**: 0.01  
 **Radius**: 275  
 **Vision**: 200  
-**Movement Speed Slow/Gain**: 10%/15%/20%/25%/30%/35% (Talent 18%/23%/28%/33%/38%/43%)  
+**Movement Speed Slow**: 10%/15%/20%/25%/30%/35% (Talent 18%/23%/28%/33%/38%/43%)  
 **Magic Resistance Reduction**: 10%/15%/20%/25%/30%/35% (Talent 18%/23%/28%/33%/38%/43%)  
 **Vortex Duration**: 16  
 
 \---
 
 ### E: Chilling Touch
-Ability: Target Area  
-Affects: Allied Heroes  
-Dispellable: No  
-110/120/130/140/270/400 mana || 50/42/34/26/26/26 cooldown  
+Ability: Target Unit  
+Affects: Enemies  
+Damage Type: Magical  
+Pierces Spell Immunity: No  
+Dispellable: Yes  
+30/50/70/90/140/270 mana || 15/11/7/3/3/3 cooldown  
 
 A frigid gust enchants allied heroes, granting them bonus magical damage for a given number of physical attacks. Each attack slows the enemy movement speed. Ancient Apparition always receives the buff.
 
-**Cast Range**: 800  
 **Cast Point**: 0.01  
-**Radius**: 525  
-**Number of Attacks**: 3/4/5/6/11/16  
-**Bonus Damage**: 20/40/60/80/195/315 (Talent 100/120/140/160/275/395)  
-**Movement Speed Slow**: 30%  
-**Slow Duration**: 0.3  
-**Buff Duration**: 20/24/28/32/36/40  
+**Attack Range Buffer**: 60/120/180/240/300/360  
+**Damage**: 50/85/120/155/315/600 (Talent 130/165/200/235/395/680)  
+**Movement Speed Slow**: 100%  
+**Slow Duration**: 0.5  
 
 \---
 
