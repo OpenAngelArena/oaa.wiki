@@ -19,7 +19,7 @@ Abaddon releases a coil of deathly mist that can damage an enemy unit or heal a 
 **Self Damage**: 75/100/125/150/275/400 (Talent 135/160/185/210/335/460)  
 **Enemy Damage**: 100/150/200/250/500/750 (Talent 160/210/260/310/560/810)  
 **Ally Heal**: 100/150/200/250/500/750 (Talent 160/210/260/310/560/810)  
-**Missile Speed**: 1600  
+**Missile Speed**: 1300  
 **Note**:  
 - Self damage deals pure damage so you can deny yourself with it.  
 
@@ -49,17 +49,16 @@ Summons dark energies around an ally unit, creating a shield that absorbs a set 
 ### E: Curse of Avernus
 Ability: Passive  
 Affects: Allies/Enemies  
-Pierces Spell Immunity: Yes  
+Pierces Spell Immunity: No  
 Dispellable: Yes  
 
-Abaddon strikes an enemy with chilling curse on each attack, causing all units who attack the slowed enemy to gain increased movement speed, along with faster attack speed, for a limited time.
+Abaddon strikes an enemy, slowing the target's movement speed. If the target gets hit 4 times, they become affected by a chilling curse causing them to be silenced and slowed, and all attacks against them gain an attack speed boost.
 
-**Move Speed Slow**: 8%/12%/16%/20%/24%/30% (Talent 33%/37%/41%/45%/49%/53%)  
-**Attack Speed Slow**: 8/12/16/20/24/30 (Talent 33/37/41/45/49/53)  
-**Move Speed Bonus**: 15%  
-**Attack Speed Bonus**: 10/20/30/40/50/60  
-**Slow Duration**: 2.5  
-**Bonus Duration**: 4.5  
+**Required Hits**: 4  
+**Initial Movement Speed Slow**: 10%/15%/20%/25%/30%/35%  
+**Curse Movement Speed Slow**: 30%/40%/50%/60%/70%/80%  
+**Curse Attack Speed Bonus**: 40/60/80/100/120/150  
+**Debuff & Buff Duration**: 4  
 
 \---
 
@@ -73,7 +72,7 @@ Dispellable: No
 When activated, all damage dealt to you will heal instead of harm. Most negative buffs will also be removed. If the ability is not on cooldown, it will automatically activate if your health falls below 400.
 
 **Cast Point**: 0  
-**Radius**: 0 (_Aghanim's Scepter_: 900)  
+**Radius**: 0 (_Aghanim's Scepter_: 1200)  
 **Passive Health Threshold**: 400  
 **Redirected Damage**: 0 (_Aghanim's Scepter_: 50%)  
 **Duration**: 3/4/5/6/7 (_Aghanim's Scepter_: 4/5/6/7/8)  
@@ -83,10 +82,10 @@ When activated, all damage dealt to you will heal instead of harm. Most negative
 ## Talents
 <br> | Talents | <br>
 ---|---|---
-+25% Curse of Avernus <br> MS/AS Slow | <p align="center">25 | +225 Aphotic Shield Health
+375 AoE Mist Coil | <p align="center">25 | +225 Aphotic Shield Health
 +90 Damage | <p align="center">20 | 20% Cooldown Reduction
 +60 Mist Coil Heal/Damage | <p align="center">15 | +6 Armor
-+25 Attack Speed | <p align="center">10 | +25 Movement Speed
++25 Attack Speed | <p align="center">10 | +20 Movement Speed
 
 ## Trivia
 * Currently none, for now.
