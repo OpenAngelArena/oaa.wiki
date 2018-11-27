@@ -10,7 +10,7 @@ Affects: Enemies
 Damage Type: Magical  
 Pierces Spell Immunity: No  
 Dispellable: Yes  
-90/105/130/150/190/350 mana || 13 cooldown  
+90/100/110/120/190/350 mana || 13 cooldown  
 
 Slams the ground, dealing damage and slowing the movement speed and attack rate of nearby enemy land units.
 
@@ -24,34 +24,40 @@ Slams the ground, dealing damage and slowing the movement speed and attack rate 
 
 \---
 
-### W: Drunken Haze
-Ability: Target Unit  
+### W: Cinder Brew
+Ability: Target Area  
 Affects: Enemies  
 Pierces Spell Immunity: No  
 Dispellable: Yes  
-25 mana || 11/9/7/5/5/5 cooldown  
+50 mana || 20/18/16/14/14/14 cooldown  
 
-Drenches a target in alcohol, causing their movement speed to be reduced, and causing their attacks to have a chance to miss.
+Drenches an area in alcohol, causing enemy unit to have a chance to attack themselves, and combust for a short period whenever spell damage over 80 is dealt.
 
 **Cast Range**: 850  
 **Cast Point**: 0.2  
-**Move Speed Slow**: 10%/20%/30%/40%/55%/70%  
-**Miss Chance**: 70%  
-**Duration**: 4.5  
+**Radius**: 400  
+**Move Speed Slow**: 25%  
+**Self Attack Chance**: 20%/25%/30%/35%/40%/45%  
+**Spell Damage Threshold to Combust**: 80  
+**Combust Damage**: 20/25/30/35/150/300  
+**Duration**: 7  
 
 \---
 
 ### E: Drunken Brawler
-Ability: Passive  
+Ability: No Target  
 Affects: Self/Enemies  
-Pierces Spell Immunity: Yes  
+Dispellable: Yes  
+35/40/45/50/100/200 mana || 20/19/18/17/16/15 cooldown  
 
-Gives a chance to avoid attacks and to deal critical damage. Drunken Brawler will always trigger if you have not attacked, or have not been attacked, in the last several seconds.
+Goes into a drunken brawler state, granting you a chance to avoid attacks and to deal critical damage. Moves with a varying movement speed, alternating between 20% slower and 40% faster. Lasts 5 seconds.
 
-**Evasion Chance**: 10%/15%/20%/25%/30%/35% (Talent 25%/30%/35%/40%/45%/50%)  
-**Critical Chance**: 10%/15%/20%/25%/30%/35% (Talent 25%/30%/35%/40%/45%/50%)  
-**Critical Damage**: 230%  
-**Guaranteed Proc Timer**: 13/12/11/10/8/6  
+**Evasion Chance**: 50%/60%/70%/80%/85%/90%  
+**Critical Chance**: 80%  
+**Critical Damage**: 200%/220%/240%/260%/280%/300% (Talent 375%/395%/415%/435%/455%/475%)  
+**Movement Speed Slow**: 20%  
+**Movement Speed Bonus**: 40%  
+**Duration**: 5  
 
 \---
 
@@ -142,7 +148,7 @@ Damage: 75/115/155/335/655 ‒ 85/125/165/345/665
 ## Talents
 <br> | Talents | <br>
 ---|---|---
-+15% Drunken<br>Brawler Chance  | <p align="center">25 | -65s Primal Split <br> Cooldown
++175% Drunken Brawler<br>Critical Strike | <p align="center">25 | -65s Primal Split <br> Cooldown
 +100 Attack Speed | <p align="center">20 | +1500 Health to<br>Primal Split Units 
 +20% Magic Resistance | <p align="center">15 | +3s Thunder Clap Slow
 +200 Health | <p align="center">10 | +30 Damage
