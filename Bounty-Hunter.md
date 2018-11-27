@@ -21,7 +21,6 @@ Hurls a deadly shuriken at an enemy unit, dealing damage and mini-stunning the t
 **Bounce Range**: 1200  
 **Stun Duration**: 0.1 (_Aghanim's Scepter_: 0.75)  
 **Note**:  
-
 - _Aghanim's Scepter_ Effect: Shuriken Toss bounces twice. 
 
 \---
@@ -30,14 +29,14 @@ Hurls a deadly shuriken at an enemy unit, dealing damage and mini-stunning the t
 Ability: Passive  
 Affects: Enemies  
 Pierces Spell Immunity: Yes  
-12/10/8/6/6/6 cooldown  
+12/9/6/3/3/3 cooldown  
 
-Bounty Hunter plans his next hit, passively adding a critical strike and maim to his next attack.
+Bounty Hunter plans his next hit, dealing bonus damage and stealing some unreliable gold.
 
-**Critical Damage**: 150%/175%/200%/225%/250%/275% (Talent 275%/300%/325%/350%/375%/400%)  
-**Move Speed Slow**: 15%/20%/25%/30%/40%/50%  
-**Attack Speed Slow**: 15/20/25/30/60/120  
-**Slow Duration**: 3  
+**Critical Damage**: 80/110/140/170/260/400  
+**Gold Steal**: 12/18/24/30/100/500 (Talent 102/108/114/120/190/590)  
+
+\---
 
 ### E: Shadow Walk
 Ability: No Target  
@@ -49,8 +48,11 @@ Bounty Hunter becomes invisible and gains the ability to move through other unit
 
 **Cast Point**: 0  
 **Fade Time**: 1/0.75/0.5/0.25/0.1/0  
-**Damage**: 30/60/90/120/260/400  
-**Duration**: 30  
+**Move Speed Slow**: 14%/20%/26%/32%/40%/50%  
+**Invisibility Duration**: 30  
+**Slow Duration**: 4  
+
+\---
 
 ### R: Track
 Ability: Target Unit  
@@ -59,20 +61,25 @@ Pierces Spell Immunity: Yes
 Dispellable: Yes  
 65 mana || 4 cooldown  
 
-Tracks an enemy hero, granting True Sight of the target, and information on how much gold it is carrying. Allies near the hunted are granted bonus movement speed. If the target dies, Bounty Hunter and nearby heroes collect a bonus bounty of gold.
+Tracks an enemy hero, granting True Sight of the target, and information on how much gold it is carrying. You move faster when near the tracked unit and deal critical strikes when attacking it. If the target dies, Bounty Hunter and nearby heroes collect a bonus bounty of gold. Casting Track does not take you out of invisibility.
 
-**Cast Range**: 1200  
+**Cast Range**: 1000  
 **Cast Point**: 0.3  
-**Speed Radius**: 900  
+**Critical Strike**: 140%/160%/180%/250%/275%  
 **Move Speed Bonus**: 16%/18%/20%/25%/30%  
+**Move Speed Radius**: 900  
 **Self Bonus Gold**: 1000/2000/3000/6000/9000 (Talent 4000/5000/6000/9000/12000)  
 **Allies Bonus Gold**: 500/1000/1500/3000/4500 (Talent 3500/4000/4500/6000/7500)  
+**Allies Gold Radius**: 1200  
 **Debuff Duration**: 30  
 
 ## Talents
 <br> | Talents | <br>
 ---|---|---
 +3000 Track Gold | <p align="center">25 | 50% Evasion
-+125% Jinada Critical<br> Strike  | <p align="center">20 | +175 Shuriken<br>Toss Damage 
++90 Jinada Gold Steal  | <p align="center">20 | +175 Shuriken<br>Toss Damage 
 +350 Health | <p align="center">15 | +50 Attack Speed
 +30 Damage | <p align="center">10 | +25 Movement Speed 
+
+## Trivia
+* Currently none, for now.
