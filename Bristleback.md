@@ -18,7 +18,7 @@ Covers a target in snot, causing it to have reduced armor and movement speed. Mu
 **Radius**: 0 (_Aghanim's Scepter_: 750)  
 **Max Stacks**: 4 (Talent 10)  
 **Base Armor Reduction**: 2  
-**Armor Reduction per Stack**: 1/1.4/1.8/2.2/3/4  
+**Armor Reduction per Stack**: 1.4/1.8/2.2/2.6/4/5  
 **Base Move Speed Slow**: 20%  
 **Move Speed Slow per Stack**: 3%/6%/9%/12%/16%/20%  
 **Hero Duration**: 5  
