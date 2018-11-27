@@ -69,6 +69,7 @@ Affects: Zet, the Self
 Briefly refocusing its fractured elements into a single form, the Arc Warden is able to create a perfect electrical duplication of itself. The duplicate can use all of Arc Warden's current items and spells, except consumables and items that drop on death. The duplicate has separate item and ability cooldowns.
 
 **Cast Point**: 0.15  
+**Double's Gold/XP**: 180/240/300/720/1500  
 **Duration**: 14/16/18/21/24  
 
 ## Talents
@@ -76,7 +77,7 @@ Briefly refocusing its fractured elements into a single form, the Arc Warden is 
 ---|---|---
 +350 Spark Wraith Damage  | <p align="center">25 | 30% Lifesteal
 +125 Attack Range | <p align="center">20 | -1.5s Spark Wraith <br> Cooldown 
-+400 Flux Cast Range | <p align="center">15 | +350 Health
++400 Flux Cast Range | <p align="center">15 | +300 Health
 +25 Attack Speed | <p align="center">10 | 8% Cooldown Reduction 
 
 ## Trivia
