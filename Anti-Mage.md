@@ -41,16 +41,16 @@ Short distance teleportation that allows Anti-Mage to move in and out of combat.
  
 \---
 
-### E: Spell Shield
-Ability: Passive  
+### E: Counterspell
+Ability: No Target  
 Affects: Self  
+Dispellable: Yes  
+40 mana || 15/11/7/3/3/3 cooldown  
 
-Increases Anti-Mage's resistance to magic damage.
+Passively grants you magic resistance. Can be activated to create an anti-magic shell around you that sends back any targeted spells back towards enemies instead of affecting you.
 
 **Magic Resistance Bonus**: 10%/20%/30%/40%/50%/60% (Talent 35%/45%/55%/65%/75%/85%)  
-**Shield Cooldown**: 15  
-**Note**:  
-- _Aghanim's Scepter_ Effect: Grants spell block and spell reflection once per a period of time, like linken and lotus orb work together.
+**Shell Duration**: 1.4  
 
 \---
 
