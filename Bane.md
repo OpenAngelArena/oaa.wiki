@@ -8,17 +8,18 @@
 Ability: Target Unit  
 Affects: Enemy Heroes  
 Pierces Spell Immunity: No  
-Dispellable: No  
-95 mana || 8 cooldown  
+Dispellable: Yes  
+70/90/110/130/260/500 mana || 12/10/8/6/6/6 cooldown  
 
-Weakens an enemy unit, reducing its physical damage.
+Lower's the target's status resistance and attack speed.
 
 **Cast Range**: 1000  
-**Cast Point**: 0.4  
-**Attack Damage Reduction/Bonus**: 30/60/90/120/270/420 (Talent 130/160/190/220/370/520)  
-**Duration**: 8/12/16/20/20/20  
+**Cast Point**: 0.3  
+**Status Resistance Reduction**: 36%/44%/52%/60%/68%/76%  
+**Attack Speed Reduction**: 40/60/80/100/200/400 (Talent 140/160/180/200/300/500)  
+**Duration**: 8  
 **Note**:  
-- If the level 15 Talent is taken, Enfeeble steals the damage too. 
+- If the level 15 Talent is taken, Enfeeble steals the attack speed. 
 
 \---
 
@@ -80,8 +81,8 @@ CHANNELED - Grips an enemy unit, disabling it and causing heavy damage over time
 <br> | Talents | <br>
 ---|---|---
 +7s Fiend's Grip Duration  | <p align="center">25 | +250 Brain Sap<br>Damage/Heal 
-+65 Movement Speed | <p align="center">20 | +100 Enfeeble<br>Damage Reduction 
-+10% Spell Amplification | <p align="center">15 | Enfeeble Steals Damage
++65 Movement Speed | <p align="center">20 | +100 Enfeeble<br>Attack Speed Reduction 
++10% Spell Amplification | <p align="center">15 | Enfeeble Steals<br>Attack Speed
 +100 Cast Range | <p align="center">10 | +6 Armor
 
 ## Trivia
