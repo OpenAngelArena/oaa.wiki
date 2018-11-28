@@ -16,7 +16,7 @@ Slams the ground, stunning and damaging nearby enemy units.
 
 **Cast Point**: 0.5  
 **Radius**: 315  
-**Damage**: 100/150/200/250/500/750  
+**Damage**: 80/110/140/170/500/750  
 **Stun Duration**: 1.75/2/2.25/2.5/2.5/2.5 (Talent 2.75/3/3.25/3.5/3.5/3.5)  
 
 \---
@@ -31,23 +31,28 @@ Pierces Spell Immunity: No
 Centaur strikes a mighty blow at melee range, damaging both himself and a small area around the target. Centaur cannot die from Double Edge.
 
 **Cast Range**: 150  
-**Cast Point**: 0.5  
-**Damage**: 175/250/325/400/775/1150 (Talent 475/550/625/700/1075/1450)  
+**Cast Point**: 0.4  
 **Radius**: 190  
+**Damage**: 150/200/250/300/600/1000  
+**Str as Bonus Damage**: 40%/60%/80%/100%/110%/120% (Talent 90%/110%/130%/150%/160%/170%)  
 
 \---
 
-### E: Return
-Ability: Passive (Talent Aura)  
-Affects: Enemies  
+### E: Retaliate
+Ability: No Target/Passive (Talent Aura)  
+Affects: Enemies/Self  
 Damage Type: Physical  
 Pierces Spell Immunity: Yes  
+55/50/45/40/35/30 cooldown  
 
-Centaur counters all attacks, dealing damage back to the attacker based on a percentage of Centaur's strength.
+Centaur counters all attacks, dealing damage back to the attacker. Each time Centaur gets attacked by a hero or a tower, he gains a charge counter. Can be cast to consume all charges, granting you a percentage base damage increase for 20 seconds.
 
-**Base Damage**: 16/18/20/22/32/42  
-**Str as Bonus Damage**: 30%/45%/60%/75%/90%/120% (Talent 45%/60%/75%/90%/105%/135%)  
-**Aura Radius**: 0 (Talent 900)  
+**Cast Point**: 0  
+**Return Damage**: 16/32/48/64/80/100 (Talent 66/82/98/114/130/150)  
+**Attack Damage Bonus per Stack**: 6%/9%/12%/15%/18%/21%  
+**Max Stacks**: 13  
+**Active Duration**: 20  
+**Aura Radius**: 0 (Talent 1200)  
 Note:  
 - If the level 25 talent is taken, Return is an aura that grants allies return. 
 
@@ -58,7 +63,7 @@ Ability: No Target
 Affects: Allies/Enemies  
 Damage Type: Magical  
 Pierces Spell Immunity: No  
-100 mana || 90/75/60/60/60 cooldown  
+150 mana || 110/100/90/75/60 cooldown  
 
 Centaur leads all allies into a vicious charge causing them to move through units at max speed and stop any enemy units they trample. Trampled enemies take damage based on Centaur Warrunner's strength. Each enemy can be trampled once.
 
@@ -67,7 +72,7 @@ Centaur leads all allies into a vicious charge causing them to move through unit
 **Allies Damage Reduction**: 0 (_Aghanim's Scepter_: 40%)  
 **Str as Damage**: 100%/200%/300%/450%/650%  
 **Slow Movement Speed**: 100%  
-**Slow Duration**: 1.8  
+**Slow Duration**: 2.3  
 **Effect Radius**: 105  
 **Duration**: 4  
 **Note**:  
@@ -76,10 +81,10 @@ Centaur leads all allies into a vicious charge causing them to move through unit
 ## Talents
 <br> | Talents | <br>
 ---|---|---
-+1s Hoof Stomp Duration | <p align="center">25 | Gains Return Aura
-+20 Strength | <p align="center">20 | +300 Double Edge Damage 
-+15% Return <br>Strength Damage  | <p align="center">15 | +75 Damage
-+10% Magic Resistance | <p align="center">10 | 10% Evasion
++1s Hoof Stomp Duration | <p align="center">25 | Gains Retaliate Aura
++20 Strength | <p align="center">20 | +50 Retaliate Damage 
++50% Double Edge <br>Strength Damage  | <p align="center">15 | +30 Base Damage
++20 Movement Speed | <p align="center">10 | 10% Evasion
 
 ## Trivia
 * Currently none, for now.
