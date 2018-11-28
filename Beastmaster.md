@@ -2,6 +2,7 @@ Karroch, The Beastmaster, is a melee strength hero that needs little bit of micr
 
 ## Difference to vanilla
 * Wild Axes Damage increased.
+* Boar Damage increased.
 * XP or gold talent changes.
 
 ## Abilities
@@ -27,44 +28,46 @@ Beastmaster sends his axes flying and calls them home again, slicing through ene
 
 \---
 
-### W: Call of the Wild
+### W: Call of the Wild: Boar
 Ability: No Target  
-50/60/70/80/140/200 mana || 60 cooldown  
+50/50/50/50/100/200 mana || 42/38/34/30/26/22 cooldown  
 
-Beastmaster calls forth beasts to aid in the battlefield.  
-
-Level 1: Boar Level 1  
-Level 2: Boar Level 2  
-Level 3: Boar Level 3 + Hawk  
-Level 4: Boar Level 4 + Hawk + Random Neutral  
-Level 5: Boar Level 5 + Hawk + Random Neutral  
-Level 6: Boar Level 6 + Hawk + Random Neutral  
-
-Neutral spawns one of these:  
--Alpha Wolf  
--Blue Centaur  
--Ensnare Troll  
--Big Hellbear  
--Pink Satyr  
+Beastmaster calls forth a Boar to aid in the battlefield.
 
 **Cast Point**: 0.3  
+**Boars Summoned**: 1  
 **Duration**: 60  
-**Boar HP**: 200/300/400/500/2500/5000  
-**Boar Damage**: 20/30/40/50/250/500  
-**Boar Slow**: 10/20/30/40/100/160 
-**Hawk HP**: 350  
-**Hawk Vision**: 1000/1000/1000/1000/2000/3000  
+**Boar HP**: 300/450/600/750/2500/5000  
+**Boar Damage**: 20/30/40/64/250/500  
+**Boar AS Slow**: 10/20/30/40/100/160  
+**Boar MS Slow**: 10%/20%/30%/40%/100%/160%  
+**Boar Slow Duration**: 3  
 
 \---
 
-### E: Inner Beast
+### E: Call of the Wild: Hawk
+Ability: No Target  
+30 mana || 60/50/40/30/30/20 cooldown  
+
+Beastmaster sends a controllable Hawk to scout for him.
+
+**Cast Point**: 0.3  
+**Number of Hawks**: 1  
+**Duration**: 60  
+**Hawk HP**: 300/450/600/750/2500/5000  
+**Hawk Move Speed**: 300/340/380/420/480/575  
+**Hawk Vision**: 600/700/800/900/2000/3000  
+
+\---
+
+### D: Inner Beast
 Ability: Aura  
 Affects: Allies  
 
 Untaps the inner fury of allies, passively increasing their attack speed.
 
 **Bonus Attack Speed**: 15/25/35/45/65/105 (Talent 55/65/75/85/105/145)  
-**Radius**: 900  
+**Radius**: 1200  
 
 \---
 
@@ -73,7 +76,7 @@ Ability: Target Unit
 Affects: Enemies  
 Damage Type: Magical  
 Pierces Spell Immunity: Yes  
-150/175/200/325/450 mana || 90/80/70/70/70 cooldown (_Aghanim's Scepter_: 45)  
+150/175/200/325/450 mana || 90/80/70/65/60 cooldown (_Aghanim's Scepter_: 45)  
 
 Beastmaster lets loose a deafening roar that stuns, and shoves open a path to its target. All units in the path of the roar are damaged, while units shoved aside by the roar have their movement and attack speed slowed. Additionally, Beastmaster and his units gain 30% movement speed for 3 seconds.
 
@@ -81,20 +84,20 @@ Beastmaster lets loose a deafening roar that stuns, and shoves open a path to it
 **Cast Point**: 0.5  
 **Damage**: 150/225/300/650/1050  
 **Stun Duration**: 3/3.5/4/4.5/5  
-**Enemy Move Speed Slow**: 50%  
-**Enemy Attack Speed Slow**: 50  
-**Slow Duration**: 2/3/4/6/8  
-**Knockback Distance**: 300  
+**Enemy Move Speed Slow**: 60%  
+**Enemy Attack Speed Slow**: 60  
+**Slow Duration**: 3/3.5/4/7/9  
+**Knockback Distance**: 450  
 **Knockback Width**: 300  
-**Knockback Duration**: 0.6  
-**Self Movement Speed Bonus**: 30%  
+**Knockback Duration**: 1  
+**Self Movement Speed Bonus**: 40%  
 **Speed Bonus Radius**: 900  
 **Speed Duration**: 3   
 
 ## Talents
 <br> | Talents | <br>
 ---|---|---
-+2 Hawks Summoned | <p align="center">25 | +40 Inner Beast <br> Attack Speed 
+-15s Hawks Cooldown | <p align="center">25 | +40 Inner Beast <br> Attack Speed 
 +500 Health | <p align="center">20 | +80 Wild Axes Damage 
 +40 Boar Damage | <p align="center">15 | +6 Armor
 +20 Movement Speed | <p align="center">10 | +30 Damage
