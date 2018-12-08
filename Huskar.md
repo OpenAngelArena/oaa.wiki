@@ -4,21 +4,21 @@
 * No notable changes.
 
 ## Abilities
-### Q: Inner Vitality
-Ability: Target Unit  
+### Q: Inner Fire
+Ability: No Target  
 Affects: Enemies  
+Damage Type: Magical  
 Dispellable: Yes  
-140/150/160/170/255/425 mana || 22/18/14/10/10/10 cooldown  
+75/100/125/150/255/425 mana || 18/16/14/12/10/10 cooldown  
 
-Unlocks the regenerative power of a friendly unit, with healing based upon its primary attribute. If the target is below 35%, it will heal faster. Lasts 16 seconds.
+In a fiery rage, knocks all nearby enemies away from Huskar to a fixed distance, dealing damage and disarming them.
 
-**Cast Range**: 800  
-**Cast Point**: 0.3  
-**Health Regen Bonus**: 12  
-**Primary Attribute as Regen above Threshold**: 6%/8%/10%/12%/14%/18%  
-**Primary Attribute as Regen below Threshold**: 22%/30%/38%/46%/54%/70%  
-**Health Threshold**: 35%  
-**Duration**: 16  
+**Cast Point**: 0.2  
+**Radius**: 500  
+**Damage**: 100/155/210/265/320/530  
+**Knockback Distance**: 550  
+**Knockback Duration**: 0.6  
+**Disarm Duration**: 1.75/2.5/3.25/4/4.75/5.5  
 
 \---
 
@@ -45,7 +45,7 @@ Affects: Self
 Huskar's injuries feed his power, giving increased attack speed and magic damage resistance based on missing health.
 
 **Max Attack Speed Bonus**: 220/260/300/340/380/420  
-**Max Magic Resistance Bonus**: 20%/30%/40%/50%/60%/80%  
+**Strength as Max Health Regen Bonus**: 20%/40%/60%/80%/100%/150%  
 **Note**:
 - Bonus goes to the maximum once Huskar goes below 10% health, while he doesn't get affected with bonus when he is at full health.
 
@@ -72,9 +72,9 @@ Huskar draws upon his health to break an enemy's life, leaping at a target withi
 ## Talents
 <br> | Talents | <br>
 ---|---|---
-Burning Spears Pure and<br>Pierces Immunity | <p align="center">25 | +150 Attack Range
-+400 Life Break<br>Cast Range | <p align="center">20 | +15 Strength
-15% Lifesteal | <p align="center">15 | +10 Burning Spears DPS
+Burning Spears Pure and<br>Pierces Immunity | <p align="center">25 | +175 Attack Range
++400 Life Break<br>Cast Range | <p align="center">20 | +20 Strength
+20% Lifesteal | <p align="center">15 | +15 Burning Spears DPS
 +20 Damage | <p align="center">10 | +175 Health
 
 ## Trivia
