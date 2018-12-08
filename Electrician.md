@@ -1,6 +1,8 @@
 **Chatterjee**, the **Electrician**, is a melee strength hero who excels at tanking and disabling enemies while buffing allies.
+
 ## Difference to vanilla
-* New hero from the game itself
+* New hero from the game itself.  
+
 ## Abilities
 ### Q: Static Grip
 Ability: Target Unit  
@@ -8,14 +10,14 @@ Affects: Enemies
 Damage Type: Magical  
 Pierces Spell Immunity: No  
 Dispellable: Strong Dispels Only  
-100/110/120/130/130/130 mana || 14 cooldown
+100/110/120/130/140/150 mana || 14 cooldown
 
 CHANNELED - Creates a magnetic link towards an enemy that stuns, reveals, and damages it over time. Electrician is pulled towards the target while the link holds. The link will break if the target is moved over 750 distance away from Electrician.
 
-**Cast Range**: 500  
+**Cast Range**: 500/525/550/575/600/625  
 **Cast Point**: 0.3  
 **Max Channel Time**: 2.5/3.25/4.0/4.75/5.5/6.25  
-**Damage per Second**: 20/40/60/80/180/280  
+**Damage per Second**: 20/45/60/80/180/280  
 **Damage Interval**: 0.25  
 **Note**: 
 - Electrician is pulled towards the target while channeling the skill at the speed of 120. 
@@ -47,7 +49,7 @@ Affects: Self/Enemies
 Damage Type: Magical  
 Pierces Spell Immunity: No  
 Dispellable: Yes  
-75/100/125/150/150/150 mana || 15 cooldown  
+75/100/125/150/175/200 mana || 15 cooldown  
 
 Forcefully draws energy from all nearby enemies, damaging them and destroying a percentage of their maximum mana. Electrician restores mana for each enemy affected and gains movement speed if at least one enemy is affected.
 
@@ -67,7 +69,7 @@ Ability: Target Unit
 Affects: Units and Heroes  
 Pierces Spell Immunity: Yes  
 Dispellable: Yes  
-25 mana || 12/8/4/4/4 cooldown  
+25 mana || 12/8/4/4/3 cooldown  
 
 Strikes a unit with a purging bolt that removes most debuffs from an ally and grants them bonus movement speed, or removes most buffs from an enemy and slows them. Both movement speed effects decay over their duration. Destroys summoned units.
 
@@ -81,7 +83,7 @@ Dispel Type: Basic Dispel
 **Shock Bounce Range**: 0 (Aghanim's Scepter: 500)  
 **Duration**: 5  
 **Note**:  
--_Aghanim's Scepter_ Effect: bounce prioritizes heroes 
+-_Aghanim's Scepter_ Effect: Cleansing Shock now bounces, prioritizes heroes. 
 
 ## Talents
 <br> | Talents | <br>
@@ -90,6 +92,8 @@ Dispel Type: Basic Dispel
 +800 Mana | <p align="center">20 | x2 Energy Absorption <br> Mana Restore per Hero 
 +150 Cast Range | <p align="center">15 | +20 Movement Speed
 +10 Health Regen | <p align="center">10 | +2 Mana Regen
+
+<!-- stats -->
 
 ## Trivia
 * Electrician is introduced at 3.3.0 patch, she was already made long before it though to test the hero.
