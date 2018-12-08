@@ -29,7 +29,7 @@ There are currently 115 Heroes available as 2 are created from scratch, 113 are 
 ---|---|---|---|---
 | <p align="center">[[Earth Spirit]] | <p align="center">[[Earthshaker]] | <p align="center">[[Elder Titan]] | <p align="center">[[Electrician]] | <p align="center">[[Ember Spirit]]|
 |<p align="center">[[Enchantress]] | <p align="center">[[Enigma]] | <p align="center">[[Faceless Void]] | <p align="center">[[Grimstroke]] | <p align="center">[[Gyrocopter]]|
-| <p align="center">[[Huskar]] | <p align="center">[[Invoker]] | <p align="center">[[Io]] | <p align="center">[[Jakiro]] | <p align="center">[[Juggernaut]]|
+| <p align="center">[[Huskar]] | <p align="center">[[Invoker]] | <p align="center">[[Io (Wisp)]] | <p align="center">[[Jakiro]] | <p align="center">[[Juggernaut]]|
 | <p align="center"><a href="https://github.com/OpenAngelArena/oaa/wiki/Keeper-of-the-Light">Keeper<br>of the Light</a></p> | <p align="center">[[Kunkka]] | <p align="center"><a href="https://github.com/OpenAngelArena/oaa/wiki/Legion-Commander">Legion<br>Commander</a></p> | <p align="center">[[Leshrac]] | <p align="center">[[Lich]]|
 | <p align="center">[[Lifestealer]]| <p align="center">[[Lina]] | <p align="center">[[Lion]] | <p align="center">[[Lone Druid]] | <p align="center">[[Luna]]|
 | <p align="center">[[Lycan]]| <p align="center">[[Magnus]] | <p align="center">[[Medusa]] | <p align="center">[[Mirana]] | <p align="center">[[Morphling]]|
@@ -63,7 +63,7 @@ There are currently 115 Heroes available as 2 are created from scratch, 113 are 
 | <p align="center">[[Abaddon]] | <p align="center">[[Alchemist]] | <p align="center">[[Axe]] | <p align="center">[[Beastmaster]] | <p align="center">[[Brewmaster]]|
 | <p align="center">[[Bristleback]] | <p align="center"><a href="https://github.com/OpenAngelArena/oaa/wiki/Centaur-Warrunner">Centaur<br>Warrunner</a></p> | <p align="center">[[Chaos Knight]] | <p align="center">[[Clockwerk]] | <p align="center">[[Doom]]|
 | <p align="center">[[Dragon Knight]] | <p align="center">[[Earth Spirit]] | <p align="center">[[Earthshaker]] | <p align="center">[[Elder Titan]] | <p align="center">[[Electrician]]|
-| <p align="center">[[Huskar]] | <p align="center">[[Io]] | <p align="center">[[Kunkka]] | <p align="center"><a href="https://github.com/OpenAngelArena/oaa/wiki/Legion-Commander">Legion<br>Commander</a></p> | <p align="center">[[Lifestealer]]|
+| <p align="center">[[Huskar]] | <p align="center">[[Io (Wisp)]] | <p align="center">[[Kunkka]] | <p align="center"><a href="https://github.com/OpenAngelArena/oaa/wiki/Legion-Commander">Legion<br>Commander</a></p> | <p align="center">[[Lifestealer]]|
 | <p align="center">[[Lycan]] | <p align="center">[[Magnus]] | <p align="center">[[Night Stalker]] | <p align="center">[[Omniknight]] | <p align="center">[[Phoenix]] |
 | <p align="center">[[Pudge]]| <p align="center">[[Sand King]] | <p align="center">[[Slardar]] | <p align="center">[[Sohei]] | <p align="center">[[Spirit Breaker]]|
 | <p align="center">[[Sven]] | <p align="center">[[Tidehunter]] | <p align="center">[[Timbersaw]] | <p align="center">[[Tiny]] | <p align="center">[[Treant Protector]]|
