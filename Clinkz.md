@@ -2,7 +2,6 @@
 
 ## Difference to vanilla
 * Strafe attack speed bonus reduced.
-* Added Dark Pact max health gain and damage gain.
 * Talent changes for balancing.
 
 ## Abilities
@@ -29,7 +28,7 @@ Pierces Spell Immunity: Yes
 
 Imbues Clinkz's arrows with fire for extra damage.
 
-**Cast Range**: 640  
+**Cast Range**: 650  
 **Bonus Damage**: 30/40/50/60/100/150 (Talent 60/70/80/90/130/180)  
 **Note**:  
 - If the level 25 talent is taken, Searing Arrows now hit another target within clinkz's range 
@@ -50,27 +49,28 @@ Clinkz moves invisibly through units until the moment he attacks or uses an abil
 
 \---
 
-### R: Death Pact
-Ability: Target Unit  
-Affects: Enemies  
-Damage Type: Pure (HP Removal)  
-100 mana || 85 cooldown  
+### R: Burning Army
+Ability: Target Point/Vector  
+Affects: Enemy Heroes  
+125/175/225/275/325 mana || 110 cooldown  
 
-Clinkz consumes the target friendly or enemy creep, gaining a percent of its hit points as max health and damage. Death Pact has a limit to the amount of health and damage that can be gained.
+Clinkz summons an army of fiery ranged skeleton archers. Archers are immobile and die with 2 attacks from a hero. Skeletons use your current Searing Arrows ability and attack only heroes. Base damage is equal to your hero's base damage. Attack range is equal to your hero's attack range.
 
 **Cast Point**: 0.5  
-**Cast Range**: 400  
-**Bonus Health Gain**: 40%/60%/80%/100%/120%  
-**Bonus Damage Gain**: 4%/6%/8%/10%/14%  
-**Max Health Gain**: 750/1050/1350/1750/3250  
-**Max Damage Gain**: 75/105/135/175/325  
-**Duration**: 65  
+**Cast Range**: 1200  
+**Spawn Range**: 1300  
+**Number of Archers**: 4/5/6/6/6  
+**Archers Spawn Interval**: 0.8  
+**Hero Attacks to Destroy**: 2  
+**Non-Hero Attacks to Destroy**: 8  
+**Archers Attack Interval**: 1.75/1.6/1.45/1.25/1  
+**Duration**: 20  
 
 ## Talents
 <br> | Talents | <br>
 ---|---|---
 Searing Arrows Multishot | <p align="center">25 | -5s Strafe Cooldown
-+16 Health Regen | <p align="center">20 | +100 Attack Range
++16 Health Regen | <p align="center">20 | +125 Attack Range
 +30 Searing Arrows<br> Damage | <p align="center">15 | 20% Evasion
 +5 Armor | <p align="center">10 | +12% Magic Resistance 
 
