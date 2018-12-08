@@ -151,7 +151,7 @@ Damage: 75/115/155/335/655 ‒ 85/125/165/345/665
 +175% Drunken Brawler<br>Critical Strike | <p align="center">25 | -65s Primal Split <br> Cooldown
 +100 Attack Speed | <p align="center">20 | +1500 Health to<br>Primal Split Units 
 +20% Magic Resistance | <p align="center">15 | +3s Thunder Clap Slow
-+200 Health | <p align="center">10 | +30 Damage
++200 Health | <p align="center">10 | +20 Damage
 
 ## Trivia
 * Currently none, for now.
