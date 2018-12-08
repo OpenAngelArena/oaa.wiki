@@ -42,36 +42,36 @@ Surrounds the target unit with a bristling shield that damages enemy units in an
 Ability: Target Unit (Talent Target Area)  
 Affects: Allies  
 Dispellable: Yes  
-50 mana || 13/12/11/10/10/10 cooldown  
+50 mana || 16/14/12/10/10/10 cooldown  
 
-Charges a target friendly unit with power, giving it a brief burst of maximum movement speed.
+Charges a target friendly unit with power, giving it a brief burst of movement speed and removes unit collisions. Allows the unit to surpass the movement speed limit and cannot be slowed.
 
 **Cast Range**: 600  
 **Cast Point**: 0.4  
 **Radius**: 0 (Talent 400)  
-**Haste Speed**: 550  
-**Duration**: 3/4.5/6/7.5/9/10.5  
+**Haste Speed**: 36%/54%/72%/90%/108%/126%  
+**Duration**: 6  
 
 \---
 
 ### R: Wall of Replica
-Ability: Target Point  
+Ability: Target Point/Vector  
 Affects: Enemy Heroes  
 Pierces Spell Immunity: Yes  
 125/250/375/625/1250 mana || 100/100/100/95/90 cooldown  
 
 Raises a wall of warping light that slows and creates replicas of any enemy hero who crosses it. Enemy replicas serve at the Dark Seer's will. Replicas last until they are destroyed, or until the wall's duration ends.
 
-**Cast Range**: 500/900/1300/1650/2000  
-**Cast Point**: 0.4  
+**Cast Range**: 1300  
+**Cast Point**: 0.2  
 **Wall Length**: 1300  
 **Number of Walls**: 1 (Talent 2)  
 **Parallel Wall Distance**: 0 (Talent 600)  
-**Movement Speed Slow**: 75%  
+**Movement Speed Slow**: 50%/60%/70%/80%/85%  
 **Illusion Damage Dealt**: 70%/85%/100%/120%/240% (_Aghanim's Scepter_: 100%/120%/140%/180%/340%)  
 **Illusion Damage Taken**: 200%  
 **Wall Duration**: 45  
-**Slow Duration**: 0.5/0.75/1/1.25/1.5  
+**Slow Duration**: 0.75  
 
 ## Talents
 <br> | Talents | <br>
