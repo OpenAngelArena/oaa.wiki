@@ -17,7 +17,7 @@ Tethers Io to an allied unit, granting bonus movement speed to both. When Io res
 **Tether Break Distance**: 900/900/900/900/1100/1300  
 **Tether Pull Distance**: 700  
 **Tether Break Distance During Pull**: 2150  
-**Heal/Restore Transfer**: 120%/130%/140%/150%/170%/200%  
+**Heal/Restore Transfer**: 105%/120%/135%/150%/170%/200%  
 **Move Speed Bonus**: 5%/8%/11%/14%/23%/32%  
 **Note**:  
 - After Casting Tether, Q changed become Tether Break, which can be casted to break current tether and changing Q back to Tether. Broken tether also change Q back to Tether.
@@ -31,7 +31,7 @@ Ability: No Target
 Affects: Enemies  
 Damage Type: Magical  
 Pierces Spell Immunity: No  
-120/130/140/150/160/170 mana || 26/22/18/14/14/14 cooldown  
+120/130/140/150/160/170 mana || 26/24/22/20/18/14 cooldown  
 
 Summon five particle spirits that dance in a circle around Io. If a particle collides with an enemy hero, it explodes, damaging and slowing all enemy units in an area around it. Creeps take minor damage from touching a particle spirit, but do not cause them to explode. When its duration ends, any remaining Spirits explode.
 
@@ -80,7 +80,7 @@ Teleports Io and any tethered ally to any location. After the spell expires Io a
 <br> | Talents | <br>
 ---|---|---
 Attack Tethered<br>Ally's Target | <p align="center">25 | -60s Relocate<br>Cooldown
-+15 Health Regen | <p align="center">20 | +50 Movement Speed
++16 Health Regen | <p align="center">20 | +50 Movement Speed
 Tether Grants Scepter<br>Bonus | <p align="center">15 | +75 Spirits<br>Hero Damage
 +45 Damage | <p align="center">10 | +10 All Stats 
 
