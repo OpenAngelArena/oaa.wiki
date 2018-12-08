@@ -78,6 +78,7 @@ Jakiro exhales a wide line of lasting flames, which deals damage per second to a
 **Distance**: 1400 (_Aghanim's Scepter_: 1800)  
 **Radius**: 260  
 **Damage per Second**: 100/140/180/370/560 (_Aghanim's Scepter_: 125/175/225/425/650)  
+**Aura Linger Duration**: 2  
 **Duration**: 10 (_Aghanim's Scepter_: 30)  
 
 ## Talents
