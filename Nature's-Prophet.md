@@ -50,7 +50,7 @@ Converts an area of trees into Treants.
 Ability: Target Point/Target Unit  
 Affects: Enemies  
 Damage Type: Magical  
-Pierces Spell Immunity: Yes  
+Pierces Spell Immunity: No  
 175/225/275/525/750 mana || 60 cooldown  
 
 Damaging energy bounces around the map, striking enemies close to the cast point that are in vision. Each enemy hit beyond the first adds damage.
@@ -58,7 +58,7 @@ Damaging energy bounces around the map, striking enemies close to the cast point
 **Cast Range**: Global  
 **Cast Point**: 0.5  
 **Bounce Distance**: Global  
-**Number of Bounces**: 16  
+**Number of Bounces**: 18  
 **Base Damage**: 110/140/170/340/510 (_Aghanim's Scepter_: 135/170/205/410/615)  
 **Damage Increment per Bounce**: 11%  
 **Debuff Duration**: 0 (_Aghanim's Scepter_: 4)  
@@ -71,7 +71,7 @@ Damaging energy bounces around the map, striking enemies close to the cast point
 2x Treant HP/Damage | <p align="center">25 | Removed Teleportation<br>Cooldown
 -4s Sprout Cooldown | <p align="center">20 | +40 Attack Speed
 +4 Treants Summoned | <p align="center">15 | +10 Armor
-+35 Movement Speed | <p align="center">10 | +30 Damage
++25 Movement Speed | <p align="center">10 | +30 Damage
 
 ## Trivia
 * Currently none, for now.
