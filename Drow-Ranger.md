@@ -43,10 +43,10 @@ Releases a wave that silences and knocks back enemy units. Knockback distance is
 Ability: No Target/Aura  
 Affects: Allies  
 
-Adds bonus damage to the physical attack of allied, ranged Hero units on the map based on a percentage of Drow's agility. Affects creeps for 0.5 seconds when cast.
+Adds bonus attack speed to allied, ranged Hero units on the map based on a percentage of Drow's agility. Affects creeps for 30 seconds when cast.
 
 **Radius**: Global  
-**Agility as Ranged Damage Bonus**: 10%/20%/30%/40%/50%/60% (Talent 30%/40%/50%/60%/70%/80%)  
+**Agility as Ranged Damage Bonus**: 20%/40%/60%/80%/90%/100% (Talent 45%/65%/85%/105%/115%/125%)  
 **Duration**: 30  
 
 \---
@@ -55,10 +55,11 @@ Adds bonus damage to the physical attack of allied, ranged Hero units on the map
 Ability: Passive  
 Affects: Self  
 
-Drow's experiences in battle improve her accuracy and effectiveness in combat, providing a passive bonus to Agility. Grants no bonus if there are enemy heroes within 400 range.
+Drow's experiences in battle grant her a chance to launch arrows with incredible accuracy and effectiveness. Pierces through the enemy's defenses, ignoring their armor entirely. Instantly kills creeps and deals bonus proc physical damage to heroes. This ability is disabled if there is an enemy hero within 400 range.
 
 **Enemy Hero Search Radius**: 400  
-**Agility Bonus**: 35/75/120/200/280 (Talent 75/115/160/240/320)  
+**Proc Chance**: 20%/30%/40%/45%/50%  
+**Proc Bonus Damage**: 120  
 **Splinter Search Radius**: 0 (_Aghanim's Scepter_: 375)  
 **Max Splinter Targets**: 0 (_Aghanim's Scepter_: 2)  
 **Splinter Damage Reduction**: 0 (_Aghanim's Scepter_: 50%)  
@@ -68,8 +69,8 @@ Note:
 ## Talents
 <br> | Talents | <br>
 ---|---|---
-50% Cooldown Reduction | <p align="center">25 | +20% Precision Aura <br> Damage 
-+2s Gust Silence Duration | <p align="center">20 | +40 Marksmanship Agility
+50% Cooldown Reduction | <p align="center">25 | +25% Precision Aura <br> Attack Speed 
++3s Gust Silence Duration | <p align="center">20 | 25% Evasion
 +550 Gust <br> Distance/Knockback  | <p align="center">15 | +25 Attack Speed
 +5 All Stats | <p align="center">10 | +20 Movement Speed
 
