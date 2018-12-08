@@ -46,7 +46,7 @@ Damage Type: Magical
 Dispellable: No  
 70/70/70/70/105/140 mana || 60/55/50/45/45/40 cooldown/charge  
 
-Creates a spirit link between Death Prophet and an enemy unit, draining 14 + 1%/2.5%/4%/5.5%/7%/8.5 Max HP per second and slowing the enemy's movement speed by 5%/10%/15%/20%/25%/30%.
+Creates a spirit link between Death Prophet and an enemy unit, draining 14 + 1%/2.5%/4%/5.5%/7%/8.5 Max HP per second and stealing the enemy's movement speed by 4%/6%/8%/10%/15%/20%.
 
 **Cast Range**: 500  
 **Cast Point**: 0.1  
