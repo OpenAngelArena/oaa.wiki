@@ -2,6 +2,7 @@
 
 ## Difference to vanilla
 * Time Lock has cooldown to proc.
+* Time Lock reworked (still using the old one).
 * Chronosphere cooldown reduced.
 
 ## Abilities
@@ -43,9 +44,9 @@ Pierces Spell Immunity: Yes
 
 Adds the chance for an attack to lock an enemy unit in time, stunning it and dealing bonus damage. Time Lock has a 1.65 seconds cooldown.
 
-**Proc Chance**: 10%/15%/20%/25%/25%/25%  
-**Damage**: 50/75/100/125/300/475 (Talent 150/175/200/225/400/575)  
-**Hero Duration**: 1  
+**Proc Chance**: 10%/14%/18%/22%/25%/25%  
+**Damage**: 25/30/35/40/150/350 (Talent 150/175/200/225/400/575)  
+**Hero Duration**: 0.75  
 **Non-Hero Duration**: 2  
 
 \---
@@ -70,8 +71,8 @@ Creates a blister in spacetime, trapping all units caught in its sphere of influ
 ---|---|---
 +175 Chronosphere AoE | <p align="center">25 | +25% Backtrack
 +500 Time Walk<br>Cast Range | <p align="center">20 | +40 Attack Speed
-+300 Health | <p align="center">15 | +100 Time Lock Damage
-+8 Strength | <p align="center">10 | +20 Damage
++300 Health | <p align="center">15 | +70 Time Lock Damage
++8 Strength | <p align="center">10 | +15 Damage
 
 ### Level 25 Talent: Backtrack
 Avoids any source of damage. If damage has effect, damage avoided but effect persists. 
