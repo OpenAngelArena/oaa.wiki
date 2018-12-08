@@ -73,7 +73,6 @@ Dragon Knight takes the form of one of three powerful elder dragons, increasing 
 **Dragon Form Duration**: 45  
 **Corrosive Breath Damage**: 20  
 **Corrosive Breath Duration**: 5  
-**Splash Damage Radius**: 0/225/300/350/375  
 **Frost Move Speed Slow**: 30%  
 **Frost Attack Speed Slow**: 30  
 **Frost Duration**: 3  
