@@ -79,6 +79,8 @@ Lassoes an enemy and drags them in Batrider's wake. Victims cannot be dragged ov
 **Damage per Second**: 20/40/60/120/240  
 **Break Distance**: 425  
 **Duration**: 3/3.5/4/5/6  
+**Note**:  
+- _Aghanim's Scepter_ Effect: Grabs another enemy hero within 400 range. 
 
 ## Talents
 <br> | Talents | <br>
