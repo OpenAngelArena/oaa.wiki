@@ -53,7 +53,7 @@ When attacked, Axe performs a helix counter attack, dealing pure damage to all n
 
 **Radius**: 275  
 **Proc Chance**: 20%  
-**Damage**: 75/110/145/180/350/530  
+**Damage**: 75/100/140/180/350/530  
 **Note**:  
 - If the level 20 Talent is taken, attacking also procs Counter Helix. The proc chance and and cooldown are shared between attacks and being attacked. 
 
@@ -88,7 +88,7 @@ Axe spots a weakness and strikes, instantly killing an enemy unit with low healt
 ---|---|---
 +120 Battle Hunger DPS | <p align="center">25 | +100 Berserker's Call AoE
 Attacking Procs <br> Counter Helix | <p align="center">20 | +25 Health Regen
-+30 Movement Speed | <p align="center">15 | +4 Mana Regen
++30 Movement Speed | <p align="center">15 | +3 Mana Regen
 +40 Attack Speed | <p align="center">10 | +8 Strength
 
 ## Trivia
