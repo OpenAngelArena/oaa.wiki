@@ -31,9 +31,9 @@ Damage Type: Magical
 Pierces Spell Immunity: No  
 140/145/150/155/165/205 mana || 9/8/7/6/6/6 cooldown  
 
-Encases an enemy unit in ice, prohibiting movement and attack, while dealing 50 damage every half-second. Lasts 10 seconds on creeps level 6 or lower.
+Encases an enemy unit in ice, prohibiting movement, while dealing 50 damage every half-second. Lasts 10 seconds on creeps level 6 or lower.
 
-**Cast Range**: 525  
+**Cast Range**: 550  
 **Cast Point**: 0.3  
 **Damage per Second**: 100  
 **Hero Duration**: 1.5/2/2.5/3/3.5/4.5 (Talent 3/3.5/4/4.5/5/6)  
@@ -63,7 +63,7 @@ Pierces Spell Immunity: No
 
 Surrounds Crystal Maiden with random icy explosions that slow enemies and deal massive damage. Lasts 10 seconds.
 
-**Cast Point**: 0.3  
+**Cast Point**: 0  
 **Move Speed Slow**: 30%  
 **Attack Speed Slow**: 60  
 **Slow Radius**: 835  
