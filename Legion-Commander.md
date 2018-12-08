@@ -36,7 +36,7 @@ Removes debuffs and disables from the target friendly unit, and grants bonus att
 
 **Cast Range**: 700  
 **Cast Point**: 0.2  
-**Health Regen Bonus**: 30/35/40/45/70/95  
+**Health Regen Bonus**: 30/40/50/60/80/100  
 **Attack Speed Bonus**: 65/90/115/140/180/240  
 **Duration**: 5  
 
@@ -69,12 +69,13 @@ Legion Commander and the target enemy hero are forced to attack each other for a
 **Duel Duration**: 4/4.75/5.5/6.25/7 (_Aghanim's Scepter_: 6/7/8/9/10)  
 **Note**:  
 - _Aghanim's Scepter_ Effect: Increase Duel duration, makes Legion Commander spell immune in duel, and Legion Commander only takes damage from the duelist and vice versa. 
+- If a duel is won, Legion Commander gets a current level of Press the Attack.
 
 ## Talents
 <br> | Talents | <br>
 ---|---|---
 -10s Press the Attack<br>Cooldown | <p align="center">25 | +40 Duel Damage Bonus
-+10% Moment<br>Proc Chance | <p align="center">20 | +50 Movement Speed
++10% Moment<br>Proc Chance | <p align="center">20 | +40 Movement Speed
 +50 Overwhelming Odds<br>Hero Damage | <p align="center">15 | +30 Attack Speed
 +20 Damage | <p align="center">10 | +8 Strength
 
