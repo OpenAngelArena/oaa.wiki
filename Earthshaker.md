@@ -11,7 +11,7 @@ Ability: Target Point
 Affects: Enemies  
 Damage Type: Magical  
 Pierces Spell Immunity: No  
-125/140/155/170/240/320 mana || 18/17/16/15/15/15 cooldown  
+125/140/155/170/240/320 mana || 21/19/17/15/15/15 cooldown  
 
 Slams the ground with a mighty totem, creating an impassable ridge of stone while stunning and damaging enemy units along its line.
 
