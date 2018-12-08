@@ -86,7 +86,7 @@ Binds a targeted enemy hero to its nearest allied hero within the bind radius, p
 <br> | Talents | <br>
 ---|---|---
 +50% Stroke of Fate<br>Damage | <p align="center">25 | +200 Ink Swell Radius
-+2 Hits to Kill Phantom | <p align="center">20 | +600 Stroke of Fate<br>Cast Range
++1 Hits to Kill Phantom | <p align="center">20 | +600 Stroke of Fate<br>Cast Range
 +125 Cast Range | <p align="center">15 | +12% Spell Amplification
 +90 Gold/Min | <p align="center">10 | +30 Movement Speed
 
