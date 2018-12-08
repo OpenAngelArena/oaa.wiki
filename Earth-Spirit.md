@@ -1,7 +1,6 @@
 **Kaolin**, the **Earth Spirit**, is a melee strength hero who excels at disabling enemies at a line, much better if the enemy is at the wrong position.
 
 ## Difference to vanilla
-* Boulder Smash damage increased.
 * Rolling Boulder damage increased.
 * Magnetize damage increased.
 * Magnetize cooldown reduced.
@@ -15,17 +14,18 @@ Damage Type: Magical
 Pierces Spell Immunity: No  
 100 mana || 22/18/14/10/10/10 cooldown  
 
-Earth Spirit smashes the target enemy or ally, sending them in the direction he is facing. If Earth Spirit targets an area, he will smash the nearest Stone Remnant in a 200 radius. The travelling unit or Remnant damages all enemy units it hits. If an enemy is hit by a Stone Remnant, they are also stunned. Stone Remnants travel further than other units.
+Earth Spirit smashes the target enemy or ally, sending them in the direction he is facing. If Earth Spirit targets an area, he will smash the nearest Stone Remnant in a 200 radius. The travelling unit or Remnant damages all enemy units it hits. If an enemy is hit by a Stone Remnant, they are also slowed. Stone Remnants travel further than other units.
 
 **Unit Cast Range**: 150  
 **Stone Cast Range**: 200  
 **Cast Point**: 0.01  
 **Effect Radius**: 180  
-**Damage**: 75/150/225/300/675/1050  
+**Damage**: 105/170/235/300/675/1050  
 **Knockback Speed**: 900  
 **Unit Knockback Distance**: 480/600/680/800/900/1000  
 **Stone Knockback Distance**: 2000  
-**Stone Stun Duration**: 0.5/1/1.5/2/2.5/3 (Talent 1.5/2/2.5/3/3.5/4)  
+**Stone Move Speed Slow**: 80%  
+**Stone Slow Duration**: 1.25/2.5/3.25/4/4.5/5  
 
 \---
 
@@ -36,7 +36,7 @@ Damage Type: Magical
 Pierces Spell Immunity: Yes  
 50 mana || 16/12/8/4/4/4 cooldown  
 
-Earth Spirit gathers himself into a boulder and, after a 0.6s delay, rolls towards the target location, damaging enemy units. He will stop if he collides with a hero or is stunned. If he rolls over a Stone Remnant, he will travel further and faster, and enemies hit by the boulder will have their movement speed slowed.
+Earth Spirit gathers himself into a boulder and, after a 0.6s delay, rolls towards the target location, damaging and stunning enemy units. He will stop if he collides with a hero or is stunned. If he rolls over a Stone Remnant, he will travel further and faster, and stun enemies for longer.
 
 **Cast Range**: 3000  
 **Cast Point**: 0.01  
@@ -44,9 +44,9 @@ Earth Spirit gathers himself into a boulder and, after a 0.6s delay, rolls towar
 **Delay**: 0.6  
 **Default Roll Distance**: 800  
 **Stone Roll Distance**: 1600  
-**Damage**: 75/150/225/300/675/1050 (Talent 275/350/425/500/875/1250)  
-**Stone Move Speed Slow**: 80%  
-**Stone Slow Duration**: 0.8/1.2/1.6/2/2.8/3.6  
+**Damage**: 100/150/225/300/675/1050 (Talent 275/350/425/500/875/1250)  
+**Initial Stun Duration**: 0.4/0.6/0.8/1/1.2/1.4 (Talent 1.15/1.35/1.55/1.75/1.95/2.15)  
+**Bonus Stone Stun Duration**: 0.4/0.6/0.8/1/1.2/1.4  
 
 \---
 
@@ -78,7 +78,7 @@ Call a Stone Remnant to the target location. Stone Remnants have no vision and a
 **Cast Range**: 1100  
 **Cast Point**: 0  
 **Remnant Duration**: 120  
-**Stone Charges**: 6  
+**Stone Charges**: 7  
 
 \---
 
@@ -89,10 +89,10 @@ Damage Type: Magical
 Dispellable: Yes  
 100 mana || 60 cooldown  
 
-Magnetizes units in a small nearby area, causing them to take damage for a short duration. Magnetized heroes cause nearby Stone Remnants to explode, destroying the remnant and refreshing Magnetize's duration on all nearby enemies. This process can repeat multiple times. If an enemy hero is affected by silence or slows as a result of Geomagnetic Grip or Rolling Boulder, all magnetized heroes share the effects.
+Magnetizes units in a small nearby area, causing them to take damage for a short duration. Magnetized heroes cause nearby Stone Remnants to explode, destroying the remnant and refreshing Magnetize's duration on all nearby enemies. This process can repeat multiple times. If an enemy hero is affected by silence or slows as a result of Geomagnetic Grip or Boulder Smash, all magnetized heroes share the effects.
 
 **Cast Point**: 0.01  
-**Radius**: 300  
+**Radius**: 350  
 **Stone Search Radius**: 400  
 **Stone Refresh Radius**: 600  
 **Damage per Second**: 50/100/150/350/550  
@@ -119,9 +119,9 @@ Earth Spirit temporarily enchants a hero, granting them the properties of a Ston
 ## Talents
 <br> | Talents | <br>
 ---|---|---
-+1s Boulder Smash Stun<br>Duration | <p align="center">25 | Geomagnetic Grip Targets<br>Allies
++0.75s Rolling Boulder<br>Stun Duration | <p align="center">25 | Geomagnetic Grip<br>Targets Allies
 +300 Health | <p align="center">20 | +15% Spell Amplification
-+200 Rolling Boulder Damage | <p align="center">15 | +7 Armor
++200 Rolling Boulder<br>Damage | <p align="center">15 | +7 Armor
 +40 Damage | <p align="center">10 | +10 Intelligence
 
 ## Trivia
