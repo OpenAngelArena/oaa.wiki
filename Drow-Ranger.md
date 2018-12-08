@@ -70,9 +70,11 @@ Note:
 <br> | Talents | <br>
 ---|---|---
 50% Cooldown Reduction | <p align="center">25 | +25% Precision Aura <br> Attack Speed 
-+3s Gust Silence Duration | <p align="center">20 | 25% Evasion
++2s Gust Silence Duration <!-- OAA balance --> | <p align="center">20 | 25% Evasion 
 +550 Gust <br> Distance/Knockback  | <p align="center">15 | +25 Attack Speed
 +5 All Stats | <p align="center">10 | +20 Movement Speed
+
+<!-- test -->
 
 ## Trivia
 * Currently none, for now.
