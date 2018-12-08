@@ -33,7 +33,7 @@ Ember Spirit dashes around with blazing speed, attacking all enemies in the targ
 **Cast Point**: 0  
 **Radius**: 250/350/450/550/550/550  
 **Jump Interval**: 0.2  
-**Hero Attack Damage Bonus**: 30/60/90/120/200/400  
+**Hero Attack Damage Bonus**: 40/80/120/160/270/550  
 **Creep Attack Damage Reduction**: 50%  
 **Number of Charges**: 0 (Talent 2)  
 
@@ -88,8 +88,8 @@ Select the Fire Remnant to arrive at.
 ---|---|---
 -25 Remnant Charge<br>Restore Time | <p align="center">25 | 2 Sleight of Fist Charges
 True Strike | <p align="center">20 | +10% Spell Amplification
-+1s Searing Chains Duration | <p align="center">15 | +50 Flame Guard DPS
-+200 Flame Guard<br>Absorption | <p align="center">10 | +25 Damage
++1s Searing Chains Duration | <p align="center">15 | +60 Flame Guard DPS
++250 Flame Guard<br>Absorption | <p align="center">10 | +25 Damage
 
 ## Trivia
 * Currently none, for now.
