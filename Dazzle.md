@@ -6,8 +6,7 @@
 * Shallow Grave _Aghanim's Scepter_ radius increased.
 * Shadow Wave bounce reduced.
 * Shadow Wave Heal and Damage increased.
-* Weave armor per second increased.
-* Weave duration decreased.
+* Shadow Wave cooldown decreased.
 * Talent changes for balance.
 
 ## Abilities
@@ -17,9 +16,9 @@ Affects: Enemies
 Damage Type: Physical  
 Pierces Spell Immunity: No  
 Dispellable: Yes  
-80 mana || 27/24/21/18/18/18 cooldown  
+80/100/120/140/170/280 mana || 27/24/21/18/18/18 cooldown  
 
-Releases a cone of poisonous magic that strikes multiple enemy units. Deals damage over time and slows the targets. Anytime the targets get attacked, the debuff duration is refreshed.
+Releases a cone of poisonous magic that strikes multiple enemy units. Deals damage over time and slows the targets. Anytime the targets get attacked, the debuff stacks.
 
 **Cast Range**: 600/700/800/900/1000/1100  
 **Cast Point**: 0.3  
@@ -29,7 +28,7 @@ Releases a cone of poisonous magic that strikes multiple enemy units. Deals dama
 **Number of Targets**: 8  
 **Damage per Second**: 16/28/40/52/136/220 (Talent 61/73/85/97/181/265)  
 **Movement Speed Slow**: 14%/16%/18%/20%/22%/24%  
-**Duration**: 4/5/6/7/9/11  
+**Duration**: 4/5/6/7/8/9  
 
 \---
 
@@ -37,7 +36,7 @@ Releases a cone of poisonous magic that strikes multiple enemy units. Deals dama
 Ability: Target Unit (_Aghanim's Scepter_: Target Area)  
 Affects: Allied Heroes  
 Dispellable: No  
-150 mana || 60/45/30/15/12.5/10 cooldown  
+150 mana || 60/45/30/23/23/22 cooldown  
 
 An ally blessed with Shallow Grave, no matter how close to death, cannot die while under its protection.
 
@@ -53,7 +52,7 @@ Ability: Target Unit
 Affects: Allies/Enemies  
 Damage Type: Physical  
 Pierces Spell Immunity: Yes  
-90/100/110/120/170/220 mana || 12/10/8/6/6/6 cooldown (Talent 8/6/4/2/2/2)  
+90/100/110/120/170/220 mana || 14/12/10/8/7/7 cooldown  
 
 Sends out a bolt of power that arcs between allies, healing them while damaging any units standing nearby. Dazzle is always healed by Shadow Wave.
 
@@ -66,26 +65,24 @@ Sends out a bolt of power that arcs between allies, healing them while damaging 
 
 \---
 
-### R: Weave
-Ability: Target Area  
-Affects: Allied Heroes/Enemy Heroes  
-Pierces Spell Immunity: Yes  
+### R: Bad Juju
+Ability: Passive  
+Affects: Self/Enemies  
+Pierces Spell Immunity: No  
 Dispellable: No  
-100 mana || 40 cooldown  
 
-Applies a buff that increases the armor of allied heroes while decreasing the armor of enemy heroes in the target area over time.
+Passively reduces cooldowns on your abilities and items. Anytime you cast a spell, all nearby enemies will have their armor reduced. Debuff stacks and refreshes duration.
 
-**Cast Range**: 2000  
-**Cast Point**: 0.3  
-**Radius**: 575  
-**Armor per Second**: 1.5/3/4.5/6/7.5 (Talent 4/5.5/7/8.5/10)  
-**Duration**: 12  
+**Cooldown Reduction**: 20%/35%/50%/50%/50%  
+**Radius**: 1200  
+**Armor Reduction per Cast**: 2/2.25/2.5/3/3.5 (Talent 2.5/2.75/3/3.5/4)  
+**Duration**: 8  
 
 ## Talents
 <br> | Talents | <br>
 ---|---|---
-+2.5 Weave<br>Armor Per Second | <p align="center">25 | -4s Shadow Wave<br>Cooldown
-+45 Poison Touch DPS | <p align="center">20 | +50 Movement Speed
++2.5 Bad Juju Armor | <p align="center">25 | +40% Poison Touch Slow
++45 Poison Touch DPS | <p align="center">20 | +40 Movement Speed
 +100 Shadow Wave<br>Heal/Damage | <p align="center">15 | +125 Cast Range
 +200 Health | <p align="center">10 | +75 Damage
 
