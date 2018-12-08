@@ -57,20 +57,21 @@ Pierces Spell Immunity: Yes
 
 Juggernaut leaps towards the target enemy unit with a damaging attack, and then slashes other nearby enemy units, dealing between 200-225 damage per slash. Juggernaut is invulnerable for the duration.
 
+Dispel Type: Basic Dispel  
+
 **Cast Range**: 350  
 **Cast Point**: 0.3  
 **Slash Radius**: 425  
-**Slash Interval**: 0.4  
-**Number of Slashes**: 3/6/9/12/18 (Talent 8/11/14/17/23) (_Aghanim's Scepter_: +3)  
-**Min Damage per Slash**: 200  
-**Max Damage per Slash**: 225  
+**Attack Rate Multiplier**: 1.8  
+**Bonus Damage**: 30/45/60/120/240  
+**Duration**: 3/3.25/3.5/4.25/4.5 (_Aghanim's Scepter_: 4/4.25/4.5/5.25/5.5) (Talent +1)  
 
 ## Talents
 <br> | Talents | <br>
 ---|---|---
-+5 Omnislash<br>Strikes | <p align="center">25 | +600 Health
++1 Omnislash<br>Duration | <p align="center">25 | +600 Health
 +100 Blade Fury<br>DPS | <p align="center">20 | +10 Armor
-+25 Attack Speed | <p align="center">15 | +1s Blade Fury
++20 Attack Speed | <p align="center">15 | +1s Blade Fury
 +20 Movement<br>Speed | <p align="center">10 | +5 All Stats
 
 ## Trivia
