@@ -1,24 +1,26 @@
 **Lucifer**, the **Doom**, is a melee strength hero that is pretty strong before nullifier come into the game.
 
 ## Difference to vanilla
-* Devour bonus gold buffed and removed devour delay.
+* Devour bonus gold buffed.
 * Scorched Earth cooldown reduced.
 
 ## Abilities
 ### Q: Devour
-Ability: Target Unit  
+Ability: Target Unit/Autocast  
 Affects: Enemy units  
 Damage Type: Pure (HP Removal)  
 40/50/60/70/120/170 mana || 70/60/50/40/40/40 cooldown  
 
-Consumes an enemy or neutral creep, acquiring any special abilities that it possessed.
+Consumes an enemy or neutral creep, acquiring any special abilities that it possessed and gaining health regeneration for the duration.
 
 **Cast Range**: 300  
 **Cast Point**: 0.3  
 **Gold Bonus**: 125/250/500/750/1500/3000 (Talent 875/1000/1250/1500/2250/3750)  
+**Health Regeneration**: 4/8/13/18/30/40  
+**Devour Duration**: 80  
 **Note**:  
-- Creeps are instantly devoured and bonus gold are acquired  
-- If the level 20 talent is taken, Devour can target ancient creeps. 
+- Autocast enables Doom to acquire spells from the creep he eats instead of automatically eating creeps.  
+- If the level 20 talent is taken, Devour can target ancient creeps.  
 
 \---
 
@@ -33,8 +35,7 @@ Carpets the nearby earth in flames which damage enemies and heal Doom, while als
 
 **Cast Point**: 0  
 **Radius**: 600  
-**Damage per Second**: 16/24/32/40/80/120 (Talent 26/34/42/50/90/130)  
-**Health Regen Bonus**: 12/18/24/30/60/90 (Talent 22/28/34/40/70/100)  
+**Damage per Second**: 20/30/40/50/90/130 (Talent 40/50/60/70/110/150)  
 **Move Speed Bonus**: 11%/12%/13%/14%/15%/16% (Talent 27%/28%/29%/30%/31%/32%)  
 **Duration**: 10/12/14/16/18/20  
 
@@ -48,7 +49,7 @@ Pierces Spell Immunity: No
 
 Doom swings his burning sword, igniting the enemy. Stuns for 0.6 seconds and applies a 4 second burn that deals 25 + 1.25%/2.5%/3.75%/5%/6.25%/7.5% of the target's Max HP as damage per second.
 
-**Cast Range**: 150  
+**Cast Range**: 175  
 **Burn Base Damage**: 25  
 **Burn Max Health as Damage**: 1.25%/2.5%/3.75%/5%/6.25%/7.5% (Talent 4.25%/5.5%/6.75%/8%/9.25%/10.5%)  
 **Bash Duration**: 0.6  
@@ -79,10 +80,10 @@ Dispel Type: Basic Dispel
 ## Talents
 <br> | Talents | <br>
 ---|---|---
-+100% Cleave | <p align="center">25 | +3% Infernal Blade Damage
++130% Cleave | <p align="center">25 | +3% Infernal Blade Damage
 Devour Can Target Ancients | <p align="center">20 | +40 Doom DPS
 +750 Devour Bonus Gold | <p align="center">15 | 20% Evasion
-+16% Scorched Earth<br>Movement Speed | <p align="center">10 | +10 Scorched Earth<br>Damage/Heal 
++16% Scorched Earth<br>Movement Speed | <p align="center">10 | +20 Scorched Earth<br>Damage 
 
 ## Trivia
 * Currently none, for now.
