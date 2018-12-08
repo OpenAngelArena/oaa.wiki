@@ -71,7 +71,7 @@ For each point of mana missing by the target unit, damage is dealt to it and sur
 ## Talents
 <br> | Talents | <br>
 ---|---|---
--50s Mana Void Cooldown | <p align="center">25 | +25% Spell Shield 
+-50s Mana Void Cooldown | <p align="center">25 | +25% Counterspell<br>Magic Resistance
 -1.5s Blink Cooldown | <p align="center">20 | Blink Uncontrollable Illusion
 +15 Agility | <p align="center">15 | +400 Blink Cast Range
 +20 Attack Speed | <p align="center">10 | +10 Strength
