@@ -13,6 +13,8 @@ Damage Type: Magical
 
 Causes a bladestorm of destructive force around Juggernaut, rendering him immune to magic and dealing damage to nearby enemy units.
 
+Dispel Type: Basic Dispel  
+
 **Cast Point**: 0  
 **Radius**: 250  
 **Damage per Second**: 90/115/140/160/270/380 (Talent 190/215/240/260/370/480)  
