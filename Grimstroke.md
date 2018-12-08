@@ -60,8 +60,8 @@ Grimstroke shrouds an allied unit in ink, increasing its movement speed. Enemies
 **Radius**: 400 (Talent 600)  
 **Movement Speed Bonus**: 18%/18%/18%/18%/28%/38%  
 **Tendrils Damage per Second**: 25/35/45/55/90/140  
-**Expire Max Damage**: 160/240/320/400/500/650  
-**Max Stun Duration**: 2.2/2.8/3.4/4/4.6/5.2  
+**Expire Max Damage**: 100/200/300/400/500/650  
+**Max Stun Duration**: 1.7/2.4/3.1/3.8/4.5/5  
 **Buff Duration**: 3  
 
 \---
@@ -71,7 +71,7 @@ Ability: Target Unit
 Affects: Enemy Heroes  
 Pierces Spell Immunity: Yes  
 Dispellable: No  
-150/200/250/300/350 mana || 80/65/50/50/50 cooldown  
+150/200/250/300/350 mana || 90/70/50/50/50 cooldown  
 
 Binds a targeted enemy hero to its nearest allied hero within the bind radius, preventing both from moving away from each other. Any unit-targeted ability that either bound hero receives also gets cast on the other hero. If the bind is broken before the duration expires, the initial target will be bound to its nearest allied hero in the radius.
 
@@ -80,7 +80,7 @@ Binds a targeted enemy hero to its nearest allied hero within the bind radius, p
 **Latch Radius**: 550  
 **Break Distance**: 700  
 **Movement Speed Slow**: 15%/30%/45%/60%/75%  
-**Duration**: 6/8/10/11/12  
+**Duration**: 6/7/8/11/12  
 
 ## Talents
 <br> | Talents | <br>
