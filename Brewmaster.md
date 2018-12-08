@@ -64,7 +64,7 @@ Goes into a drunken brawler state, granting you a chance to avoid attacks and to
 ### R: Primal Split
 Ability: No Target  
 Affects: Self  
-125/150/175/300/425 mana || 140/120/100/100/100 cooldown  
+125/150/175/300/425 mana || 140/130/120/110/100 cooldown  
 
 Splits Brewmaster into elements, forming 3 specialized warriors, adept at survival. If any of them survive until the end of their summoned timer, the Brewmaster is reborn.
 
