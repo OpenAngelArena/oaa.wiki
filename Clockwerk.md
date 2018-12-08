@@ -33,7 +33,10 @@ Forms a barrier of energized cogs around Clockwerk, trapping any units that are 
 **Cast Point**: 0.2  
 **Duration**: 5/6/7/8/9/10  
 **Shock Search Radius**: 170  
-**Shock Mana burn and Damage**: 50/100/150/200/400/600  
+**Shock Damage**: 50/125/200/275/575/875  
+**Shock Mana burn**: 50/80/110/140/260/380  
+**Shock Knockback**: 300  
+**Knockback Duration**: 1  
 **Attacks to Destroy**: 2/2/2/2/3/4  
 
 \---
