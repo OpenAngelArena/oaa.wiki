@@ -17,7 +17,7 @@ Repeatedly strikes the targeted unit with lightning. Each strike damages nearby 
 **Cast Point**: 0.05  
 **Damage Radius**: 240  
 **Number of Strikes**: 4 (Talent 8)  
-**Damage per Strike**: 40/60/80/100/210/320 (Talent 80/100/120/140/250/360)  
+**Damage per Strike**: 45/70/95/120/220/320 (Talent 85/110/135/160/260/360)  
 **Duration**: 6 (Talent 14)  
 
 \---
