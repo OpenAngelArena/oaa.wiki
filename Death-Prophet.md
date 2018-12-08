@@ -44,7 +44,7 @@ Ability: Target Unit
 Affects: Enemies/Self  
 Damage Type: Magical  
 Dispellable: No  
-70/70/70/70/105/140 mana || 60/55/50/45/45/45 cooldown/charge  
+70/70/70/70/105/140 mana || 60/55/50/45/45/40 cooldown/charge  
 
 Creates a spirit link between Death Prophet and an enemy unit, draining 14 + 1%/2.5%/4%/5.5%/7%/8.5 Max HP per second and slowing the enemy's movement speed by 5%/10%/15%/20%/25%/30%.
 
@@ -53,7 +53,7 @@ Creates a spirit link between Death Prophet and an enemy unit, draining 14 + 1%/
 **Link Break Distance**: 750  
 **Base Health Drain per Second**: 14  
 **Max Health Drain per Second**: 1%/2.5%/4%/5.5%/7%/8.5% (Talent 2%/3.5%/5%/6.5%/8%/9.5%)  
-**Move Speed Slow**: 5%/10%/15%/20%/25%/30%  
+**Move Speed Steal**: 4%/6%/8%/10%/15%/20%  
 **Duration**: 6  
 **Number of Charges**: 1/2/3/4/5/6  
 
@@ -82,9 +82,9 @@ Unleashes evil spirits to drain the life of nearby enemy units and structures. A
 <br> | Talents | <br>
 ---|---|---
 +8 Exorcism Spirits | <p align="center">25 | Exorcism Grants Haste
--2s Crypt Swarm<br>Cooldown | <p align="center">20 | +500 Health
+-3s Crypt Swarm<br>Cooldown | <p align="center">20 | +500 Health
 +150 Cast Range | <p align="center">15 | +1% Max Health<br>Spirit Siphon 
-+12% Magic Resistance | <p align="center">10 | +40 Damage
++15% Magic Resistance | <p align="center">10 | +40 Damage
 
 ## Trivia
 * Death Prophet was considered the tankiest hero since exorcism can just deal lots of damage and then back to full health from some spirits that come back no matter how much health Death Prophet has. However, the meta shifts.
