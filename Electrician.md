@@ -90,8 +90,8 @@ Dispel Type: Basic Dispel
 ---|---|---
 +1000 Health | <p align="center">25 | Cleansing Shock <br> Always Affects Self 
 +800 Mana | <p align="center">20 | x2 Energy Absorption <br> Mana Restore per Hero 
-+150 Cast Range | <p align="center">15 | +20 Movement Speed
-+10 Health Regen | <p align="center">10 | +2 Mana Regen
++150 Cast Range | <p align="center">15 | +30 Movement Speed
++10 Health Regen | <p align="center">10 | +6 Mana Regen
 
 <!-- stats -->
 
