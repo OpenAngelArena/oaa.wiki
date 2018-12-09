@@ -36,9 +36,9 @@ Slark leaps forward, grabbing the first hero he connects with. That unit takes d
 **Cast Point**: 0  
 **Leap Distance**: 700  
 **Latch Radius**: 95  
-**Leash Radius**: 325  
+**Leash Radius**: 400  
 **Damage**: 30/60/90/120/300/500  
-**Leash Duration**: 3.5 (Talent 6.5)  
+**Leash Duration**: 2.5/2.75/3/3.25/3.5/4 (Talent 4/4.25/4.5/4.75/5/5.5)  
 
 \---
 
@@ -60,25 +60,25 @@ Slark steals the life essence of enemy heroes with his attacks, draining each of
 Ability: No Target (_Aghanim's Scepter_: Aura)  
 Affects: Self (_Aghanim's Scepter_: Allied Heroes)  
 Dispellable: No  
-120 mana || 60 cooldown  
+120 mana || 80/70/60/55/50 cooldown  
 
 When used, Slark hides himself in a cloud of shadows, becoming immune to detection. Attacking, casting spells, and using items will not reveal Slark. Passively, when not visible to the enemy team, Slark gains bonus movement speed and health regeneration.
 
 **Cast Point**: 0  
 **Aura Radius**: 0 (_Aghanim's Scepter_: 325)  
 **Fade Time**: 0  
-**Move Speed Bonus**: 30%/40%/50%/60%/70%  
+**Move Speed Bonus**: 20%/35%/50%/60%/70%  
 **Max Health as Regen per Second**: 3%/5%/7%/9%/12%  
 **Aura Linger Duration**: 0.5  
-**Active Duration**: 4 (Talent 5)  
+**Active Duration**: 4/4.25/4.5/4.75/5 (Talent 5/5.25/5.5/5.75/6)  
 
 ## Talents
 <br> | Talents | <br>
 ---|---|---
-+120s Essence Shift<br>Duration | <p align="center">25 | +1s Shadow Dance<br>Duration
-+3s Pounce Leash | <p align="center">20 | +150 Dark Pact<br>Damage
++80s Essence Shift<br>Duration | <p align="center">25 | +1s Shadow Dance<br>Duration
++1.5s Pounce Leash | <p align="center">20 | +150 Dark Pact<br>Damage
 20% Lifesteal | <p align="center">15 | +30 Attack Speed
-+8 Agility | <p align="center">10 | +10 Strength
++6 Agility | <p align="center">10 | +10 Strength
 
 ## Trivia
 * Currently none, for now.
