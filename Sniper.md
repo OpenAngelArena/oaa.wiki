@@ -44,12 +44,16 @@ Sniper increases his accuracy, giving him a chance to deal extra damage and brie
 \---
 
 ### E: Take Aim
-Ability: Passive  
+Ability: Passive/No Target  
 Affects: Self  
+30 mana || 15/12/9/6/6/6 cooldown  
 
-Extends the attack range of Sniper's rifle.
+Extends the attack range of Sniper's rifle. Can be activated to double the attack range bonus for 1 attack.
 
-**Attack Range Bonus**: 100/200/300/400/500/600  
+**Cast Point**: 0  
+**Passive Attack Range Bonus**: 100/200/300/400/500/600  
+**Active Attack Range Bonus**: 100/200/300/400/500/600  
+**Active Max Attacks**: 1  
 
 \---
 
@@ -57,7 +61,7 @@ Extends the attack range of Sniper's rifle.
 Ability: Target Unit (_Aghanim's Scepter_: Target Area)  
 Affects: Enemies  
 Damage Type: Magical (_Aghanim's Scepter_: Physical)  
-Pierces Spell Immunity: Yes  
+Pierces Spell Immunity: No  
 Dispellable: No  
 175/225/275/415/690 mana || 20/15/10/10/10 cooldown  
 
