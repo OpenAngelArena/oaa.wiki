@@ -44,7 +44,6 @@ A powerful banishing spell that slows a unit and renders it unable to attack or 
 Ability: Target Point  
 Affects: Enemies  
 Damage Type: Magical  
-Pierces Spell Immunity: Yes  
 80 mana || 35 cooldown  
 
 Pugna places a Nether Ward at the target location. The ward reduces the mana regeneration of nearby enemy heroes, and will fire at any enemy hero who casts a spell. Nether Ward deals damage equal to the damage multiplier times the mana spent by the enemy hero.
@@ -65,7 +64,7 @@ Pugna places a Nether Ward at the target location. The ward reduces the mana reg
 Ability: Channeled, Target Unit  
 Affects: Enemies/Allies  
 Damage Type: Magical  
-Pierces Spell Immunity: Yes  
+Pierces Spell Immunity: No  
 Dispellable: No  
 125/175/225/475/725 mana || 22 cooldown (_Aghanim's Scepter_: 0)  
 
@@ -85,7 +84,7 @@ When cast on an ally, Pugna will drain his own health into his ally.
 +1.75 Nether Ward<br>Damage Per Mana | <p align="center">25 | +200 Nether Blast<br>Damage
 +2s Decrepify Duration | <p align="center">20 | +25% Life Drain Heal
 +3 Nether Ward Health | <p align="center">15 | -1s Nether Blast<br>Cooldown
-+225 Health | <p align="center">10 | +25 Movement Speed
++225 Health | <p align="center">10 | +20 Movement Speed
 
 ## Trivia
 * Currently none, for now.
