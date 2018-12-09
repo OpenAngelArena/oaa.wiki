@@ -74,6 +74,8 @@ Creates a gigantic wave of sound in front of Queen of Pain, dealing heavy damage
 **Travel Distance**: 900  
 **End Radius**: 450  
 **Damage**: 320/410/500/900/1400 (_Aghanim's Scepter_: 370/480/590/1125/1700)  
+**Knockback Distance**: 350  
+**Knockback Duration**: 1.4  
 
 ## Talents
 <br> | Talents | <br>
