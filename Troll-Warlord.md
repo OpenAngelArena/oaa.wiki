@@ -1,7 +1,7 @@
 **Jah'rakal**, the **Troll Warlord**, is a ranged agility hero who can change to melee for stun chance and different skill and back to ranged, overpower the enemies with his attack speed and buff his allies' attack speed too if he wills.
 
 ## Difference to vanilla
-* Berserker's Rage bash duration reduced.
+* Berserker's Rage ensnare duration reduced.
 * Battle Trance attack speed reduced.
 
 ## Abilities
@@ -10,7 +10,7 @@ Ability: Toggle
 Affects: Self/Enemies  
 Damage Type: Magical  
 
-While active, Troll Warlord swaps from using ranged to melee attacks. Melee attacks have a chance to bash, dealing bonus damage and stunning the target. Berserker's Rage also grants additional movement speed, armor, and increased attack speed.  
+While active, Troll Warlord swaps from using ranged to melee attacks. Melee attacks have a chance to ensnare, preventing the target from moving or using mobility spells. Berserker's Rage also grants additional movement speed, armor, and increased attack speed.  
 Whirling Axes has different functionality while Berserker's Rage is active.
 
 **Cast Point**: 0  
@@ -18,9 +18,8 @@ Whirling Axes has different functionality while Berserker's Rage is active.
 **Move Speed Bonus**: 10/20/30/40/50/60  
 **Attack Range Loss**: 350  
 **Base Attack Time**: 1.45  
-**Bash Chance**: 10%  
-**Bash Damage**: 20/30/40/50/100/150  
-**Bash Duration**: 0.5/0.65/0.8/0.95/1.1/1.25  
+**Ensnare Chance**: 10%/12%/14%/16%/16%/16%  
+**Ensnare Duration**: 0.5/0.65/0.8/0.95/1.1/1.25  
 
 \---
 
@@ -65,7 +64,7 @@ Affects: Self
 
 With each continuous blow on the same target, Troll gains increased attack speed. If Troll changes targets, the stacks drop to zero.
 
-**Max Stacks**: 7/7/7/7/6/5 (Talent 10/10/10/10/9/8)  
+**Max Stacks**: 12 (Talent 15)  
 **Attack Speed Bonus per Stack**: 15/20/25/30/35/42  
 
 \---
@@ -73,21 +72,23 @@ With each continuous blow on the same target, Troll gains increased attack speed
 ### R: Battle Trance
 Ability: No Target  
 Affects: Allied Heroes  
-75 mana || 35 cooldown  
+150 mana || 90 cooldown  
 
-Troll's presence on the battlefield increases the attack speed of himself and all allied heroes.
+Troll unleashes a powerful battle trance, that forces you to continuously attack the closest enemy unit within 900 range, prioritizing heroes. Damage does not kill you during this mode. Grants you bonus lifesteal, attack speed and movement speed.
 
-Dispel Type: None (Talent Basic Dispel)
+Dispel Type: Basic Dispel (Talent Strong Dispel)
 
 **Cast Point**: 0  
-**Radius**: Global  
-**Attack Speed Bonus**: 60/100/140/180/220  
-**Duration**: 5  
+**Search Radius**: 900  
+**Lifesteal**: 40%/60%/80%/100%/120%  
+**Movement Speed Bonus**: 30%/35%/40%/50%/60%  
+**Attack Speed Bonus**: 140/170/200/230/260  
+**Duration**: 6.5  
 
 ## Talents
 <br> | Talents | <br>
 ---|---|---
-Battle Trance Dispels | <p align="center">25 | -6s Whirling Axes Cooldown
+Battle Trance<br>Strong Dispels | <p align="center">25 | -6s Whirling Axes Cooldown
 +50 Damage | <p align="center">20 | 20% Evasion
 +75 Whirling Axes Damage | <p align="center">15 | +3 Max Fervor Stacks
 +250 Health | <p align="center">10 | +10 Agility
