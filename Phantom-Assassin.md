@@ -31,26 +31,29 @@ Ability: Target Unit
 Affects: Self  
 Pierces Spell Immunity: Yes  
 Dispellable: Yes  
-50 mana || 14/11/8/5/5/5 cooldown  
+35/40/45/50/60/75 mana || 11/9/7/5/5/5 cooldown  
 
 Teleports to a unit, friendly or enemy, and grants bonus attack speed while attacking if it's an enemy unit.
 
 **Cast Range**: 1000  
-**Cast Point**: 0.3  
-**Attack Speed Bonus**: 130/130/130/130/140/160  
-**Number of Attacks**: 4/4/4/4/5/6  
-**Duration**: 4  
+**Cast Point**: 0.25  
+**Attack Speed Bonus**: 100/125/150/175/200/225  
+**Duration**: 2.25  
 
 \---
 
 ### E: Blur
-Ability: Passive  
+Ability: No Target/Passive  
 Affects: Self  
+30 mana || 60/55/50/45/40/30 cooldown  
 
-Phantom Assassin focuses inward, increasing her ability to evade enemy attacks, and allowing her to blur her body to disappear from the enemy team's minimap when far from enemy heroes.
+Phantom Assassin focuses inward, increasing her ability to evade enemy attacks. Can be activated to blur her body, causing her to be impossible to see until near enemy heroes.
 
-**Detection Radius**: 1600  
+**Cast Point**: 0.4  
 **Evasion**: 20%/30%/40%/50%/60%/75% (Talent 45%/55%/65%/75%/85%/100%)  
+**Vanish Dispel Radius**: 600
+**Vanish Dispel Delay**: 0.75
+**Vanish Duration**: 25
 
 \---
 
@@ -61,14 +64,14 @@ Affects: Self
 Phantom Assassin refines her combat abilities, gaining a chance of delivering a devastating critical strike to enemy units. Stifling Dagger shares the same critical strike chance.
 
 **Proc Chance**: 15% (Talent 20%)  
-**Critical Damage**: 230%/340%/450%/610%/770%  
+**Critical Damage**: 210%/330%/450%/610%/770%  
 
 ## Talents
 <br> | Talents | <br>
 ---|---|---
 +25% Blur Evasion | <p align="center">25 | +5% Coup de Grace<br>Proc Chance
 Triple Strike<br>Stifling Dagger | <p align="center">20 | 20% Lifesteal
-+20% Cleave | <p align="center">15 | -4 Armor Corruption
++30% Cleave | <p align="center">15 | -3 Armor Corruption
 +15 Damage | <p align="center">10 | +150 Health
 
 ## Trivia
