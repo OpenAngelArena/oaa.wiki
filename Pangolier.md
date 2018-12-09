@@ -1,6 +1,7 @@
 **Donté Panlin**, the **Pangolier**, is a melee agility hero who is known to scatter heroes with his Rolling Thunder.
 
 ## Difference to vanilla
+* Heartpiercer remains instead getting reworked into Lucky Shot.
 * Heartpiercer only negates base armor.  
 * Rolling Thunder damage increased.
 
@@ -92,7 +93,7 @@ Dispel Type: Basic Dispel
 -35s Rolling Thunder<br>Cooldown | <p align="center">25 | -3s Swashbuckle<br>Cooldown
 +20 Strength | <p align="center">20 | +40 Swashbuckle<br>Damage
 +2s Rolling Thunder<br>Duration | <p align="center">15 | 2s Shield Crash CD<br>in Ball
-+25 Movement Speed | <p align="center">10 | +1.5 Mana Regen
++20 Movement Speed | <p align="center">10 | +3 Mana Regen
 
 ## Trivia
 * Currently none, for now.
