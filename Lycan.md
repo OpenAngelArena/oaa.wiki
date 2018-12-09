@@ -32,18 +32,16 @@ Summons two wolves to fight for Lycan. Level 3-4 wolves have Cripple, and level 
 Ability: No Target  
 Affects: Allies  
 Dispellable: Yes  
-40 mana || 60/55/50/45/45/45 cooldown  
-
-Grants bonus damage and bonus health to Lycan, all allied heroes and all units under their control. Howl has double effect during night.
+25/30/35/40/45/50 mana || 50/45/40/35/35/35 cooldown 
+ 
+Grants bonus attack speed, armor, and health regen to Lycan, all allied heroes and all units under their control.
 
 **Cast Point**: 0.3  
 **Radius**: Global  
-**Hero Attack Damage Bonus**: 10/15/20/25/50/75  
-**Non-Hero Attack Damage Bonus**: 4/6/8/10/14/26  
-**Hero Health Bonus**: 50/100/150/200/450/700 (Talent 650/700/750/800/1050/1300)  
-**Non-Hero Health Bonus**: 25/50/75/100/150/350  
-**Night Bonus Multiplier**: 2  
-**Duration**: 13  
+**Attack Speed Bonus**: 20/30/40/50/75/100  
+**Armor Bonus**: 3/4/5/6/8/12  
+**Health Regen Bonus**: 4/6/8/10/15/20  
+**Duration**: 9  
 
 \---
 
@@ -53,7 +51,7 @@ Affects: Self
 
 Increases the HP regeneration and damage of Lycan and all units under his control.
 
-**Radius**: 900  
+**Radius**: 1200  
 **Attack Damage Bonus**: 12%/24%/36%/48%/60%/85% (Talent 28%/40%/52%/64%/76%/101%)  
 **Health Regen Bonus**: 1/3/5/7/17/27 (Talent 9/11/13/15/25/35)  
 
@@ -78,7 +76,7 @@ Lycan assumes his lupine form, granting him and his units critical strikes and a
 ## Talents
 <br> | Talents | <br>
 ---|---|---
-+3 Wolves Summoned | <p align="center">25 | +600 Howl Hero Health
++3 Wolves Summoned | <p align="center">25 | +40% Shapeshift Critical Chance
 +16% Feral<br>Impulse Damage | <p align="center">20 | +8s Shapeshift Duration
 12% Cooldown Reduction | <p align="center">15 | +8 Feral HP Regen
 +20 Damage | <p align="center">10 | +5 Armor
