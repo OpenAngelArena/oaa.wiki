@@ -54,7 +54,7 @@ Encases an ally in an icy cocoon, freezing them solid while healing a base amoun
 
 **Cast Range**: 1000  
 **Cast Point**: 0.3  
-**Base Heal per Second**: 10/10/10/10/30/50  
+**Base Heal per Second**: 15/15/15/15/30/50  
 **Max Health as Heal per Second**: 3%/4%/5%/6%/7%/8%  
 **Duration**: 4  
 
