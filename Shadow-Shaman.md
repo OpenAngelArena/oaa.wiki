@@ -29,7 +29,7 @@ Creates a cone of ethereal energy that strikes multiple enemy units.
 Ability: Target Unit  
 Affects: Enemies  
 Pierces Spell Immunity: No  
-Dispellable: No  
+Dispellable: with strong dispels  
 70/110/150/190/320/450 mana || 13 cooldown (Talent 8)  
 
 Transforms an enemy unit into a harmless creature, disabling their attacks and abilities.
