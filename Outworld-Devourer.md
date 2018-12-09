@@ -2,6 +2,7 @@
 
 ## Difference to vanilla
 * Arcane Orb deals magic damage instead of pure damage.
+* Astral Imprisonment _Aghanim's Scepter_ cooldown reduced.
 
 ## Abilities
 ### Q: Arcane Orb
@@ -11,11 +12,11 @@ Damage Type: Magical
 Pierces Spell Immunity: No  
 110/140/170/200/260/360 mana  
 
-Adds extra magical damage to Outworld Devourer's attacks, based on his remaining mana pool. Steals 1/2/3/4/6/9 intelligence for 80 seconds per hit when attacking an enemy hero. Arcane Orb also does bonus damage to summoned units and illusions.
+Adds extra magical damage to Outworld Devourer's attacks, based on his remaining mana pool. Steals 1/2/3/4/6/9 intelligence for 80 seconds per hit when attacking an enemy hero. Arcane Orb damage splashes in a small area.
 
 **Cast Range**: 450  
+**Radius**: 175  
 **Current Mana as Damage**: 6%/7%/8%/9%/10%/11%  
-**Summons & Illusions Extra Damage**: 100/200/300/400/900/1400  
 **Intelligence Steal**: 1/2/3/4/6/9  
 **Steal Duration**: 80 (Talent 140)  
 **Note**:  
@@ -28,7 +29,7 @@ Ability: Target Unit
 Affects: Enemies/Allies  
 Damage Type: Magical  
 Pierces Spell Immunity: No  
-140/160/180/200/280/380 mana || 22/18/14/10/10/10 cooldown (_Aghanim's Scepter_: 12 cooldown/charge)  
+140/160/180/200/280/380 mana || 22/18/14/10/10/10 cooldown (_Aghanim's Scepter_: 10 cooldown/charge)  
 
 Places a target unit into an astral prison. The hidden unit is invulnerable and disabled. When the astral prison implodes, it deals 100/175/250/325 damage to enemies in a 400 radius around the target.
 
@@ -41,17 +42,19 @@ Places a target unit into an astral prison. The hidden unit is invulnerable and 
 
 \---
 
-### E: Essence Aura
-Ability: Aura  
-Affects: Allied Heroes  
+### E: Equilibrium
+Ability: No Target  
+Affects: Self/Enemies  
+Pierces Spell Immunity: No  
+Dispellable: Yes  
+50 mana || 18 cooldown  
 
-Whenever nearby allied Heroes or Outworld Devourer itself casts a spell, it gains a chance to restore a percentage of its mana pool. Outworld Devourer also passively gains a bonus to its base mana pool. Several skills with no cooldown and toggled spells cannot trigger Essence Aura.
+Causes any spell damage you deal to slow enemies and restore mana based on how much damage was dealt.
 
-**Radius**: 900  
-**Proc Chance**: 40% (Talent 55%)  
-**Max Mana Restored**: 10%/15%/20%/25%/30%/33%  
-**Mana Bonus**: 150/250/350/450/800/1200  
-**Aura Linger Duration**: 0.5  
+**Spell Damage as Mana Restored**: 80%/100%/120%/140%/180%/200%  
+**Movement Speed Slow**: 12%/22%/32%/42%/52%/62%  
+**Slow Duration**: 1.75  
+**Buff Duration**: 7  
 
 \---
 
@@ -75,7 +78,7 @@ Unleashes a psychic blast that removes 40% of the mana from affected heroes, whi
 ---|---|---
 15% Spell Lifesteal | <p align="center">25 | +60s Arcane Orb Int Steal
 +2 Sanity's Eclipse Multiplier | <p align="center">20 | +20 Strength
-+15% Essence Aura Chance | <p align="center">15 | +35 Movement Speed
++6 Armor | <p align="center">15 | +30 Movement Speed
 +20 Attack Speed | <p align="center">10 | +250 Health
 
 ## Trivia
