@@ -3,7 +3,6 @@
 ## Difference in vanilla
 * Moon Glaive bounces rescaled.
 * Moon Glaive damage reduction reduced.
-* Lunar Blessing bonus damage rescaled.
 * Eclipse with _Aghanim's Scepter_ are buffed.
 
 ## Abilities
@@ -44,9 +43,9 @@ Dispellable: No
 
 Increases the damage dealt by attacks from Luna and nearby allied heroes. Luna is also blessed with increased vision range at night.
 
-**Radius**: 900  
-**Attack Damage Bonus**: 14/28/42/56/112/168 (Talent 38/52/66/80/136/192)  
-**Night Vision Bonus**: 250/500/750/1000/1250/1500  
+**Radius**: 1200  
+**Primary Attribute Bonus**: 6/12/18/24/48/100  
+**Night Vision Bonus**: 200/400/600/800/1000/1500  
 **Aura Linger Duration**: 0.5  
 
 \---
@@ -72,9 +71,9 @@ Showers random nearby enemies with strikes from Luna's current level of Lucent B
 <br> | Talents | <br>
 ---|---|---
 +0.25s Eclipse<br>Lucent Ministun | <p align="center">25 | 25% Lifesteal
-+100 Lucent Beam Damage | <p align="center">20 | +10 All Stats
-+24 Lunar Blessing Damage | <p align="center">15 | -4s Lucent Beam Cooldown
-+200 Cast Range | <p align="center">10 | +20 Attack Speed
++100 Lucent Beam Damage | <p align="center">20 | +8 All Stats
++30 Movement Speed | <p align="center">15 | -4s Lucent Beam Cooldown
++200 Cast Range | <p align="center">10 | +15 Attack Speed
 
 ## Trivia
 * Currently none, for now.
