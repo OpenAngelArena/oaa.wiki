@@ -12,17 +12,12 @@ Damage Type: Magical
 Pierces Spell Immunity: Yes  
 100/130/160/190/285/475 mana || 8/7/6/5/5/5 cooldown (Talent 5.5/4.5/3.5/2.5/2.5/2.5)  
 
-Necrophos releases a wave of death around him, dealing damage to enemy units and healing allied units. Passively provides regen for 7 seconds for each unit Necrophos kills.
+Necrophos releases a wave of death around him, dealing damage to enemy units and healing allied units.
 
 **Cast Point**: 0  
 **Radius**: 475  
-**Damage**: 75/150/225/300/600/800  
-**Heal**: 100/150/200/250/450/600 (Talent 140/190/240/290/490/640)   
-**Stacks per Hero Kill**: 6  
-**Stacks per Non-Hero Kill**: 1  
-**Health Regen Bonus per Stack**: 2/3/4/5/10/15  
-**Mana Regen Bonus per Stack**: 2.25/2.5/2.75/3/4.25/5.5  
-**Stack Duration**: 7  
+**Damage**: 100/150/225/300/600/800  
+**Heal**: 100/150/200/250/450/600 (Talent 140/190/240/290/490/640)    
 
 \---
 
@@ -50,10 +45,15 @@ Affects: Enemies
 Damage Type: Magical (HP Removal)  
 Pierces Spell Immunity: Yes  
 
-Necrophos stills the hearts of his opponents, causing nearby enemy units to lose a percentage of their max health over time.
+Necrophos stills the hearts of his opponents, causing nearby enemy units to lose a percentage of their max health over time. Passively provides regen for 7 seconds for each unit Necrophos kills.
 
 **Radius**: 700  
 **Max Health Lost per Second**: 0.5%/1.1%/1.7%/2.3%/2.9%/3.5% (Talent 1.3%/1.9%/2.5%/3.1%/3.7%/4.3%)  
+**Stacks per Hero Kill**: 6  
+**Stacks per Non-Hero Kill**: 1  
+**Health Regen Bonus per Stack**: 2/3.5/5/6.5/13/20  
+**Mana Regen Bonus per Stack**: 3/4/5/6/7/8  
+**Stack Duration**: 7  
 **Aura Linger Duration**: 0.5  
 
 \---
