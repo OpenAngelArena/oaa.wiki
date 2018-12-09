@@ -20,7 +20,7 @@ Dispel Type: Basic Dispel
 **Cast Point**: 0  
 **Radius**: 300  
 **Max Channel Time**: 2.5 (Talent 3.5)  
-**Damage**: 90/120/150/180/330/480  
+**Damage**: 120/150/180/210/350/500  
 **Min Root Duration**: 0.5  
 **Max Root Duration**: 2.5 (Talent 3.5)  
 
@@ -81,7 +81,7 @@ Dispel Type: Strong Dispel
 <br> | Talents | <br>
 ---|---|---
 +2s False Promise Duration | <p align="center">25 | -5s Fate's Edict Cooldown
-False Promise Invisibility | <p align="center">20 | +65 Movement Speed
+False Promise Invisibility | <p align="center">20 | +50 Movement Speed
 +12 Intelligence | <p align="center">15 | +150 Cast Range
 +8% Spell Amplification | <p align="center">10 | +1s Fortune's End<br>Max Duration
 
