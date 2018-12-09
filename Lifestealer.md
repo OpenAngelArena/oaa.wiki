@@ -25,7 +25,7 @@ Damage Type: Physical
 
 Lifestealer's attacks damage enemies and heal himself for a percentage of his target's current health.
 
-**Enemy Current Health as Damage/Lifesteal**: 4.5%/5.5%/6.5%/7.5%/9%/11% (Talent 6.5%/7.5%/8.5%/9.5%/11%/13%)  
+**Enemy Max Health as Damage/Lifesteal**: 1.75%/2.5%/3.25%/4%/4.5%/5% (Talent 2.75%/3.5%/4.25%/5%/5.5%/6%)  
 
 \---
 
@@ -81,7 +81,7 @@ Lifestealer swallows an allied hero, allowing them to hide within him. Any heali
 ## Talent
 <br> | Talents | <br>
 ---|---|---
-+2s Rage Duration | <p align="center">25 | +2% Feast Damage/Lifesteal
++2s Rage Duration | <p align="center">25 | +1% Feast Damage/Lifesteal
 +50% Open Wounds Lifesteal | <p align="center">20 | 20% Evasion
 +30 Movement Speed | <p align="center">15 | +30 Damage
 +20 Attack Speed | <p align="center">10 | +200 Health
