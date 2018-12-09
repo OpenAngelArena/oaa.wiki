@@ -12,8 +12,9 @@ Affects: Self/Enemies
 Turns Treant invisible after a short delay when he is within close radius of a tree. Increases movement speed while invisible, and causes a disarming root when attacking out of invisibility.
 
 **Tree Search Radius**: 265  
-**Fade Delay**: 7/6/5/3/2/1  
-**Movement Speed Bonus**: 10%/18%/26%/34%/40%/46%  
+**Fade Delay**: 4/3.5/3/2.5/1.5/0.5  
+**Movement Speed Bonus**: 14%/18%/22%/26%/36%/46%  
+**Root Damage**: 30/90/150/210/330/450  
 **Root Duration**: 0.4/1/1.6/2.2/2.2/2.2 (Talent 2.4/3/3.6/4.2/4.2/4.2)  
 **Invisibility Linger Duration**: 0.75  
 
