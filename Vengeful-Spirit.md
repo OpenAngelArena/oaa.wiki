@@ -24,7 +24,7 @@ Fires a magic missile at an enemy unit, stunning and dealing damage.
 Ability: Target Point  
 Affects: Enemies  
 Damage Type: Magical  
-Pierces Spell Immunity: Yes  
+Pierces Spell Immunity: No  
 Dispellable: Yes  
 25/30/35/40/60/80 mana || 16/14/12/10/9.5/9 cooldown (Talent 10/8/6/4/3.5/3)  
 
@@ -42,32 +42,34 @@ Vengeful Spirit lets loose a wicked cry, weakening the armor of enemies and givi
 
 ### E: Vengeance Aura
 Ability: Aura  
-Affects: Allies/Enemies  
+Affects: Allies  
 
-Vengeful Spirit's presence increases the physical damage of nearby friendly units. If an allied hero is slain under the aura, an illusion of your allied hero will be created to fight for that hero.
+Vengeful Spirit's presence increases the physical damage of nearby friendly units. Spawns a Vengeance Illusion when you die that lasts until you revive.
 
 **Radius**: 1200  
 **Attack Damage Bonus**: 12%/18%/24%/30%/36%/42% (Talent 27%/33%/39%/45%/51%/57%)  
+**Number of Illusions on Death**: 1  
 **Illusion Damage Dealt**: 100%  
+**Illusion Damage Taken**: 150%  
 **Illusion Duration**: 6  
 **Aura Linger Duration**: 0.5  
+**Note**:  
+- _Aghanim's Scepter_ Effect: Vengeance illusions can cast spells, but not items. Also reduces cooldown and enables swapping units.
 
 \---
 
 ### R: Nether Swap
-Ability: Target Unit (_Aghanim's Scepter_: /Passive)  
+Ability: Target Unit  
 Affects: Heroes (_Aghanim's Scepter_: Units)  
-100/150/200/450/700 mana || 45 cooldown (_Aghanim's Scepter_: 10)  
+100/150/200/450/700 mana || 90/80/70/50/30 cooldown/charge (_Aghanim's Scepter_: 10 cooldown/charge)  
 
 Instantaneously swaps positions with a target Hero, friend or enemy. Nether Swap interrupts channeling abilities on the target.
 
-**Cast Range**: 700/950/1200/1450/1700  
+**Cast Range**: 700/850/1000/1300/1600  
 **Cast Point**: 0.3  
-**Number of Illusions on Death**: 0 (_Aghanim's Scepter_: 1)  
-**Illusion Damage Dealt**: 0 (_Aghanim's Scepter_: 100%)  
-**Illusion Damage Taken**: 0 (_Aghanim's Scepter_: 150%)  
+**Number of Charges**: 2  
 **Note**:  
-- _Aghanim's Scepter_ Effect: Summons a Vengeance illusion when she dies, which lasts until respawn and is able to use abilities but not items. Also reduces cooldown and enables swapping units.
+- _Aghanim's Scepter_ Effect: Vengeance illusions can cast spells, but not items. Also reduces cooldown and enables swapping units.
 
 ## Talents
 <br> | Talents | <br>
