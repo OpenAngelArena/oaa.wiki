@@ -12,13 +12,16 @@ Damage Type: Magical
 Pierces Spell Immunity: No  
 125 mana || 14 cooldown  
 
-Releases a wave of energetic plasma that grows in power as it expands, but also zaps on contraction, dealing damage to enemy units caught in its path. Damage increases with distance from Razor.
+Releases a wave of energetic plasma that grows in power as it expands, but also zaps on contraction, slowing and dealing damage to enemy units caught in its path. Damage and slow increases with distance from Razor. The Plasma Field hits each unit twice, once each direction.
 
 **Cast Point**: 0  
 **Max Radius**: 700  
 **Damage Width**: 200  
-**Minimum Damage**: 30/50/70/90/190/290  
-**Maximum Damage**: 160/230/300/370/720/1070  
+**Minimum Damage**: 15/25/35/45/95/195  
+**Maximum Damage**: 80/115/150/185/360/535  
+**Minimum Movement Speed Slow**: 5%  
+**Maximum Movement Speed Slow**: 25%/30%/35%/40%/50%/60%  
+**Slow Duration**: 1.5  
 
 \---
 
@@ -45,15 +48,14 @@ Ability: Passive
 Affects: Self/Enemies  
 Damage Type: Magical  
 Pierces Spell Immunity: No  
-5 cooldown (Talent 2)  
+6/5/4/3/3/3 cooldown (Talent 2)  
 
-Razor moves with increased speed, and hits a random nearby unit with a jolt of electricity every 5 seconds. The jolt deals damages, slows, and purges buffs from enemies.
+Passively increases your movement speed and occasionally hits every unit in the area for some damage.
 
-**Search Radius**: 350  
+**Radius**: 500  
 **Move Speed Bonus**: 10%/15%/20%/25%/30%/40% (Talent 14%/19%/24%/29%/34%/44%)  
-**Damage**: 60/100/140/180/380/580  
-**Move Speed Slow**: 40%  
-**Slow Duration**: 0.5/1/1.5/2/2.5/3  
+**Damage**: 60/80/100/120/180/380 (Talent 260/280/300/320/380/580)  
+**Damage Delay**: 0.3  
 
 \---
 
@@ -77,7 +79,7 @@ A powerful lightning storm strikes out at enemy units with the lowest health, de
 ## Talents
 <br> | Talents | <br>
 ---|---|---
--3s Unstable Current<br>Interval | <p align="center">25 | +100 Attack Speed
++200 Unstable Current<br>Damage | <p align="center">25 | +100 Attack Speed
 -0.1 Eye of the Storm<br>Strike Interval | <p align="center">20 | +10 Armor
 +4% Unstable Current<br>Movement Speed | <p align="center">15 | +7 Static Link<br>Damage Steal
 +15 Agility | <p align="center">10 | +200 Health
