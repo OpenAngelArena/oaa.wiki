@@ -1,8 +1,8 @@
 **Zeus**, the **Lord of Heaven**, is a ranged intelligence hero who could zap all his enemies with all the lightning and his well known wrath to take them down.
 
 ## Difference to vanilla
+<!-- * Nimbus lightning bolt cooldown is not affected by cooldown reductions, this one is so funny i don't wanna delete it, soon tho I will -->
 * Nimbus radius increased.
-* Nimbus lightning bolt cooldown is not affected by cooldown reductions.
 * XP or gold talent changes.
 
 ## Abilities
@@ -105,4 +105,4 @@ Creates a storm cloud anywhere on the map that automatically casts Lightning Bol
 +2 Mana Regen | <p align="center">10 | +6 Armor
 
 ## Trivia
-* Normally zeus can take cooldown reduction item and make nimbus strike Lightning Bolt faster, which makes nimbus overpowered in vanilla. That one is changed to not affect Lightning Bolt.
+* Currently none, for now.
