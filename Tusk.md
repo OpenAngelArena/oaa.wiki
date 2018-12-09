@@ -48,23 +48,21 @@ Tusk begins rolling into a snowball. Allies within a 350 radius can also be adde
 
 \---
 
-### E: Frozen Sigil
-Ability: No Target  
+### E: Tag Team
+Ability: No Target/Aura  
 Affects: Enemies  
 Pierces Spell Immunity: No  
-75 mana || 50 cooldown  
+40/50/60/70/100/150 mana || 15 cooldown  
 
-Tusk summons a Frozen Sigil by calling upon the deepest cold of winter. The Sigil creates a snowstorm which slows all enemy units within 600 range.
+Temporarily applies a negative debuff aura around you, causing enemies that are attacked under it to take bonus physical damage and reduced movement speed. Lasts 5 seconds.
 
-**Cast Point**: 0.1  
-**Radius**: 600  
-**Hero Attacks to Destroy**: 3/3/4/4/5/7  
-**Non-Hero Attacks to Destroy**: 12/12/16/16/20/28  
-**Move Speed Slow**: 10%/15%/20%/25%/30%/35%  
-**Attack Speed Slow**: 30/40/50/60/110/160  
+**Cast Point**: 0  
+**Radius**: 350  
+**Attack Damage Bonus**: 25/50/75/100/150/200  
+**Movement Speed Slow**: 75%  
+**Slow Duration**: 0.5  
+**Aura Duration**: 5  
 **Aura Linger Duration**: 0.5  
-**Sigil Bounty**: 90/100/110/120/130/140  
-**Sigil Duration**: 30  
 
 \---
 
