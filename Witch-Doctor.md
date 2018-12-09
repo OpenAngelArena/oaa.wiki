@@ -1,7 +1,7 @@
 **Zharvakko**, the **Witch Doctor**, is a ranged intelligence hero whose skills has everything he needs to help their allies chase then end their enemies, also provides healing.
 
 ## Difference to vanilla
-* Death Ward attack damage increased.
+* Death Ward attack damage rescaled.
 * Talent changes for balance.
 
 ## Abilities
@@ -45,7 +45,7 @@ Witch Doctor focuses his magic to heal nearby allied units.
 Ability: Target Area  
 Affects: Enemy Heroes  
 Damage Type: Magical  
-Pierces Spell Immunity: Yes  
+Pierces Spell Immunity: No  
 Dispellable: No  
 105/110/115/120/130/170 mana || 50/40/30/20/20/20 cooldown  
 
