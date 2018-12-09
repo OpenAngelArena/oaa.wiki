@@ -12,8 +12,6 @@ Dispellable: No
 
 Templar Assassin becomes highly elusive, avoiding damage and gaining a bonus to her damage. The damage and avoidance effects are separate, and have a limited number of instances.
 
-Dispel Type: None (Talent Basic Dispel)
-
 **Cast Point**: 0  
 **Number of Instances**: 3/4/5/6/7/8 (Talent 7/8/9/10/11/12)  
 **Attack Damage Bonus**: 20/40/60/80/100/120  
@@ -32,11 +30,14 @@ Pierces Spell Immunity: Yes
 
 Templar Assassin conceals herself, becoming invisible as long as she remains still. If Meld's invisibility is broken by attacking an enemy, Lanaya will deal bonus damage to the enemy and reduce their armor for 10 seconds.
 
+Dispel Type: None (Talent Basic Dispel)
+
 **Cast Point**: 0  
 **Fade Time**: 0  
 **Damage**: 50/100/150/200/450/700  
 **Armor Reduction**: 2/4/6/8/16/24 (Talent 6/8/10/12/20/28)  
 **Debuff Duration**: 10  
+**Stun Duration**: 0 (Talent 1.5)  
 **Invisible Duration**: Permanent  
 
 \---
@@ -53,7 +54,6 @@ Templar Assassin's psi blades slice through the attacked unit, splitting and dam
 **Spill Width**: 75  
 **Attack Range Bonus**: 60/120/180/240/300/360  
 **Attack Damage Spilled**: 100%  
-**Movement Speed Slow**: 0 (Talent 100%)  
 **Slow Duration**: 0 (Talent 1)  
 
 \---
@@ -93,8 +93,8 @@ Springs the nearest trap, slowing nearby enemies.
 ## Talents
 <br> | Talents | <br>
 ---|---|---
-+4 Refraction Instances | <p align="center">25 | Psi Blades Spill Paralyzes
--4 Meld Armor Reduction | <p align="center">20 | Refraction Dispels
++4 Refraction Instances | <p align="center">25 | Meld Strike 1.5s Bash
+-4 Meld Armor Reduction | <p align="center">20 | Meld Dispels
 +200 Psionic Trap Damage | <p align="center">15 | +7 Armor
 +3 Psionic Traps | <p align="center">10 | +25 Attack Speed
 
