@@ -86,7 +86,7 @@ Pierces Spell Immunity: Yes
 
 Shadow Fiend's presence reduces the armor of nearby enemies.
 
-**Radius**: 900  
+**Radius**: 1200  
 **Armor Reduction**: 3/4/5/6/10/16 (Talent 23/24/25/26/30/36)  
 **Aura Linger Duration**: 0.5  
 
@@ -96,7 +96,7 @@ Shadow Fiend's presence reduces the armor of nearby enemies.
 Ability: No Target  
 Affects: Enemies (_Aghanim's Scepter_: Enemies/Self)  
 Damage Type: Magical  
-Pierces Spell Immunity: Yes  
+Pierces Spell Immunity: No  
 150/175/200/250/500 mana || 120/110/100/100/100 cooldown
 
 Shadow Fiend gathers his captured souls to release them as lines of demonic energy. Units near Shadow Fiend when the souls are released can be damaged by several lines of energy. Any unit damaged by Requiem of Souls will have its movement speed and attack damage reduced. Lines of energy are created for every 2 souls captured through Necromastery. Requiem of Souls is automatically cast whenever Shadow Fiend dies, regardless of its cooldown.
