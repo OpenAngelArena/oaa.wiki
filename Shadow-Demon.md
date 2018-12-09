@@ -18,7 +18,7 @@ Banishes the targeted unit from the battlefield for a short duration. Upon retur
 **Illusion Damage Dealt**: 30%/45%/60%/75%/85%/100%  
 **Illusion Damage Taken**: 300%  
 **Illusion Duration**: 8/10/12/14/22/30  
-**Disruption Duration**: 2.5  
+**Disruption Duration**: 2.75  
 **Number of Charges**: 0 (Talent 2)  
 
 \---
@@ -28,17 +28,17 @@ Ability: Target Area
 Affects: Enemies  
 Pierces Spell Immunity: No  
 Dispellable: Yes  
-50/60/70/80/110/150 mana || 13/12/11/10/10/10 cooldown  
+110 mana || 26/24/22/20/18/15 cooldown  
 
-Captures the soul of a random enemy in an area, amplifies all damage they take. Units under the effect of Disruption can still be affected by Soul Catcher.
+Captures the soul of enemy units in an area, causing them to lose a percentage of their current health. When the debuff is removed, the units gain half of the lost health back. Units under the effect of Disruption can still be affected by Soul Catcher.
 
-**Cast Range**: 600  
+**Cast Range**: 700  
 **Cast Point**: 0.3  
-**Search Radius**: 450  
-**Damage Amplification**: 20%/30%/40%/50%  
-**Illusion Damage Dealt**: 0% (Talent 30%/45%/60%/75%)  
+**Radius**: 175/200/225/250/300/350  
+**Current Health Removed**: 25%/30%/35%/40%/45%/50%  
+**Illusion Damage Dealt**: 0% (Talent 30%/45%/60%/75%/90%/105%)  
 **Illusion Damage Taken**: 0% (Talent 200%)  
-**Duration**: 12  
+**Duration**: 10  
 
 \---
 
@@ -94,7 +94,7 @@ Purges the target enemy unit, removing positive buffs, and slowing the target fo
 ---|---|---
 2 Charges of Disruption | <p align="center">25 | +500 Demonic Purge<br>Damage
 -1.5s Shadow Poison<br>Cooldown | <p align="center">20 | -6s Soul Catcher<br>Cooldown
-+25% Shadow Poison<br>Damage | <p align="center">15 | +35 Movement Speed
++25% Shadow Poison<br>Damage | <p align="center">15 | +30 Movement Speed
 +75 Cast Range | <p align="center">10 | Soul Catcher Creates<br>Illusion On Death
 
 ## Trivia
