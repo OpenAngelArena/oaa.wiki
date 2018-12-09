@@ -10,7 +10,6 @@
 Ability: Target Unit  
 Affects: Allies/Enemies  
 Damage Type: Pure  
-Pierces Spell Immunity: No  
 85/100/115/130/255/380 mana || 14/13/12/11/11/11 cooldown  
 
 Instantly heals a friendly unit and damages all nearby enemy units.
@@ -23,17 +22,21 @@ Instantly heals a friendly unit and damages all nearby enemy units.
 
 \---
 
-### W: Repel
+### W: Heavenly Grace
 Ability: Target Unit  
 Affects: Allies  
 Dispellable: No  
-85/85/85/85/130/215 mana || 30/26/22/18/18/18 cooldown  
+75/75/75/75/150/220 mana || 17/16/15/14/13/12 cooldown (Talent 9/8/7/6/5/4)  
 
-Creates a divine barrier around an ally which grants them Spell Immunity and 100% resistance to Magic Damage.
+Creates a divine barrier around an ally which grants them increased Status Resistance and Health Regeneration.
+
+Dispel Type: Strong Dispel
 
 **Cast Range**: 500  
-**Cast Point**: 0.35  
-**Duration**: 4/5/6/7/8/9 (Talent 6/7/8/9/10/11)  
+**Cast Point**: 0.25  
+**Status Resistance**: 50%/60%/70%/80%/85%/90%  
+**Health Regen**: 8/12/16/20/48/60  
+**Duration**: 8  
 
 \---
 
@@ -60,13 +63,13 @@ Dispellable: Yes
 Omniknight summons a Guardian Angel that grants immunity from physical damage.
 
 **Cast Point**: 0.5  
-**Radius**: 600 (_Aghanim's Scepter_: Global)  
+**Radius**: 1200 (_Aghanim's Scepter_: Global)  
 **Duration**: 3/4/5/6/7 (_Aghanim's Scepter_: 4/5/6/7/8)  
 
 ## Talents
 <br> | Talents | <br>
 ---|---|---
-+2s Repel Duration | <p align="center">25 | +200 Purification<br>Damage/Heal
+-8s Heavenly Grace Cooldown | <p align="center">25 | +200 Purification<br>Damage/Heal
 +3 Mana Regen | <p align="center">20 | -12% Degen Aura
 +90 Damage | <p align="center">15 | +12 All Stats
 +75 Purification AoE | <p align="center">10 | +4 Armor
