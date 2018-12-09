@@ -3,6 +3,7 @@
 ## Difference to vanilla
 * Huge buff to bear and summon cooldown reduced.
 * True Form Health bonus increased.
+* Bear Movement Speed decreased.
 
 ## Abilities
 ### Q: Summon Spirit Bear
@@ -20,18 +21,18 @@ Summons a powerful Spirit Bear companion that can equip items. If the bear moves
 
 \---
 
-### W: Rabid
+### W: Spirit Link
 Ability: No Target  
 Affects: Self  
 Dispellable: Yes  
-50 mana || 35 cooldown  
+50/60/70/80/100/150 mana || 43/36/29/22/17/14 cooldown  
 
-Increases the attack and movement speed of Lone Druid and the Spirit Bear.
+Links Lone Druid and the Spirit Bear, increasing the attack speed of both and causing damage each one deals to heal the other.
 
 **Cast Point**: 0  
-**Move Speed Bonus**: 10%/15%/20%/25%/30%/35%  
-**Attack Speed Bonus**: 20/30/40/50/80/110 (Talent 60/70/80/90/120/150)  
-**Duration**: 25  
+**Attack Speed Bonus**: 20/40/60/80/100/150  
+**Lifesteal**: 40%/50%/60%/70%/90%/100%  
+**Duration**: 10  
 
 \---
 
@@ -94,9 +95,17 @@ Adds attack damage and armor to the Lone Druid as well as any nearby units under
 **Bear Health Regen**: 5/6/7/8/11/15  
 **Bear Mana**: 300  
 **Bear Mana Regen**: 0.5  
+**Bear Move Speed**: 320/330/340/350/360/370  
 **Bear Armor**: 6/9/12/15/24/32 (Talent 16/19/22/25/34/42)  
 **Bear Attack Damage**: 60/90/115/145/210/290 - 65/95/120/150/220/300  
-**Bear Attack Time**: 1.65/1.55/1.45/1.35/1.25/1.15  
+**Bear Attack Time**: 1.65/1.55/1.45/1.35/1.25/1.15 (Talent 1.45/1.35/1.25/1.15/1.05/0.95)  
+
+### Defender
+
+Spirit Bear absorbs 30% of the damage dealt to Lone Druid.
+
+Radius: 1100 (_Aghanim's Scepter_: Global)  
+Redirected Damage: 30%  
 
 ### Return
 5 cooldown  
@@ -113,22 +122,22 @@ Attacks have a chance to cause roots to burst from the ground, immobilizing the 
 **Hero Duration**: 3  
 **Creep Duration**: 9  
 
-### Savage Roar
-Same as Lone Druid's Savage Roar and shares cooldown with him.
-
 ### Demolish
 Increases the power of the Spirit Bear, causing it to deal more damage to buildings and have additional spell resistance.
 
 **Magic Resistance Bonus**: 33%  
 **Building Attack Damage Bonus**: 40%  
 
+### Savage Roar
+Same as Lone Druid's Savage Roar and shares cooldown with him.
+
 ## Talents
 <br> | Talents | <br>
 ---|---|---
 Battle Cry Grants<br>Spell Immunity | <p align="center">25 | 0 Entangle Cooldown
-+40 Rabid Attack Speed | <p align="center">20 | -25s Battle Cry<br>Cooldown
+-0.2 Spirit Bear<br>Attack Time | <p align="center">20 | -25s Battle Cry<br>Cooldown
 +10 Spirit Bear Armor | <p align="center">15 | -12s Savage Roar<br>Cooldown
-+175 Attack Range | <p align="center">10 | +250 Health
++150 Attack Range | <p align="center">10 | +250 Health
 
 ## Trivia
 * Lone Druid was bad because only either of them can take farming boots. But huge buff given to Lone Druid makes him stronger than ever.
