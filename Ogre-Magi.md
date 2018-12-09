@@ -12,7 +12,7 @@ Ability: Target Unit
 Affects: Enemies  
 Damage Type: Magical  
 Pierces Spell Immunity: No  
-75/85/95/105/135/175 mana || 12 cooldown (<u>Ultimate</u>: 10/8/6/5/4)  
+75/85/95/105/135/175 mana || 12/11/10/9/8/7 cooldown  
 
 Blasts an enemy unit with a wave of fire, dealing damage and stunning the target.
 
@@ -32,13 +32,14 @@ Pierces Spell Immunity: No
 Dispellable: Yes  
 90 mana || 15 cooldown  
 
-Drenches a target in volatile chemicals, causing it to burst into flames. The target is in immense pain, taking damage and moving more slowly.
+Drenches the target and another random unit in volatile chemicals, causing it to burst into flames. The target is in immense pain, taking damage and moving more slowly.
 
-**Cast Range**: 700 (<u>Ultimate</u>: 850/1000/1150/1200/1250)  
+**Cast Range**: 700/800/900/1000/1150/1250  
+**Second Target Search Radius**: 900/1000/1100/1200/1350/1450  
 **Cast Point**: 0.45  
-**Multicast Radius**: 0 (<u>Ultimate</u>: 1400)  
-**Effect Radius**: 0 (<u>Ultimate</u>: 150/300/450/550/700)  
+**Multicast Radius**: 0 (<u>Ultimate</u>: 1600)  
 **Multicast Interval**: 0.5  
+**Number of Targets**: 2  
 **Damage per Second**: 26/34/42/50/90/130  
 **Move Speed Slow**: 30%/32%/34%/36%/40%/45%  
 **Duration**: 5/6/7/8/11/15  
@@ -49,7 +50,7 @@ Drenches a target in volatile chemicals, causing it to burst into flames. The ta
 Ability: Target Unit/Autocast  
 Affects: Allies  
 Dispellable: Yes  
-65 mana || 20 cooldown (<u>Ultimate</u>: 15/10/5/3/0)  
+65 mana || 20/18/16/14/10/5 cooldown  
 
 Incites a frenzy in a friendly unit, increasing its movement speed and attack speed. Can be cast on towers.
 
@@ -67,17 +68,9 @@ Incites a frenzy in a friendly unit, increasing its movement speed and attack sp
 Ability: Passive  
 Affects: Self  
 
-Enables Ogre Magi to cast his spells multiple times with each use, while also granting his spells greater potency:  
-Fireblast has its cooldown decreased, its range increased.  
-Ignite hits enemies in an area, its range is increased, and it may be cast onto random nearby enemies when used.  
-Bloodlust has its cooldown reduced, and may be cast on random nearby allies when used.  
+Enables Ogre Magi to cast his abilities and items multiple times with each use. 
 
-**Fireblast Cooldown Reduction**: 2/4/6/7/8  
-**Ignite Multicast Radius**: 1400  
-**Ignite Effect Radius Increase**: 150/300/450/550/700  
-**Ignite Cast Range Increase**: 150/300/450/500/550  
-**Bloodlust Multicast Radius**: 575  
-**Bloodlust Cooldown Reduction**: 5/10/15/17/20  
+**Item Multicast Buffer Range**: 300
 **2x Multicast Chance**: 60%/60%/60%/45%/20%  
 **3x Multicast Chance**: 0%/30%/30%/30%/30%  
 **4x Multicast Chance**: 0%/0%/15%/25%/50%  
@@ -103,7 +96,7 @@ Blasts an enemy unit with a wave of fire, dealing damage and stunning the target
 ## Talents
 <br> | Talents | <br>
 ---|---|---
-+275 Fireblast Damage | <p align="center">25 | +90 Movement Speed
++275 Fireblast Damage | <p align="center">25 | +75 Movement Speed
 +40 Bloodlust AS | <p align="center">20 | +40 Strength
 +300 Health | <p align="center">15 | +90 Damage
 +100 Cast Range | <p align="center">10 | +10 Strength
