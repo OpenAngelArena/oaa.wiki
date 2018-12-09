@@ -59,12 +59,13 @@ Affects: Self/Enemies
 Damage Type: Physical  
 140/200/260/510/760 mana || 70/60/50/50/50 cooldown  
 
-Allows Nyx Assassin to become invisible and gain a speed bonus. If Nyx Assassin attacks to break the invisibility, massive bonus damage is dealt with the attack.
+Allows Nyx Assassin to become invisible and gain a speed bonus. If Nyx Assassin attacks to break the invisibility, massive bonus damage is dealt with the attack. Applies a break status on the enemy for 4 seconds.
 
 **Cast Point**: 0  
 **Fade Time**: 0  
 **Damage**: 250/400/550/1250/2000  
 **Move Speed Bonus**: 16%/18%/20%/24%/40%  
+**Break Duration**: 4  
 **Duration**: 40/50/60/70/80  
 **Note**:  
 - If the level 25 talent is taken, Vendetta allows you to walk through cliffs and trees.
@@ -94,7 +95,7 @@ Nyx Assassin buries himself beneath the battlefield over a short duration. Once 
 ---|---|---
 Vendetta<br>Unobstructed Pathing | <p align="center">25 | +100 Agility
 +175 Impale Damage | <p align="center">20 | +75% Spiked Carapace<br>Damage
-+35 Movement Speed | <p align="center">15 | +325 Health
++30 Movement Speed | <p align="center">15 | +325 Health
 +75 Cast Range | <p align="center">10 | +6% Spell Amplification
 
 ## Trivia
