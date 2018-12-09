@@ -45,7 +45,7 @@ Undying rips health away from all nearby units and uses it to heal an ally, or d
 ### E: Tombstone
 Ability: Target Point  
 Affects: Enemies  
-Pierces Spell Immunity: Yes  
+Pierces Spell Immunity: No  
 120/130/140/150/200/250 mana || 85/80/75/70/70/70 cooldown  
 
 Summons a tombstone at the target point. Zombies will frequently spawn next to every enemy unit in the area around the Tombstone, and attack them. Zombies have the Deathlust ability, which causes their attacks to slow the target, and if the target reaches below a certain amount of health, increases the attack and movement speed of the zombie.
@@ -76,30 +76,28 @@ Summons a tombstone at the target point. Zombies will frequently spawn next to e
 ### R: Flesh Golem
 Ability: No Target  
 Affects: Enemies/Self  
-Pierces Spell Immunity: Yes  
+Damage Type: Magical  
+Pierces Spell Immunity: No  
 Dispellable: No  
-100 mana || 75 cooldown  
+100 mana || 110 cooldown  
 
-Undying transforms into a horrifying flesh golem that possesses a Plague Aura. This aura slows all enemy units within 750 range and amplifies the damage they take; the closer to Undying, the more damage and slow. When a plagued unit dies, Undying is healed equal to a percentage of his own maximum health.
+Undying transforms into a horrifying flesh golem that possesses a Plague Aura. This aura slows all enemy units within 375 range and causes them to lose a percentage of their current health per second.
 
 **Cast Point**: 0  
-**Radius**: 750  
-**Min Damage Amplification**: 1%  
-**Max Damage Amplification**: 20%/25%/30%/35%/45%  
-**Min Move Speed Slow**: 1%  
-**Max Move Speed Slow**: 20%  
-**Own Max Health as Heal per Hero Death**: 15%/20%/25%/25%/25%  
-**Own Max Health as Heal per Non-Hero Death**: 2%  
+**Radius**: 375  
+**Health Bonus**: 400/1000/1600/3200/4800  
+**Current Health as Damage per Second**: 7%  
+**Movement Speed Slow**: 24%/32%/40%/56%/72%  
 **Aura Linger Duration**: 0.5  
 **Duration**: 30  
 
 ## Talents
 <br> | Talents | <br>
 ---|---|---
--2s Decay Cooldown | <p align="center">25 | Gains Reincarnation<br>200 CD
-+4 Tombstone<br>Attacks to Destroy | <p align="center">20 | +30 Tombstone<br>Zombie Damage
+-2s Decay Cooldown | <p align="center">25 | Gains Reincarnation<br>250 CD
++4 Tombstone<br>Attacks to Destroy <!-- OAA balance --> | <p align="center">20 | +30 Tombstone<br>Zombie Damage
 +50 Decay Duration | <p align="center">15 | Tombstone On Death
-+8 Health Regen | <p align="center">10 | +150 Cast Range
++10 Health Regen | <p align="center">10 | +150 Cast Range
 
 ## Trivia
 * Currently none, for now.
