@@ -105,8 +105,8 @@ Plant an invisible explosive that will only detonate after a brief delay when tr
 <br> | Talents | <br>
 ---|---|---
 +200 Mines Movement<br>Speed | <p align="center">25 | +251 Damage
-+100 Attack Range | <p align="center">20 | +60 Movement Speed
-+4 Mana Regen | <p align="center">15 | +300 Blast Off Damage
++100 Attack Range | <p align="center">20 | +50 Movement Speed
++6 Mana Regen | <p align="center">15 | +300 Blast Off Damage
 -4s Proximity Mines<br>Cooldown | <p align="center">10 | +10% Spell Amplification
 
 ### Level 25 Talent: Mobile Mines
