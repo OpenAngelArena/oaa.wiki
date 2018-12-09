@@ -22,11 +22,11 @@ The extra targets will not receive other attack effects (such as critical strike
 ### W: Mystic Snake
 Ability: Target Unit  
 Affects: Enemies/Self  
-Damage Type: Magical/Pure  
+Damage Type: Magical  
 Pierces Spell Immunity: No  
 140/150/160/170/230/300 mana || 11 cooldown
 
-A mystic snake made of energy jumps from target to target dealing damage and stealing mana. After it reaches its last target, it returns to Medusa to replenish her with mana. The snake deals more damage per jump and steals 11%/14%/17%/20%/23%/26% of the targets' total mana. Deals Pure damage to units petrified by Stone Gaze.
+A mystic snake made of energy jumps from target to target dealing damage and stealing mana. After it reaches its last target, it returns to Medusa to replenish her with mana. The snake deals more damage per jump and steals 11%/14%/17%/20%/23%/26% of the targets' total mana. 
 
 **Cast Range**: 700  
 **Cast Point**: 0.4  
@@ -58,7 +58,7 @@ Affects: Enemies
 Pierces Spell Immunity: No  
 200 mana || 90 cooldown
 
-Any enemy units looking at Medusa will have their movement and attack speed slowed. If 2 seconds of total time is accumulated looking at Medusa while Stone Gaze is active, that unit will turn to stone. Petrified units are stunned, have 100% magic damage resistance, and take bonus physical damage. If the petrified unit is an illusion, it is immediately killed.
+Any enemy units looking at Medusa will have their movement and attack speed slowed. If 2 seconds of total time is accumulated looking at Medusa while Stone Gaze is active, that unit will turn to stone. Petrified units are stunned and take bonus physical damage.
 
 **Cast Point**: 0.4  
 **Radius**: 1000  
@@ -74,7 +74,7 @@ Any enemy units looking at Medusa will have their movement and attack speed slow
 ---|---|---
 Split Shot Uses Modifiers | <p align="center">25 | +7 Split Shot Target
 +2.5s Stone Gaze<br>Duration | <p align="center">20 | +700 Mana
-+20% Mystic Snake<br>Mana Steal | <p align="center">15 | +30 Attack Speed
++35% Mystic Snake<br>Mana Steal | <p align="center">15 | +30 Attack Speed
 15% Evasion | <p align="center">10 | +20 Damage
 
 ## Trivia
