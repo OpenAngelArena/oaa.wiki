@@ -42,7 +42,7 @@ Terrorblade transforms into a powerful demon with a ranged attack. Any of Terror
 
 **Cast Point**: 0  
 **Transformation Time**: 0.35  
-**Illusion Radius**: 900  
+**Illusion Radius**: 1200  
 **Attack Damage Bonus**: 20/40/60/80/180/280  
 **Attack Range Bonus**: 400 (Talent 700)  
 **Move Speed Loss**: 25  
@@ -54,7 +54,7 @@ Terrorblade transforms into a powerful demon with a ranged attack. Any of Terror
 ### R: Sunder
 Ability: Target Unit  
 Affects: Allies Heroes/Enemy Heroes  
-Pierces Spell Immunity: Yes  
+Pierces Spell Immunity: No  
 200/100/50/25/0 mana || 120/80/40/40/40 cooldown (Talent 85/45/5/5/5)  
 
 Severs the life from both Terrorblade and a target hero, exchanging a percentage of both units' current health. Some health points must remain.
@@ -67,7 +67,7 @@ Severs the life from both Terrorblade and a target hero, exchanging a percentage
 <br> | Talents | <br>
 ---|---|---
 +300 Metamorphosis<br>Attack Range | <p align="center">25 | -35s Sunder Cooldown
--10s Reflection Cooldown | <p align="center">20 | +10 All Stats
+-8s Reflection Cooldown | <p align="center">20 | +10 All Stats
 +25 Attack Speed | <p align="center">15 | +250 Health
 10% Evasion | <p align="center">10 | +20 Movement Speed
 
