@@ -29,7 +29,7 @@ Affects: Allies
 
 Nearby friendly melee units restore health based on the damage they deal when attacking enemy units.
 
-**Radius**: 900  
+**Radius**: 1200  
 **Lifesteal**: 18%/22%/26%/30%/35%/40% (Talent 43%/47%/51%/55%/60%/65%)  
 **Aura Linger Duration**: 0.5  
 
@@ -40,7 +40,7 @@ Ability: No Target/Passive
 Affects: Enemies  
 30/45/60/75/75/75 mana || 50/50/50/50/25/15 cooldown  
 
-Wraith King passively gains a chance to deal bonus damage on an attack. Every two kills on an enemy unit adds a skeleton charge.
+Wraith King passively gains a chance to deal bonus damage on an attack. Every two kills on an enemy unit adds a skeleton charge. Skeletons respawn once when killed.
 
 **Cast Point**: 0.1  
 **Proc Chance**: 9%/11%/13%/15%/17%/19%  
@@ -48,6 +48,7 @@ Wraith King passively gains a chance to deal bonus damage on an attack. Every tw
 **Number of Kills to Gain Charge**: 2  
 **Max Skeleton Charges**: 2/4/6/8/12/17  
 **Skeletons Summoned per Charge**: 1 (Talent 2)  
+**Skeleton Respawn Delay**: 3
 **Skeleton Duration**: 90  
 
 \---
