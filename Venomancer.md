@@ -33,13 +33,13 @@ Launches a ball of venom in a line, poisoning enemy units so that they take both
 Ability: Passive  
 Affects: Enemies  
 Damage Type: Magical (HP Removal)  
-Pierces Spell Immunity: Yes  
-Dispellable: No  
+Pierces Spell Immunity: No  
+Dispellable: Yes  
 
 Adds poison damage to Venomancer's normal attacks, slowing movement speed.
 
 **Damage per Second**: 10/20/30/40/70/110  
-**Move Speed Slow**: 11%/12%/13%/14%/19%/24% (Talent 17%/18%/19%/20%/25%/30%)  
+**Move Speed Slow**: 11%/13%/15%/17%/20%/25% (Talent 19%/21%/23%/25%/28%/33%)  
 **Duration**: 15  
 
 \---
@@ -82,8 +82,8 @@ A spreading ring of poison that does damage over time to enemy units around Veno
 <br> | Talents | <br>
 ---|---|---
 3x Plague Ward<br>HP/Damage | <p align="center">25 | +800 Poison Nova AoE
-Gale Hero Impact<br>Summons 2 Wards | <p align="center">20 | +7s Poison Nova Duration
-+6% Poison Sting Slow | <p align="center">15 | +200 Cast Range
+15% Spell Lifesteal | <p align="center">20 | +7s Poison Nova Duration
++8% Poison Sting Slow | <p align="center">15 | Gale Hero Impact<br>Summons 2 Wards
 +10% Spell Amplification | <p align="center">10 | -8 Venomous Gale CD
 
 ## Trivia
