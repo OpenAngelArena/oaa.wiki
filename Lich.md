@@ -1,7 +1,7 @@
 **Etherain**, the **Lich**, is a ranged intelligence hero whose skills are used for slowing the enemies, while dealing some damage.
 
 ## Difference to vanilla
-* Sacrifice can be used against neutral creeps.
+* Sinister Gaze Channeling duration slightly increased.
 
 ## Abilities
 ### Q: Frost Blast
@@ -9,7 +9,7 @@ Ability: Target Unit
 Affects: Enemies  
 Damage Type: Magical  
 Dispellable: Yes  
-125/150/170/190/290/390 mana || 7 cooldown (Talent 3)  
+105/130/155/180/250/350 mana || 7 cooldown (Talent 3)  
 
 Blasts the target enemy unit with damaging frost, dealing area damage and slowing movement and attack rates for 4 seconds. The primary target takes the most damage.
 
@@ -24,35 +24,38 @@ Blasts the target enemy unit with damaging frost, dealing area damage and slowin
 
 \---
 
-### W: Ice Armor
-Ability: Target Unit/Autocast  
+### W: Frost Shield
+Ability: Target Unit  
 Affects: Allies/Enemies  
 Dispellable: Yes  
-125/150/170/190/290/390 mana || 5 cooldown  
+100/110/120/130/260/500 mana || 30/25/20/15/15/15 cooldown  
 
-Creates a shield around the target friendly unit or building, which adds armor and slows attacking units. Lasts 40 seconds.
+Applies a magical frost shield around you, reducing damage from attacks against you. While the shield is active, ice magic will be affect nearby enemy units every 1 seconds, doing minor damage and slowing.
 
 **Cast Range**: 1000  
-**Cast Point**: 0.4  
-**Armor Bonus**: 4/6/8/10/22/36  
-**Health Regeneration Bonus**: 0 (Talent 30)  
-**Move Speed Slow**: 8%/16%/24%/32%/40%/48%  
-**Attack Speed Slow**: 8/16/24/32/40/48  
-**Armor Duration**: 40  
-**Slow Duration**: 2  
+**Cast Point**: 0.2  
+**Attack Damage Resistance**: 30%/40%/50%/60%/70%/80%  
+**Health Regeneration Bonus**: 0 (Talent 60)  
+**Pulse Damage**: 20/30/40/50/100/200  
+**Pulse Interval**: 1  
+**Pulse Radius**: 600  
+**Move Speed Slow**: 35%  
+**Slow Duration**: 0.5  
+**Shield Duration**: 6  
 
 \---
 
-### E: Sacrifice
+### E: Sinister Gaze
 Ability: Target Unit  
-Affects: Allied Units/Enemy Units/Self  
-60/46/32/18/10/4 cooldown  
+Affects: Enemies  
+120/130/140/150/200/300 mana || 30 cooldown  
 
-Sacrifices a friendly or neutral creep and converts its current hit points into mana for Lich.
+CHANNELED - Hypnotizes an enemy unit, causing it to move towards a point between the two of you.
 
-**Cast Range**: 400  
-**Cast Point**: 0.4  
-**Current Health Converted**: 55%/70%/85%/100%/130%/175%  
+**Cast Range**: 500/525/550/575/600/650  
+**Cast Point**: 0  
+**Distance Traveled**: 32%/38%/44%/50%/56%/62%  
+**Duration**: 1.6/1.9/2.2/2.5/3/4  
 
 \---
 
@@ -79,10 +82,10 @@ Releases an orb of frost that bounces between nearby enemy units up to 10 times,
 ## Talents
 <br> | Talents | <br>
 ---|---|---
-Attacks Apply<br>40% MS and AS Slow | <p align="center">25 | Ice Armor<br>Provides +30 HP Regen 
-8% Cooldown Reduction | <p align="center">20 | +175 Cast Range
+Attacks Apply<br>40% MS and AS Slow | <p align="center">25 | Frost Shield<br>Provides 60 HP Regen 
++2 Frost Shield Duration | <p align="center">20 | +150 Cast Range
 -4s Frost Blast Cooldown | <p align="center">15 | +120 Damage
-+25 Movement Speed | <p align="center">10 | +200 Health
++20 Movement Speed | <p align="center">10 | +200 Health
 
 ### Level 25 Talent: Attack Slow
 Lich attack slows enemies for 3 seconds, other slows stack with this debuff unless itself, refreshing the duration instead.
