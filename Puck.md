@@ -2,6 +2,7 @@
 
 ## Difference to vanilla
 * Dream Coil Initial stun increased.
+* Dream Coil _Aghanim's Scepter_ Break Stun slightly increased.
 
 ## Abilities
 ### Q: Illusory Orb
@@ -66,7 +67,7 @@ Creates a coil of volatile magic that latches onto enemy Heroes, stunning them f
 **Link Break Damage**: 300/400/500/1000/1500 (_Aghanim's Scepter_: 400/550/700/1450/2200)  
 **Rapid Fire Attack Interval**: 0 (Talent 0.6)  
 **Initial Stun Duration**: 1.5  
-**Link Break Stun Duration**: 1.5/2.25/3/3.5/4 (_Aghanim's Scepter_: 1.5/3/4.5/4.75/5.5)  
+**Link Break Stun Duration**: 1.8/2.4/3/3.5/4 (_Aghanim's Scepter_: 2/3/4.5/4.75/5.5)  
 **Coil Duration**: 6 (_Aghanim's Scepter_: 8)  
 **Note**:  
 - If the 25 talent is taken, Puck attacks everyone in range affected by Dream Coil no matter if Puck is disabled or using Phase Shift.
@@ -74,9 +75,9 @@ Creates a coil of volatile magic that latches onto enemy Heroes, stunning them f
 ## Talents
 <br> | Talents | <br>
 ---|---|---
-Dream Coil Rapid Fire | <p align="center">25 | +20 All Stats
+Dream Coil Rapid Fire | <p align="center">25 | +20 All Stats <!-- OAA balance -->
 +40% Illusory Orb<br>Distance/Speed | <p align="center">20 | -8s Waning Rift<br>Cooldown
-+50 Damage | <p align="center">15 | +8% Spell Amplification
++90 Damage | <p align="center">15 | +15% Spell Amplification
 +5 Armor | <p align="center">10 | +10 Intelligence
 
 ## Trivia
