@@ -22,7 +22,7 @@ Phoenix dives forward in an arc with a fixed distance in the targeted direction,
 **Dive Width**: 500  
 **Dive Duration**: 2 (Talent 3)  
 **Damage per Second**: 10/30/50/70/110/270  
-**Move Speed Slow**: 28%  
+**Move Speed Slow**: 19%/22%/25%/28%/31%/34%  
 **Slow & Damage Duration**: 4  
 **Note**:  
 - Dive can be stopped by pressing Q again.  
