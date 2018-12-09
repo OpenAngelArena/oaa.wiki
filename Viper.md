@@ -34,8 +34,8 @@ Viper releases a Nethertoxin at the targeted area. Units in that area take damag
 
 **Cast Range**: 900  
 **Cast Point**: 0.2  
-**Radius**: 300  
-**Damage per Second**: 20/30/40/50/100/150  
+**Radius**: 350  
+**Damage per Second**: 20/35/50/65/100/150  
 **Magic Resistance Reduction**: 10%/15%/20%/25%/30%/35%  
 **Duration**: 8  
 
