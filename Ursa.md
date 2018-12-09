@@ -47,7 +47,7 @@ Dispellable: No
 
 Ursa's claws dig deeper wounds in the enemy, causing consecutive attacks to the same enemy to deal more damage. If the same target is not attacked after 8/12/16/20/20/20 seconds, the bonus damage is lost.
 
-**Attack Damage Bonus per Stack**: 12/18/24/30/55/80 (Talent 28/34/40/46/71/96)  
+**Attack Damage Bonus per Stack**: 10/16/22/28/50/80 (Talent 28/34/40/46/71/96)  
 **Debuff Duration**: 8/12/16/20/20/20 (Talent 33/37/41/45/45/45)  
 **Debuff Duration on Roshan**: 10  
 **Note**:  
@@ -78,8 +78,8 @@ Dispel Type: Strong Dispel
 ---|---|---
 Enrage gains<br>80% Status Resistance | <p align="center">25 | +600 AoE Earthshock
 +16 Fury Swipes<br>Damage | <p align="center">20 | +1.5s Enrage Duration
-+25s Fury Swipes<br>Reset Time | <p align="center">15 | +16 Agility
-+8 Strength | <p align="center">10 | +1.75 Mana Regen
++25s Fury Swipes<br>Reset Time | <p align="center">15 | +14 Agility
++8 Strength | <p align="center">10 | +3 Mana Regen
 
 ## Trivia
 * It is feared that Ursa would be way too easy to kill bosses in this gamemode. The dev did nothing to change that yet it is not as easy as it's told, not too powerful as they feared.
