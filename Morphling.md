@@ -9,7 +9,7 @@ Ability: Target Point
 Affects: Enemies/Self  
 Damage Type: Magical  
 Pierces Spell Immunity: No  
-140/155/160/165/195/225 mana || 14/13/12/11/11/11 cooldown (Talent cooldown/charge)  
+140/155/160/165/195/225 mana || 17/15/13/11/11/11 cooldown (Talent cooldown/charge)  
 
 Morphling dissolves into liquid and surges forward, damaging enemy units in his path. Morphling is invulnerable during Waveform.
 
