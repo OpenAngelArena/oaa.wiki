@@ -1,8 +1,7 @@
 **Magnus**, the **Magnoceros**, is a melee strength hero who excels at initiation and makes enemies out of position.
 
 ## Difference to vanilla
-* Empower cleave damage and damage bonus reduced.
-* Empower cleave calculates armor value (soon).
+* Empower cleave damage reduced.
 
 ## Abilities
 ### Q: Shockwave
@@ -10,19 +9,22 @@ Ability: Target Point
 Affects: Enemies  
 Damage Type: Magical  
 Pierces Spell Immunity: No  
-90 mana || 10/9/8/7/7/7 cooldown
+90/100/110/120/130/140 mana || 14/13/12/11/10/9 cooldown
 
 Magnus sends out a wave of force, damaging enemy units in a line.
 
-**Cast Range**: 1150 (_Aghanim's Scepter_: 1725)  
+**Cast Range**: 1200 (_Aghanim's Scepter_: 1725)  
 **Cast Point**: 0.3  
-**Wave Distance**: 1150 (_Aghanim's Scepter_: 1725)  
-**Wave Radius**: 150  
-**Damage**: 90/160/230/300/600/900 (Talent 165/235/305/375/675/975)  
-**Movement Speed Slow**: 0% (_Aghanim's Scepter_: 60%)  
-**Slow Duration**: 0 (_Aghanim's Scepter_: 2)  
+**Wave Distance**: 1200 (_Aghanim's Scepter_: 1725)  
+**Wave Radius**: 200  
+**Damage**: 75/150/225/300/600/900 (Talent 165/235/305/375/675/975)  
+**Pull Distance**: 100  
+**Pull Duration**: 0.2  
+**Movement Speed Slow**: 60%  
+**Initial Slow Duration**: 0.75  
+**Second Slow Duration**: 0 (_Aghanim's Scepter_: 2)  
 **Note**:  
-- _Aghanim's Scepter_ Effect: Increases wave distance and causes it to return. Return wave slows unit but deals half damage to creeps.
+- _Aghanim's Scepter_ Effect: Increases wave distance and causes it to return. Return wave slows more but deals half damage to creeps.
 
 \---
 
@@ -40,8 +42,8 @@ Gives an allied unit bonus damage and cleave on attack.
 **Cleave Starting Radius**: 150  
 **Cleave Distance**: 625  
 **Cleave End Radius**: 330  
-**Cleave Damage**: 10%/20%/30%/40%/50%/60% (Talent 30%/40%/50%/60%/70%/80%)  
-**Damage Bonus**: 10%/20%/30%/40%/50%/60% (Talent 30%/40%/50%/60%/70%/80%)  
+**Cleave Damage**: 30%/40%/50%/60%/70%/80% (Talent 50%/60%/70%/80%/90%/100%)  
+**Damage Bonus**: 20%/30%/40%/50%/60%/70% (Talent 40%/50%/60%/70%/80%/90%)  
 **Duration**: 40  
 
 \---
@@ -51,7 +53,7 @@ Ability: Target Point
 Affects: Enemy Heroes/Self  
 Damage Type: Magical  
 Pierces Spell Immunity: No  
-80 mana || 25 cooldown  
+80 mana || 26/24/22/20/18/16 cooldown  
 
 Magnus rushes forward, goring enemy units on his massive tusk. Heroes hit on the way will be dragged to the destination, then damaged and slowed.
 
@@ -84,8 +86,8 @@ Magnus changes properties of matter, sucking all nearby enemies in front of him 
 <br> | Talents | <br>
 ---|---|---
 +1s Reverse Polarity<br>Stun Duration | <p align="center">25 | +20% Empower<br>Damage/Cleave
-+500 Skewer Range | <p align="center">20 | +12 Armor
-+75 Shockwave<br>Damage | <p align="center">15 | +15 Strength
++500 Skewer Range | <p align="center">20 | +10 Armor
++75 Shockwave<br>Damage | <p align="center">15 | +12 Strength
 +200 Health | <p align="center">10 | +25 Attack Speed
 
 ## Trivia
