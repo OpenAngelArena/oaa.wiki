@@ -10,17 +10,18 @@
 ### Q: Whirling Death
 Ability: No Target  
 Affects: Enemies  
-Damage Type: Magical/Pure  
+Damage Type: Pure  
 Pierces Spell Immunity: No  
 Dispellable: Yes  
 70 mana || 6 cooldown  
 
-Timbersaw whirls extremely sharp edges, damaging enemies and destroying trees around him in an area. If an enemy hero is affected, it loses some of its primary attribute for a short duration. Whirling Death will deal Pure damage if a tree is cut down in the process.
+Timbersaw whirls extremely sharp edges, damaging enemies and destroying trees around him in an area. If an enemy hero is affected, it loses some of its primary attribute for a short duration. Whirling Death will deal bonus damage per tree destroyed.
 
 **Cast Point**: 0  
 **Radius**: 300  
-**Damage**: 100/200/250/300/600/900  
-**Primary Attribute Reduction**: 15% (Talent 30%)  
+**Base Damage**: 100/200/250/300/600/900  
+**Bonus Damage per Tree Cut**: 10/15/20/25/50/100  
+**Primary Attribute Reduction**: 12%/13%/14%/15%/15%/15% (Talent 27%/28%/29%/30%/30%/30%)  
 **Attribute Reduction Duration**: 14  
 
 \---
@@ -53,7 +54,7 @@ Each time Timbersaw is attacked, he gains increased health regen and armor.
 
 **Max Stacks**: 5/10/15/20/25/35 (Talent 10/15/20/25/30/40)  
 **Armor Bonus per Stack**: 1.3/1.4/1.5/1.6/1.8/2.2  
-**Health Regen Bonus per Stack**: 1/1.15/1.3/1.45/1.6/1.9  
+**Health Regen Bonus per Stack**: 1/1.2/1.4/1.6/1.9/2.2  
 **Stack Duration**: 10/13/16/19/22/28  
 **Note**:  
 - Stacks duration are independent from other stacks, meaning that they have their own duration.
