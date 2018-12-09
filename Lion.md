@@ -26,7 +26,7 @@ Rock spikes burst from the earth along a straight path. Enemy units are hurled i
 Ability: Target Unit (Talent Target Area)  
 Affects: Enemies  
 Pierces Spell Immunity: No  
-Dispellable: No  
+Dispellable: Strong Dispels only  
 125/150/175/200/300/400 mana || 30/24/18/12/12/12 cooldown  
 
 Transforms an enemy unit into a harmless beast, with all special abilities disabled.
@@ -55,7 +55,7 @@ Absorbs the magical energies of a target enemy unit by taking mana from it every
 **Max Targets**: 1 (Talent 3)  
 **Link Break Distance**: 1200  
 **Mana Drain per Second**: 20/40/60/120/240/350  
-**Move Speed Slow**: 16%/19%/22%/25%/30%/40%  
+**Move Speed Slow**: 20%/24%/28%/32%/40%/50%  
 
 \---
 
@@ -64,7 +64,7 @@ Ability: Target Unit
 Affects: Enemies  
 Damage Type: Magical  
 Pierces Spell Immunity: No  
-200/420/650/1450/2300 mana (_Aghanim's Scepter_: 200/420/625/1500/2600) ||  
+200/420/650/1500/2500 mana (_Aghanim's Scepter_: 200/420/625/1400/2300) ||  
 160/100/40/40/40 cooldown (_Aghanim's Scepter_: 100/60/20/20/20)
 
 Rips at an enemy unit, trying to turn it inside-out. Deals massive damage.
@@ -74,6 +74,7 @@ Rips at an enemy unit, trying to turn it inside-out. Deals massive damage.
 **Radius**: 0 (_Aghanim's Scepter_: 325)  
 **Delay**: 0.25  
 **Damage**: 600/725/850/1550/2300 (_Aghanim's Scepter_: 725/875/1025/1725/2500) (Talent +200)  
+**Bonus Damage per Kill**: 50  
 
 ## Talents
 <br> | Talents | <br>
