@@ -18,7 +18,7 @@ Creates an explosively charged image of Storm Spirit that lasts 12 seconds and w
 **Trigger Radius**: 235  
 **Damage Radius**: 260  
 **Delay**: 1  
-**Damage**: 120/160/200/240/440/640 (Talent 200/240/280/320/520/720)  
+**Damage**: 120/170/220/270/420/640 (Talent 200/250/300/350/500/720)  
 **Remnant Duration**: 12  
 
 \---
@@ -27,7 +27,7 @@ Creates an explosively charged image of Storm Spirit that lasts 12 seconds and w
 Ability: Target Unit (_Aghanim's Scepter_: No Target)  
 Affects: Enemies/Self  
 Pierces Spell Immunity: No  
-85/85/85/85/170/340 mana || 21/20/19/18/18/18 cooldown  
+85/85/85/85/170/340 mana || 22/20/18/16/16/16 cooldown  
 
 A vortex that pulls an enemy unit to Storm Spirit's location, it also slows the Storm Spirit by 50% for 3 seconds.
 
@@ -35,7 +35,7 @@ A vortex that pulls an enemy unit to Storm Spirit's location, it also slows the 
 **Cast Point**: 0.3  
 **Radius**: 0 (_Aghanim's Scepter_: 475)  
 **Self Movement Speed Slow**: 50%  
-**Pull Duration**: 1/1.5/2/2.5/2.75/3.25 (Talent 1.5/2/2.5/3/3.25/3.75)  
+**Pull Duration**: 1.4/1.8/2.2/2.6/2.85/3.5 (Talent 1.9/2.3/2.7/3.1/3.35/4)  
 **Slow Duration**: 3  
 **Note**:  
 - _Aghanim's Scepter_ Effect: Affects Enemies around Storm Spirit.
@@ -54,7 +54,7 @@ Casting a spell creates an electrical charge, which is released in a burst on hi
 **Radius**: 300  
 **Damage**: 40/60/80/100/200/300  
 **Move Speed Slow**: 80%  
-**Attack Speed Slow**: 50  
+**Attack Speed Slow**: 80  
 **Slow Duration**: 0.6  
 
 \---
@@ -83,7 +83,7 @@ Storm Spirit becomes volatile electricity, charging across the battlefield until
 500 Distance Auto Remnant<br>in Ball Lightning | <p align="center">25 | Overload Pierces Immunity
 +30 Attack Speed | <p align="center">20 | +0.5s Electric Vortex
 +400 Health | <p align="center">15 | +80 Static Remnant<br>Damage
-+1.75 Mana Regen | <p align="center">10 | +20 Damage
++3 Mana Regen | <p align="center">10 | +20 Damage
 
 ## Trivia
 * Currently none, for now.
