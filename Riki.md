@@ -26,13 +26,13 @@ Ability: Target Unit
 Affects: Self/Enemies  
 Damage Type: Magical  
 Pierces Spell Immunity: Yes  
-50 mana || 16/12/8/4/4/4 cooldown  
+50 mana || 10/8/6/4/4/4 cooldown  
 
 Teleports behind the target unit, striking for bonus damage if it is an enemy.
 
-**Cast Range**: 500/600/700/800/1000/1200 (Talent 1400/1500/1600/1700/1900/2100)  
+**Cast Range**: 500/600/700/800/900/1000 (Talent 1400/1500/1600/1700/1800/1900)  
 **Cast Point**: 0.2  
-**Damage**: 100  
+**Damage**: 75/90/105/120/200/250  
 
 \---
 
@@ -72,7 +72,7 @@ Riki phases out of the world while striking random enemy heroes from behind in a
 Cloak and Dagger<br>Doesn't Reveal | <p align="center">25 | +300 Tricks of the Trade AoE
 +700 Blink Strike Cast Range | <p align="center">20 | +0.20 Backstab Multiplier
 -7s Smoke Screen Cooldown | <p align="center">15 | +20% Critical Strike (1.5x)
-+8 Agility | <p align="center">10 | +5 Health Regen
++8 Agility | <p align="center">10 | +6 Health Regen
 
 ## Trivia
 * Currently none, for now.
