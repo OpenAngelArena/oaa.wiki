@@ -44,7 +44,7 @@ Affects: Self
 Gives Pudge resistance to magic damage, as well as bonus strength that increases each time Pudge kills an enemy Hero or it dies in his vicinity. Flesh Heap is retroactive, meaning it can gain charges before it is skilled, which then become active.
 
 **Enemy Death Radius**: 450  
-**Magic Resistance Bonus**: 8%/10%/12%/14%/20%/28%  
+**Health Regen Bonus**: 3/6/9/12/20/28  
 **Strength Bonus per Death**: 1/1.5/2/2.5/3/5 (Talent 3/3.5/4/4.5/5/7)  
 
 \---
@@ -64,7 +64,7 @@ Pudge chows down on an enemy unit, disabling it and dealing damage over time. Pu
 **Hero Max Channel Time**: 3 (Talent 6)  
 **Non-Hero Max Channel Time**: 6 (Talent 9)  
 **Base Damage and Heal per Second**: 60/90/120/270/420  
-**Strength as Damage and Heal per Second**: 30%/45%/60%/80%/100%  
+**Strength as Damage and Heal per Second**: 30%/60%/90%/100%/120%  
 **Pull Speed**: 75  
 **Max Pull Distance**: 125  
 
