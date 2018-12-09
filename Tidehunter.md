@@ -1,6 +1,7 @@
 **Leviathan**, the **Tidehunter**, is a melee strength hero who sticks with his name, could turn the tide of the fight.
 
 ## Difference to vanilla
+* Ravage damage reduced.
 * XP or gold talent changes.
 
 ## Abilities
@@ -46,15 +47,15 @@ Dispel Type: Strong Dispel
 Ability: No Target  
 Affects: Enemies  
 Damage Type: Physical  
-Pierces Spell Immunity: Yes  
+Pierces Spell Immunity: No  
 Dispellable: Yes  
 30/40/50/60/110/160 mana || 7/6/5/4/4/4 cooldown  
 
-Tidehunter swings his mighty anchor to damage nearby enemies and reduce their attack damage.
+Tidehunter swings his mighty anchor to attack and deal bonus damage to nearby enemies and reduce their attack damage.
 
 **Cast Point**: 0.4  
 **Radius**: 375  
-**Damage**: 75/125/175/225/575/725  
+**Attack Damage Bonus**: 45/90/135/180/315/450  
 **Attack Damage Reduction**: 45%/50%/55%/60%/60%/60% (Talent 70%/75%/80%/85%/85%/85%)  
 **Duration**: 6  
 
@@ -81,7 +82,7 @@ Slams the ground, causing tentacles to erupt in all directions, damaging and stu
 +250 Damage | <p align="center">25 | 25% Cooldown<br>Reduction
 -5 Gush Armor | <p align="center">20 | +30 Kraken Shell<br>Damage Block
 +25% Anchor Smash<br>Damage Reduction | <p align="center">15 | +15% Magic Resistance
-+80 Gush Damage | <p align="center">10 | +25 Movement Speed
++100 Gush Damage | <p align="center">10 | +20 Movement Speed
 
 ## Trivia
 * Currently none, for now.
