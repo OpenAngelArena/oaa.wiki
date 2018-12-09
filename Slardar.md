@@ -1,6 +1,7 @@
 **Slardar**, the **Slithereen Guard**, is a melee strength hero who excels at initiating and chasing enemy down.
 
 ## Difference to vanilla
+* Bash of the Deep remains as the old one.
 * Bash of the Deep has cooldown to proc.
 * Bash of the Deep proc chance increased.
 
@@ -32,10 +33,10 @@ Slams the ground, stunning and damaging nearby enemy land units. After the stun,
 **Cast Point**: 0.35  
 **Radius**: 350  
 **Damage**: 75/125/175/225/475/725  
-**Move Speed Slow**: 20%  
+**Move Speed Slow**: 20%/25%/30%/35%/45%/55%  
 **Attack Speed Slow**: 20  
-**Stun Duration**: 1.25/1.5/1.75/2/2.25/2.75  
-**Slow Duration**: 2  
+**Stun Duration**: 1 (Talent 2.5)  
+**Slow Duration**: 3/4/5/6/6/6  
 
 \---
 
@@ -48,8 +49,8 @@ Pierces Spell Immunity: Yes
 
 Grants a chance that an attack will do bonus damage and stun an enemy. The duration is doubled against creeps.
 
-**Proc Chance**: 25% (Talent 40%)  
-**Damage**: 80/100/120/140/310/500 (Talent 180/200/220/240/410/600)  
+**Proc Chance**: 25%  
+**Damage**: 75/125/175/225/320/500 (Talent 150/200/250/300/395/575)  
 **Hero Stun Duration**: 1  
 **Non-Hero Stun Duration**: 2  
 
@@ -72,10 +73,10 @@ Reduces enemy armor to amplify physical damage and provides True Sight of the ta
 ## Talents
 <br> | Talents | <br>
 ---|---|---
-Corrosive Haze<br>Undispellable | <p align="center">25 | +15% Bash Chance
-+1000 Night Vision | <p align="center">20 | +50 Attack Speed
-+100 Bash Damage | <p align="center">15 | +300 Health
-+25 Damage | <p align="center">10 | +5 Health Regen
+Corrosive Haze<br>Undispellable | <p align="center">25 | +1.5s Slithereen Crush Stun
++1000 Night Vision | <p align="center">20 | 30% Lifesteal
++75 Bash Damage | <p align="center">15 | +300 Health
++25 Damage | <p align="center">10 | +6 Health Regen
 
 ## Trivia
 * Slardar's Guardian Sprint are not as impactful as vanilla since there is a river while the gamemode doesn't have in the main arena, but there is one duel arena, which is the most recent arena, that has water on it out of 5 duel arenas.
