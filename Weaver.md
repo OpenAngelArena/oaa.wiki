@@ -8,7 +8,7 @@
 Ability: Target Point  
 Affects: Enemies  
 Damage Type: Physical  
-Pierces Spell Immunity: Yes  
+Pierces Spell Immunity: No  
 110/110/110/110/150/200 mana || 44/36/28/20/20/20 cooldown  
 
 Weaver launches a swarm of 12 young Weavers that latch on any enemy unit in their path, attacking and reducing armor until it is killed.
@@ -50,6 +50,7 @@ Weaver shifts out of visibility, gaining the ability to move at maximum speed th
 ### E: Geminate Attack
 Ability: Passive  
 Affects: Enemies  
+9/7/5/3/2.5/2 cooldown  
 
 Allows Weaver to dispatch two attacks at once.
 
