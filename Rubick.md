@@ -9,14 +9,14 @@ Ability: Target Unit
 Affects: Enemies  
 Pierces Spell Immunity: No  
 Dispellable: with strong dispels  
-125 mana || 28/26/24/22/22/22 cooldown  
+125 mana || 34/30/26/22/22/22 cooldown  
 
 Rubick uses his telekinetic powers to lift the enemy into the air briefly and then hurls them back at the ground. The unit lands on the ground with such force that it stuns nearby enemies.
 
 **Cast Range**: 550/575/600/625/625/625  
 **Cast Point**: 0.1  
 **Stun Radius**: 325  
-**Lift Duration**: 1.1/1.5/1.9/2.3/2.55/2.8  
+**Lift Duration**: 1/1.4/1.8/2.2/2.4/2.5  
 **Stun Duration**: 1/1.25/1.5/1.75/2/2.5  
 **Note:**  
 - Lifted target can be dropped in particular area by pressing Q again.
@@ -44,18 +44,15 @@ Rubick creates a powerful stream of arcane energy that travels between enemy uni
 
 \---
 
-### E: Null Field
-Ability: Toggle/Aura  
-Affects: Allies/Enemies  
+### E: Arcane Supremacy
+Ability: Passive  
+Affects: Self  
 Pierces Spell Immunity: Yes  
-30 cooldown
 
-Rubick's mastery of the arcane creates an aura that nullifies nearby enemy senses or increases his own. Can be toggled offensively or defensively to reduce enemy magic resistance or increase allied magic resistance.
+Rubick's mastery of the arcane allows him to deal more spell damage and create spells that last longer on enemies.
 
-**Cast Point**: 0  
-**Radius**: 1200  
-**Magic Resistance Bonus/Reduction**: 10%/14%/18%/22%/36%/50% (Talent 15%/19%/23%/27%/41%/55%)  
-**Aura Linger Duration**: 0.5  
+**Spell Damage Amplification**: 14%/18%/22%/26%/36%/50%  
+**Debuff Duration Amplification**: 20%/28%/36%/44%/52%/60%  
 
 \---
 
@@ -69,6 +66,7 @@ Rubick studies the trace magical essence of one enemy hero, learning the secrets
 
 **Cast Point**: 0.1  
 **Cast Range**: 1000 (_Aghanim's Scepter_: 1400)  
+**Stolen Spell Cast Time**: 0.15  
 **Spell Duration**: 180/240/300/360/420  
 **Note**:  
 - _Aghanim's Scepter_ Effect: Decreases cooldown, increases cast range, and upgrade stolen spells (if upgradeable).
@@ -76,9 +74,9 @@ Rubick studies the trace magical essence of one enemy hero, learning the secrets
 ## Talents
 <br> | Talents | <br>
 ---|---|---
-+75% Spell Amp For<br>Stolen Spells | <p align="center">25 | -15s Telekinesis<br>Cooldown
-+300 Telekinesis<br>Land Distance | <p align="center">20 | +5% Null Field
--45 Fade Bolt<br>Hero Attack | <p align="center">15 | +100 Cast Range
++50% Spell Amp For<br>Stolen Spells | <p align="center">25 | -15s Telekinesis<br>Cooldown
++300 Telekinesis<br>Land Distance | <p align="center">20 | -5s Fade Bolt<br>Cooldown
+-45 Fade Bolt<br>Hero Attack | <p align="center">15 | +125 Cast Range
 +60 Damage | <p align="center">10 | +200 Health
 
 ## Trivia
