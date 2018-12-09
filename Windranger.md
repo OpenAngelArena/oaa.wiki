@@ -88,7 +88,7 @@ Windranger channels the wind to gain 400 additional attack speed against a singl
 30% Cooldown Reduction | <p align="center">25 | +35% Ministun Focus Fire
 Windrun Grants Invisibility | <p align="center">20 | +1s Shackleshot Duration
 +100 Attack Range | <p align="center">15 | +100 Powershot Damage
-+30% Windrun Slow | <p align="center">10 | +1.75 Mana Regen
++30% Windrun Slow | <p align="center">10 | +3 Mana Regen
 
 ## Trivia
 * Currently none, for now.
