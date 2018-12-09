@@ -11,7 +11,7 @@ Affects: Enemies/Self
 
 Visage drains the movement and attack speed of the targeted unit, gaining it for itself.
 
-**Cast Range**: 650  
+**Cast Range**: 625  
 **Cast Point**: 0.2  
 **Familiar Buff Radius**: 900  
 **Move Speed Change**: 32%  
@@ -47,7 +47,7 @@ Affects: Self
 
 Visage generates a layered barrier that protects him from damage. If he receives damage from a player, one layer is removed, and takes time to recover.
 
-**Aura Radius**: 900  
+**Aura Radius**: 1200  
 **Max Layers**: 4/4/4/4/6/10  
 **Damage Reduction per Layer**: 8%/12%/16%/20%/14%/8%  
 **Minimum Damage Threshold**: 40  
@@ -70,7 +70,7 @@ Conjures two blind Familiars to fight for Visage. Familiars possess the Stone Fo
   Familiar Health: 400/550/700/1450/2200  
   Familiar Armor: 0/1/2/7/12  
   Familiar Damage: 30/45/60/140/230  
-  Familiar Speed: 430 (Talent 510)  
+  Familiar Speed: 430 (Talent 490)  
   Familiar Bounty: 100  
 
 \---
@@ -98,7 +98,7 @@ After a short delay, the Familiar turns into stone and smashes into the ground, 
 <br> | Talents | <br>
 ---|---|---
 +1 Familiars Summoned | <p align="center">25 | -2s Gravekeeper's Cloak
-+80 Familiars<br>Movement Speed | <p align="center">20 | +15 Soul Assumption<br>Damage Per Charge
++60 Familiars<br>Movement Speed | <p align="center">20 | +15 Soul Assumption<br>Damage Per Charge
 Soul Assumption<br>Hits 2 Targets | <p align="center">15 | +10 Strength
 +30 Damage | <p align="center">10 | +125 Cast Range
 
