@@ -24,7 +24,7 @@ Affects: Self (Talent: Allied Heroes)
 Dispellable: No
 80 mana || 20 cooldown  
 
-Grants Sohei status resistance for 5 seconds. When the buff expires, Sohei will be healed for a base amount plus a percentage of the damage he took while the buff was active.
+Grants Sohei 100% status resistance for 5 seconds. When the buff expires, Sohei will be healed for a base amount plus a percentage of the damage he took while the buff was active.
 
 **Cast Point**: 0  
 **Status Resistance**: 100%  
@@ -92,9 +92,9 @@ Consumes a Dash charge to dash to an ally. If cast while Momentum is ready, it i
 <br>|Talents|<br>
 ---|---|---
 +200 Flurry of Blows Aoe | <p align="center">25 | -3s Dash Charge Recovery
-+75 Movement Speed | <p align="center">20 | Wholeness of Body <br> can be cast on allies
++60 Movement Speed | <p align="center">20 | Wholeness of Body <br> can be cast on allies
 Wholeness of Body <br> Pushes Away Enemies | <p align="center">15 | +20 Strength
-+15% Cleave | <p align="center">10 | Momentum Collision Stun
++25% Cleave | <p align="center">10 | Momentum Collision Stun
 
 ## Trivia
 * Sohei is a warrior monk, a profession.
