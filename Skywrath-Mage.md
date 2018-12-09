@@ -38,6 +38,7 @@ Skywrath Mage sets off a long range shot that hits the closest hero within a lon
 **Damage and Slow Radius**: 250  
 **Number of Targets**: 1 (_Aghanim's Scepter_: 2)  
 **Damage**: 70/140/210/280/630/980  
+**Non-Hero Damage Reduction**: 25%  
 **Move Speed Slow**: 30%/35%/40%/45%/50%/55%  
 **Slow Duration**: 4  
 
@@ -84,7 +85,7 @@ Skywrath Mage uses his ultimate magical ability to conjure a precise and violent
 +600 Mystic Flare Damage | <p align="center">25 | +14 Mana Regen
 +15% Ancient Seal<br>Magic Resistance Reduction | <p align="center">20 | Global Concussive Shot
 +1 Arcane Bolt Per Cast | <p align="center">15 | -8s Ancient Seal Cooldown
-+8 Intelligence | <p align="center">10 | +25 Movement Speed
++8 Intelligence | <p align="center">10 | +20 Movement Speed
 
 ## Trivia
 * Currently none, for now.
