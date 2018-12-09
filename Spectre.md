@@ -63,7 +63,7 @@ Haunt illusions are uncontrollable, take extra damage, and deal less damage than
 
 **Cast Point**: 0.3  
 **Radius**: Global  
-**Illusion Damage Dealt**: 40%/50%/60%/60%/60% (Talent 80%/90%/100%/100%/100%)  
+**Illusion Damage Dealt**: 40%/55%/70%/70%/80% (Talent 80%/90%/100%/100%/100%)  
 **Illusion Damage Taken**: 200%  
 **Haunt Duration**: 4/5/6/7/8  
 
@@ -84,7 +84,7 @@ Spectre exchanges places with a chosen Haunt.
 +6% Dispersion | <p align="center">25 | +40% Haunt<br>Illusion Damage
 +10% Spectral Dagger<br>Slow/Bonus | <p align="center">20 | +500 Health
 -10s Spectral Dagger<br>Cooldown | <p align="center">15 | +15 Desolate Damage
-+4 All Stats | <p align="center">10 | +5 Health Regen
++4 All Stats | <p align="center">10 | +6 Health Regen
 
 ## Trivia
 * While Spectre was trending from pre-TI8 to post-TI8, other heroes are much better than spectre here as everyone scales.
