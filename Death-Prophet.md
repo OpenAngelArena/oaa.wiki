@@ -44,7 +44,7 @@ Ability: Target Unit
 Affects: Enemies/Self  
 Damage Type: Magical  
 Dispellable: No  
-70/70/70/70/105/140 mana || 60/55/50/45/45/40 cooldown/charge  
+70/70/70/70/105/140 mana || 60/52/44/36/28/16 cooldown/charge  
 
 Creates a spirit link between Death Prophet and an enemy unit, draining 14 + 1%/2.5%/4%/5.5%/7%/8.5 Max HP per second and stealing the enemy's movement speed by 4%/6%/8%/10%/15%/20%.
 
@@ -72,8 +72,8 @@ Unleashes evil spirits to drain the life of nearby enemy units and structures. A
 **Max Attack Radius**: 1200  
 **Spirits Spawn Interval**: 0.35  
 **Number of Spirits**: 8/16/24/24/24 (Talent 16/24/32/32/32)  
-**Spirits Minimum Damage**: 56/56/56/149/242  
-**Spirits Maximum Damage**: 61/61/61/162/264  
+**Spirits Minimum Damage**: 59/59/59/156/254  
+**Spirits Maximum Damage**: 64/64/64/169/276  
 **Life Drain**: 25%  
 **Haste Speed**: 0 (Talent 550)  
 **Exorcism Duration**: 35  
