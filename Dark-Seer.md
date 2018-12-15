@@ -49,7 +49,7 @@ Charges a target friendly unit with power, giving it a brief burst of movement s
 **Cast Range**: 600  
 **Cast Point**: 0.4  
 **Radius**: 0 (Talent 400)  
-**Haste Speed**: 36%/54%/72%/90%/108%/126%  
+**Haste Speed**: 30%/45%/60%/75%/100%/125%  
 **Duration**: 6  
 
 \---
