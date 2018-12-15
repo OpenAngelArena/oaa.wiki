@@ -65,7 +65,7 @@ Dispel Type: Basic Dispel
 **Cast Point**: 0.3  
 **Slash Radius**: 425  
 **Attack Rate Multiplier**: 1.8  
-**Bonus Damage**: 30/45/60/120/240  
+**Bonus Damage**: 30/40/50/100/220  
 **Duration**: 3/3.25/3.5/4.25/4.5 (_Aghanim's Scepter_: 4/4.25/4.5/5.25/5.5) (Talent +1)  
 
 ## Talents
