@@ -38,7 +38,7 @@ Sand King creates a fearsome sandstorm that damages enemy units while hiding him
 **Cast Point**: 0  
 **Radius**: 350/450/550/650/700/750  
 **Fade Time**: 0.7  
-**Damage per Second**: 25/50/75/100/220/500 (Talent 65/90/115/140/260/540)  
+**Damage per Second**: 20/40/60/80/240/400 (Talent 65/90/115/140/260/540)  
 **Enemy Miss Chance**: 0 (Talent 50%)  
 **Movement Speed Slow**: 0 (Talent 50%)  
 **Duration**: 20/25/30/35/45/50  
