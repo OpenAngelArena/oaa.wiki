@@ -10,7 +10,7 @@ Ability: Target Point
 Affects: Enemies  
 Damage Type: Magical  
 Pierces Spell Immunity: No  
-80/100/120/140/240/340 mana || 14/13/12/11/11/11 cooldown  
+80/100/120/140/240/340 mana || 13/12/11/10/10/10 cooldown  
 
 Puck launches a magic orb that floats in a straight path, damaging enemy units along the way. At any point, Puck may teleport to the orb's location using Ethereal Jaunt.
 
