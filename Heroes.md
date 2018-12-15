@@ -1,13 +1,13 @@
 There are currently 115 Heroes available as 2 are created from scratch, 113 are from vanilla, while 3 from vanilla are temporarily removed.
 
 ## Difference to vanilla
-* Every abilities are added 2 skill points. (Invoker has 7 additional skill points to each Quas, Wex, and Exort)  
+* Every abilities are added 2 skill points (Invoker has 7 additional skill points to each Quas, Wex, and Exort).  
 * Heroes still level up normally from 1-25, then goes on until level 50. 
   * Starting from 25, Every 3 levels gains an ability point.
-  * Which means every level 28, 31, 34, _37_, 40, 43, 46, and _49_ (Italic means ability point for ultimate)
+  * Which means every level 28, 31, 34, _37_, 40, 43, 46, and _49_ (Italic means ability point for ultimate).
   * Invoker gets an ability point every level until everything is maxed out.
 * Talents leveling remain unchanged as it is still 10, 15, 20, 25 and select either left or right.
-  * However, XP or gold per minute talents are changed for better stats as they don't help too much at late game (Except Grimstroke, where he's still new and change is still considered to prevent imbalance).
+  * However, XP or gold per minute talents are changed for better stats as they don't help too much at late game. 
 * Expect few skill rework or number changes in abilities/talents for the sake of balance.
 * More details are left in the heroes, which only shows difference the hero progress from 1-25 in vanilla and 1-25 in the gamemode.
 
