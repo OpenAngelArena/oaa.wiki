@@ -68,9 +68,9 @@ Summons Ignis Fatuus at the targeted area. Alternates on and off every second. W
 
 **Cast Point**: 0.1  
 **Cast Range**: 900  
-**Radius**: 650  
+**Radius**: 675  
 **Initial Delay**: 1  
-**Off Duration**: 1.75  
+**Off Duration**: 1.85  
 **On Duration**: 1.3  
 **Hypnotize Movement Speed**: 25  
 **Number of Flickers**: 3/4/5/6/7 (Talent 5/6/7/8/9)  
