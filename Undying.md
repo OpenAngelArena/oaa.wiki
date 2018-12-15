@@ -79,7 +79,7 @@ Affects: Enemies/Self
 Damage Type: Magical  
 Pierces Spell Immunity: No  
 Dispellable: No  
-100 mana || 110 cooldown  
+100 mana || 125 cooldown  
 
 Undying transforms into a horrifying flesh golem that possesses a Plague Aura. This aura slows all enemy units within 375 range and causes them to lose a percentage of their current health per second.
 
@@ -97,7 +97,7 @@ Undying transforms into a horrifying flesh golem that possesses a Plague Aura. T
 -2s Decay Cooldown | <p align="center">25 | Gains Reincarnation<br>250 CD
 +4 Tombstone<br>Attacks to Destroy <!-- OAA balance --> | <p align="center">20 | +30 Tombstone<br>Zombie Damage
 +50 Decay Duration | <p align="center">15 | Tombstone On Death
-+10 Health Regen | <p align="center">10 | +150 Cast Range
++8 Health Regen | <p align="center">10 | +150 Cast Range
 
 ## Trivia
 * Currently none, for now.
