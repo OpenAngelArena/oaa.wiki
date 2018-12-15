@@ -53,7 +53,7 @@ Dispellable: Yes
 
 Causes any spell damage you deal to slow enemies and restore mana based on how much damage was dealt.
 
-**Spell Damage as Mana Restored**: 80%/100%/120%/140%/180%/200%  
+**Spell Damage as Mana Restored**: 65%/90%/115%/140%/200%/260%  
 **Movement Speed Slow**: 12%/22%/32%/42%/52%/62%  
 **Slow Duration**: 1.75  
 **Buff Duration**: 7  
