@@ -73,7 +73,7 @@ A spreading ring of poison that does damage over time to enemy units around Veno
 **Cast Point**: 0  
 **Radius**: 575 (Talent 1375)  
 **Nova Width**: 255  
-**Damage per Second**: 30/55/80/205/330 (_Aghanim's Scepter_: 60/85/110/235/360)  
+**Damage per Second**: 40/65/80/220/340 (_Aghanim's Scepter_: 60/85/110/250/370)  
 **Duration**: 18 (Talent 25)  
 **Note**:  
 - _Aghanim's Scepter_ Effect: Increases damage and reduces cooldown.
