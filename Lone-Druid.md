@@ -3,7 +3,6 @@
 ## Difference to vanilla
 * Huge buff to bear and summon cooldown reduced.
 * True Form Health bonus increased.
-* Bear Movement Speed decreased.
 
 ## Abilities
 ### Q: Summon Spirit Bear
@@ -95,7 +94,7 @@ Adds attack damage and armor to the Lone Druid as well as any nearby units under
 **Bear Health Regen**: 5/6/7/8/11/15  
 **Bear Mana**: 300  
 **Bear Mana Regen**: 0.5  
-**Bear Move Speed**: 320/330/340/350/360/370  
+**Bear Move Speed**: 340/355/370/385/400/415  
 **Bear Armor**: 6/9/12/15/24/32 (Talent 16/19/22/25/34/42)  
 **Bear Attack Damage**: 60/90/115/145/210/290 - 65/95/120/150/220/300  
 **Bear Attack Time**: 1.65/1.55/1.45/1.35/1.25/1.15 (Talent 1.45/1.35/1.25/1.15/1.05/0.95)  
@@ -135,9 +134,9 @@ Same as Lone Druid's Savage Roar and shares cooldown with him.
 <br> | Talents | <br>
 ---|---|---
 Battle Cry Grants<br>Spell Immunity | <p align="center">25 | 0 Entangle Cooldown
--0.2 Spirit Bear<br>Attack Time | <p align="center">20 | -25s Battle Cry<br>Cooldown
+-0.3 Spirit Bear<br>Attack Time | <p align="center">20 | -25s Battle Cry<br>Cooldown
 +10 Spirit Bear Armor | <p align="center">15 | -12s Savage Roar<br>Cooldown
-+150 Attack Range | <p align="center">10 | +250 Health
++125 Attack Range | <p align="center">10 | +250 Health
 
 ## Trivia
 * Lone Druid was bad because only either of them can take farming boots. But huge buff given to Lone Druid makes him stronger than ever.
