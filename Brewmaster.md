@@ -48,13 +48,13 @@ Drenches an area in alcohol, causing enemy unit to have a chance to attack thems
 Ability: No Target  
 Affects: Self/Enemies  
 Dispellable: Yes  
-35/40/45/50/100/200 mana || 20/19/18/17/16/15 cooldown  
+35/40/45/50/100/200 mana || 23/21/19/17/16/15 cooldown  
 
 Goes into a drunken brawler state, granting you a chance to avoid attacks and to deal critical damage. Moves with a varying movement speed, alternating between 20% slower and 40% faster. Lasts 5 seconds.
 
 **Evasion Chance**: 50%/60%/70%/80%/85%/90%  
 **Critical Chance**: 80%  
-**Critical Damage**: 200%/220%/240%/260%/280%/300% (Talent 375%/395%/415%/435%/455%/475%)  
+**Critical Damage**: 170%/200%/230%/260%/300%/340% (Talent 345%/375%/405%/435%/475%/515%)  
 **Movement Speed Slow**: 20%  
 **Movement Speed Bonus**: 40%  
 **Duration**: 5  
