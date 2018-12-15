@@ -63,7 +63,7 @@ Haunt illusions are uncontrollable, take extra damage, and deal less damage than
 
 **Cast Point**: 0.3  
 **Radius**: Global  
-**Illusion Damage Dealt**: 40%/55%/70%/70%/80% (Talent 80%/90%/100%/100%/100%)  
+**Illusion Damage Dealt**: 40%/60%/80%/90%/100% (Talent 80%/100%/120%/130%/140%)  
 **Illusion Damage Taken**: 200%  
 **Haunt Duration**: 4/5/6/7/8  
 
