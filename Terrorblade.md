@@ -45,7 +45,7 @@ Terrorblade transforms into a powerful demon with a ranged attack. Any of Terror
 **Illusion Radius**: 1200  
 **Attack Damage Bonus**: 20/40/60/80/180/280  
 **Attack Range Bonus**: 400 (Talent 700)  
-**Move Speed Loss**: 25  
+**Move Speed Loss**: 30  
 **Aura Linger Duration**: 1  
 **Duration**: 20/22/24/26/28/30  
 
