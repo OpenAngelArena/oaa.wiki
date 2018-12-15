@@ -43,7 +43,7 @@ Gives an allied unit bonus damage and cleave on attack.
 **Cleave Distance**: 625  
 **Cleave End Radius**: 330  
 **Cleave Damage**: 30%/40%/50%/60%/70%/80% (Talent 50%/60%/70%/80%/90%/100%)  
-**Damage Bonus**: 20%/30%/40%/50%/60%/70% (Talent 40%/50%/60%/70%/80%/90%)  
+**Damage Bonus**: 10%/20%/30%/40%/60%/80% (Talent 30%/40%/50%/60%/80%/100%)  
 **Duration**: 40  
 
 \---
@@ -73,7 +73,7 @@ Ability: No Target
 Affects: Enemies  
 Damage Type: Magical  
 Pierces Spell Immunity: Yes  
-200/250/300/525/750 mana || 120 cooldown  
+200/250/300/525/750 mana || 130 cooldown  
 
 Magnus changes properties of matter, sucking all nearby enemies in front of him and stunning them with a powerful slam and dealing damage.
 
