@@ -6,7 +6,7 @@
 * Shallow Grave _Aghanim's Scepter_ radius increased.
 * Shadow Wave bounce reduced.
 * Shadow Wave Heal and Damage increased.
-* Shadow Wave cooldown decreased.
+* Shadow Wave cooldown increased.
 * Talent changes for balance.
 
 ## Abilities
@@ -16,18 +16,18 @@ Affects: Enemies
 Damage Type: Physical  
 Pierces Spell Immunity: No  
 Dispellable: Yes  
-80/100/120/140/170/280 mana || 27/24/21/18/18/18 cooldown  
+95/110/125/140/180/280 mana || 27/24/21/18/17/16 cooldown  
 
 Releases a cone of poisonous magic that strikes multiple enemy units. Deals damage over time and slows the targets. Anytime the targets get attacked, the debuff stacks.
 
-**Cast Range**: 600/700/800/900/1000/1100  
+**Cast Range**: 500/600/700/800/900/1000  
 **Cast Point**: 0.3  
 **Starting Radius**: 200  
 **Max Distance**: 600/700/800/900/1000/1100  
 **End Radius**: 300  
 **Number of Targets**: 8  
 **Damage per Second**: 16/28/40/52/136/220 (Talent 61/73/85/97/181/265)  
-**Movement Speed Slow**: 14%/16%/18%/20%/22%/24%  
+**Movement Speed Slow**: 14%/16%/18%/20%/25%/30%  
 **Duration**: 4/5/6/7/8/9  
 
 \---
