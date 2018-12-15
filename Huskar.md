@@ -75,7 +75,7 @@ Huskar draws upon his health to break an enemy's life, leaping at a target withi
 Burning Spears Pure and<br>Pierces Immunity | <p align="center">25 | +175 Attack Range
 +400 Life Break<br>Cast Range | <p align="center">20 | +20 Strength
 20% Lifesteal | <p align="center">15 | +15 Burning Spears DPS
-+20 Damage | <p align="center">10 | +175 Health
++15 Damage | <p align="center">10 | +175 Health
 
 ## Trivia
 * Currently none, for now.
