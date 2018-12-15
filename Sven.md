@@ -44,12 +44,13 @@ Affects: Allies
 Dispellable: No  
 40 mana || 36/32/28/24/20/16 cooldown  
 
-Sven's Warcry heartens his allied heroes for battle, increasing their movement speed and provides them with an attack damage shield. Buff ends if the shield is consumed.
+Sven's Warcry heartens his allied heroes for battle, increasing their movement speed and provides them with an attack damage shield. Buff ends if the shield is consumed. Shield has 25% more health on your hero.
 
 **Cast Point**: 0  
 **Radius**: 700  
 **Move Speed Bonus**: 8%/12%/16%/20%/24%/28%  
 **Shield Health**: 110/220/330/440/880/1320  
+**Self Shield Bonus**: 25%  
 **Buff Duration**: 10  
 
 \---
