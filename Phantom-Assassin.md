@@ -9,7 +9,7 @@ Ability: Target Unit
 Affects: Enemies  
 Damage Type: Physical  
 Pierces Spell Immunity: No  
-30/25/20/15/10/10 mana || 6 cooldown
+30 mana || 6 cooldown  
 
 Throws a dagger slowing the enemy unit's movement speed, dealing 65+25%/40%/55%/70%/85%/100% of Phantom Assassin's attack damage as physical damage and applying attack effects from items and abilities.
 
@@ -38,14 +38,14 @@ Teleports to a unit, friendly or enemy, and grants bonus attack speed while atta
 **Cast Range**: 1000  
 **Cast Point**: 0.25  
 **Attack Speed Bonus**: 100/125/150/175/200/225  
-**Duration**: 2.25  
+**Duration**: 2  
 
 \---
 
 ### E: Blur
 Ability: No Target/Passive  
 Affects: Self  
-30 mana || 60/55/50/45/40/30 cooldown  
+50 mana || 60/55/50/45/40/30 cooldown  
 
 Phantom Assassin focuses inward, increasing her ability to evade enemy attacks. Can be activated to blur her body, causing her to be impossible to see until near enemy heroes.
 
@@ -64,7 +64,7 @@ Affects: Self
 Phantom Assassin refines her combat abilities, gaining a chance of delivering a devastating critical strike to enemy units. Stifling Dagger shares the same critical strike chance.
 
 **Proc Chance**: 15% (Talent 20%)  
-**Critical Damage**: 210%/330%/450%/610%/770%  
+**Critical Damage**: 200%/325%/450%/600%/750%  
 
 ## Talents
 <br> | Talents | <br>
