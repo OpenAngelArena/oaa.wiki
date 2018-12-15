@@ -2,11 +2,9 @@ Anti-Mage is an melee agility hero who, as the name says, has abilities that tor
 
 ## Difference from vanilla
 * Base Attack Time reduced from 1.4 to 1.5
-* Spell Shield Magic Resistance slightly reduced.
-* Spell Shield Shield duration increased.
+* Counterspell Magic Resistance slightly reduced.
 * Mana Void radius reduced.
 * Talent changes for balance.
-* Late game is not as impactful as vanilla.
 
 ## Abilities
 ### Q: Mana Break
@@ -45,12 +43,12 @@ Short distance teleportation that allows Anti-Mage to move in and out of combat.
 Ability: No Target  
 Affects: Self  
 Dispellable: Yes  
-40 mana || 15/11/7/3/3/3 cooldown  
+45/50/55/60/100/140 mana || 15/11/7/3/3/3 cooldown  
 
 Passively grants you magic resistance. Can be activated to create an anti-magic shell around you that sends back any targeted spells back towards enemies instead of affecting you.
 
 **Magic Resistance Bonus**: 10%/20%/30%/40%/50%/60% (Talent 35%/45%/55%/65%/75%/85%)  
-**Shell Duration**: 1.4  
+**Shell Duration**: 1.2  
 
 \---
 
