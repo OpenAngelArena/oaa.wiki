@@ -1,7 +1,7 @@
 **Grimstroke** is a ranged intelligence hero who alters the world with his powerful paintbrush, devastates every enemies he fight against.
 
 ## Difference from vanilla
-* No notable changes.
+* XP or Gold talent changes.
 
 ## Abilities
 ### Q: Stroke of Fate
@@ -61,7 +61,7 @@ Grimstroke shrouds an allied unit in ink, increasing its movement speed. Enemies
 **Movement Speed Bonus**: 18%/18%/18%/18%/28%/38%  
 **Tendrils Damage per Second**: 25/35/45/55/90/140  
 **Expire Max Damage**: 100/200/300/400/500/650  
-**Max Stun Duration**: 1.7/2.4/3.1/3.8/4.5/5  
+**Max Stun Duration**: 1.4/2.2/3/3.8/4.5/5  
 **Buff Duration**: 3  
 
 \---
@@ -71,7 +71,7 @@ Ability: Target Unit
 Affects: Enemy Heroes  
 Pierces Spell Immunity: Yes  
 Dispellable: No  
-150/200/250/300/350 mana || 90/70/50/50/50 cooldown  
+150/200/250/300/350 mana || 100/75/50/50/50 cooldown  
 
 Binds a targeted enemy hero to its nearest allied hero within the bind radius, preventing both from moving away from each other. Any unit-targeted ability that either bound hero receives also gets cast on the other hero. If the bind is broken before the duration expires, the initial target will be bound to its nearest allied hero in the radius.
 
@@ -88,7 +88,7 @@ Binds a targeted enemy hero to its nearest allied hero within the bind radius, p
 +50% Stroke of Fate<br>Damage | <p align="center">25 | +200 Ink Swell Radius
 +1 Hits to Kill Phantom | <p align="center">20 | +600 Stroke of Fate<br>Cast Range
 +125 Cast Range | <p align="center">15 | +12% Spell Amplification
-+90 Gold/Min | <p align="center">10 | +30 Movement Speed
++15 Intelligence | <p align="center">10 | +30 Movement Speed
 
 ## Trivia
-* The gold talent hasn't changed yet, probably because the devs haven't found any good replacement for it.
+* Currently none, for now.
