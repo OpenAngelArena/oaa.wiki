@@ -76,7 +76,7 @@ When used, Slark hides himself in a cloud of shadows, becoming immune to detecti
 <br> | Talents | <br>
 ---|---|---
 +80s Essence Shift<br>Duration | <p align="center">25 | +1s Shadow Dance<br>Duration
-+1.5s Pounce Leash | <p align="center">20 | +150 Dark Pact<br>Damage
++1.25s Pounce Leash | <p align="center">20 | +150 Dark Pact<br>Damage
 20% Lifesteal | <p align="center">15 | +30 Attack Speed
 +6 Agility | <p align="center">10 | +10 Strength
 
