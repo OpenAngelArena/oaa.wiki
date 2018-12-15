@@ -45,13 +45,13 @@ Teleports you, any images you have and the target unit to a point along the line
 Ability: Passive  
 Affects: Enemies  
 Pierces Spell Immunity: Yes  
-7/6/5/4/4/3 cooldown (Talent 5/4/3/2/2/1)  
+7/6/5/4/3.7/3.4 cooldown (Talent 5/4/3/2/1.7/1.4)  
 
-Chaos Knight's attacks deal a critical strike of varying strength, in addition to a lifesteal for 35%/45%/55%/65% of the damage.
+Chaos Knight's attacks deal a critical strike of varying strength, in addition to a lifesteal for 50%/55%/60%/65%/90%/115% of the damage.
 
 **Minimum Critical Damage**: 120%  
 **Maximum Critical Damage**: 160%/190%/220%/250%/300%/350%  
-**Lifesteal**: 35%/45%/55%/65%/75%/85%  
+**Lifesteal**: 50%/55%/60%/65%/90%/115%  
 
 \---
 
