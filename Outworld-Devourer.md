@@ -2,7 +2,6 @@
 
 ## Difference to vanilla
 * Arcane Orb deals magic damage instead of pure damage.
-* Arcane Orb deals bonus damage to summons and illusions.
 * Astral Imprisonment _Aghanim's Scepter_ cooldown reduced.
 
 ## Abilities
@@ -13,12 +12,11 @@ Damage Type: Magical
 Pierces Spell Immunity: No  
 110/140/170/200/260/360 mana  
 
-Adds extra magical damage to Outworld Devourer's attacks, based on his remaining mana pool. Steals 1/2/3/4/6/9 intelligence for 80 seconds per hit when attacking an enemy hero. Arcane Orb also does bonus damage to summoned units and illusions. Arcane Orb damage splashes in a small area.
+Adds extra magical damage to Outworld Devourer's attacks, based on his remaining mana pool. Steals 1/2/3/4/6/9 intelligence for the duration per hit when attacking an enemy hero. Arcane Orb damage splashes in a small area.
 
 **Cast Range**: 450  
 **Radius**: 175  
 **Current Mana as Damage**: 6%/7%/8%/9%/10%/11%  
-**Summon & Illusion Damage**: 100/200/300/400/900/1400  
 **Intelligence Steal**: 1/2/3/4/6/9  
 **Steal Duration**: 80 (Talent 140)  
 **Note**:  
