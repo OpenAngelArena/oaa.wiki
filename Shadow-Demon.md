@@ -28,7 +28,7 @@ Ability: Target Area
 Affects: Enemies  
 Pierces Spell Immunity: No  
 Dispellable: Yes  
-110 mana || 26/24/22/20/18/15 cooldown  
+110 mana || 26/24/22/20/19/18 cooldown  
 
 Captures the soul of enemy units in an area, causing them to lose a percentage of their current health. When the debuff is removed, the units gain half of the lost health back. Units under the effect of Disruption can still be affected by Soul Catcher.
 
