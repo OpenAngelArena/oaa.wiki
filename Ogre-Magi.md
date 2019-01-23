@@ -57,7 +57,7 @@ Incites a frenzy in a friendly unit, increasing its movement speed and attack sp
 **Cast Range**: 600  
 **Cast Point**: 0.45  
 **Multicast Radius**: 0 (<u>Ultimate</u>: 575)  
-**Move Speed Bonus**: 20%/22%/24%/26%/30%/34%  
+**Move Speed Bonus**: 10%/12%/14%/16%/20%/24%  
 **Allies Attack Speed Bonus**: 30/40/50/60/100/140 (Talent 70/80/90/100/140/180)  
 **Self Attack Speed Bonus**: 50/70/90/110/150/190 (Talent 90/110/130/150/190/230)  
 **Duration**: 30  
