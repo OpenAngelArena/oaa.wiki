@@ -34,7 +34,7 @@ Pierces Spell Immunity: Yes
 Bounty Hunter plans his next hit, dealing bonus damage and stealing some unreliable gold.
 
 **Critical Damage**: 80/110/140/170/260/400  
-**Gold Steal**: 12/18/24/30/100/500 (Talent 102/108/114/120/190/590)  
+**Gold Steal**: 75/150/225/300/1200/2400 (Talent 165/240/315/390/1290/2490)  
 
 \---
 
@@ -65,10 +65,10 @@ Tracks an enemy hero, granting True Sight of the target, and information on how 
 
 **Cast Range**: 1000  
 **Cast Point**: 0.3  
-**Critical Strike**: 140%/160%/180%/250%/275%  
+**Critical Strike**: 140%/160%/180%/200%/220%  
 **Move Speed Bonus**: 16%/18%/20%/25%/30%  
 **Move Speed Radius**: 900  
-**Self Bonus Gold**: 1000/2000/3000/6000/9000 (Talent 4000/5000/6000/9000/12000)  
+**Self Bonus Gold**: 600/1200/1800/3600/5400 (Talent 3600/4200/4800/6600/8400)  
 **Allies Bonus Gold**: 500/1000/1500/3000/4500 (Talent 3500/4000/4500/6000/7500)  
 **Allies Gold Radius**: 1200  
 **Debuff Duration**: 30  
