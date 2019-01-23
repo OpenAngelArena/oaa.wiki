@@ -16,7 +16,7 @@ Consumes an enemy or neutral creep, acquiring any special abilities that it poss
 **Cast Range**: 300  
 **Cast Point**: 0.3  
 **Gold Bonus**: 125/250/500/750/1500/3000 (Talent 875/1000/1250/1500/2250/3750)  
-**Health Regeneration**: 4/8/13/18/30/40  
+**Health Regeneration**: 10/20/30/40/70/100  
 **Devour Duration**: 80  
 **Note**:  
 - Autocast enables Doom to acquire spells from the creep he eats instead of automatically eating creeps.  
