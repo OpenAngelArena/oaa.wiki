@@ -58,7 +58,7 @@ Affects: Self
 Drow's experiences in battle grant her a chance to launch arrows with incredible accuracy and effectiveness. Pierces through the enemy's defenses, ignoring their armor entirely. Instantly kills creeps and deals bonus proc physical damage to heroes. This ability is disabled if there is an enemy hero within 400 range.
 
 **Enemy Hero Search Radius**: 400  
-**Proc Chance**: 20%/30%/40%/45%/50%  
+**Proc Chance**: 10%/20%/30%/40%/50%  
 **Proc Bonus Damage**: 120  
 **Splinter Search Radius**: 0 (_Aghanim's Scepter_: 375)  
 **Max Splinter Targets**: 0 (_Aghanim's Scepter_: 2)  
