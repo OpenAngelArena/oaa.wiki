@@ -30,7 +30,7 @@ Links Lone Druid and the Spirit Bear, increasing the attack speed of both and ca
 
 **Cast Point**: 0  
 **Attack Speed Bonus**: 20/40/60/80/100/150  
-**Lifesteal**: 40%/50%/60%/70%/90%/100%  
+**Lifesteal**: 40%/50%/60%/70%/90%/120%  
 **Duration**: 10  
 
 \---
