@@ -13,7 +13,7 @@ Affects: Enemies
 Damage Type: Magical  
 Pierces Spell Immunity: No  
 Dispellable: Yes  
-125/125/125/125/275/400 mana || 10 cooldown  
+125/125/125/125/275/400 mana || 10/9/8/7/7/7 cooldown  
 
 Places a frozen hex on an enemy unit that deals damage over time, but can be dispelled by moving away from the initial cast point. If the enemy unit doesn't move out of the given range, it will be stunned and frozen in place after 4 seconds.
 
@@ -79,7 +79,7 @@ Launches a tracer towards any location of the battlefield, which must be trigger
 **Max Blast Radius**: 1000  
 **Projectile Radius**: 275  
 **Damage per Second**: 12.5/20/32/46/60  
-**Health Shatter Threshold**: 0% (Talent 4%)  
+**Health Shatter Threshold**: 8%/9%/10%/11%/12% (Talent 12%/13%/14%/15%/16%)  
 **Frostbitten Duration**: 9/10/11/12/13 (_Aghanim's Scepter_: 17)   
 **Note**:
 - After casting Ice Blast, it can be casted again to release the Ice Blast.
@@ -90,7 +90,7 @@ Launches a tracer towards any location of the battlefield, which must be trigger
 +4% Ice Blast Kill Threshold | <p align="center">25 | 450 AoE Cold Feet
 +80 Chilling Touch Damage | <p align="center">20 | +8% Ice Vortex <br> Slow/Resistance
 +20 Health Regen | <p align="center">15 | -2.5s Ice Vortex Cooldown
-+10% Spell Amplification | <p align="center">10 | +3 Mana Regen
++10% Spell Amplification | <p align="center">10 | +6 Mana Regen
 
 ## Trivia
 * After the Cold Feet changes in vanilla, it changes everything in this game, which makes him way too overpowered. Hence the ban hammer to this hero.
