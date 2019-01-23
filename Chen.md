@@ -35,7 +35,7 @@ Provides increased health regeneration, amplifies all health and restore by a pe
 
 **Cast Range**: 800  
 **Cast Point**: 0.3  
-**Health Regen Bonus**: 7/13/19/25/50/100  
+**Health Regen Bonus**: 10/20/30/40/70/100  
 **Heal Amplification**: 25%  
 **Attack Damage Bonus**: 10/20/40/80/160/320  
 **Duration**: 12  
@@ -53,7 +53,7 @@ Chen takes control of an enemy or neutral creep. If the persuaded creep's base h
 **Cast Point**: 0.3  
 **Max Units**: 1/2/3/4/5/6 (Talent 5/6/7/8/9/10)  
 **Minimum Base Health**: 1000/1400/2100/2800/5000/10000 (Talent 1700/2400/3100/3800/6000/11000)  
-**Teleport Delay**: 6  
+**Teleport Delay**: 6/5/4/3/2/1  
 **Note**:  
 - Aghanim's Scepter allows ancient creeps to be persuaded per 1 level of Hand of God.
 
