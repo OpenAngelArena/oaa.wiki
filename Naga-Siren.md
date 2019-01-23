@@ -57,7 +57,7 @@ Ability: No Target/Aura
 Affects: Enemies (_Aghanim's Scepter_: Allies)  
 Pierces Spell Immunity: No  
 Dispellable: Yes  
-150/175/200/250/300 mana || 200/180/160/140/120 cooldown
+150/175/200/250/300 mana || 100 cooldown
 
 All enemies in range of the Naga Siren are put into a magical stasis where they cannot act or be attacked. Using Song of the Siren again will end the duration early.
 
@@ -65,7 +65,7 @@ All enemies in range of the Naga Siren are put into a magical stasis where they 
 **Radius**: 1000/1200/1400/1400/1400  
 **Maximum Health as Heal per Second**: 0 (_Aghanim's Scepter_: 10%)  
 **Aura Linger Duration**: 0.4  
-**Duration**: 7  
+**Duration**: 4/5/6/7/8  
 **Note**:  
 - When casted, Song of the Siren End replaces this until song ends. Use it to end the song manually.
 
