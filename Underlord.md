@@ -70,7 +70,7 @@ Nearby enemy units are weakened, losing a portion of their base damage. If a uni
 Ability: Target Area  
 Affects: Allies/Enemies  
 Pierces Spell Immunity: Yes  
-75/150/225/375/600 mana || 180 cooldown  
+75/150/225/375/600 mana || 90 cooldown  
 
 Opens up two linked portals, one at Underlord's position and one at the target point. The portals periodically teleport both allies and enemies within them to the other's location.
 
