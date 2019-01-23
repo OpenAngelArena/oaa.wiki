@@ -26,14 +26,14 @@ Instantly heals a friendly unit and damages all nearby enemy units.
 Ability: Target Unit  
 Affects: Allies  
 Dispellable: No  
-75/75/75/75/150/220 mana || 17/16/15/14/13/12 cooldown (Talent 9/8/7/6/5/4)  
+75/75/75/75/150/300 mana || 17/16/15/14/14/14 cooldown (Talent 9/8/7/6/6/6)  
 
 Creates a divine barrier around an ally which grants them increased Status Resistance and Health Regeneration.
 
 Dispel Type: Strong Dispel
 
 **Cast Range**: 500  
-**Cast Point**: 0.25  
+**Cast Point**: 0.35  
 **Status Resistance**: 50%/60%/70%/80%/85%/90%  
 **Health Regen**: 8/12/16/20/48/60  
 **Duration**: 8  
@@ -58,7 +58,7 @@ Greatly degenerates the movement and attack capabilities of enemy units that str
 Ability: No Target  
 Affects: Allies  
 Dispellable: Yes  
-125/175/250/575/900 mana || 240 cooldown  
+125/175/250/575/900 mana || 160 cooldown  
 
 Omniknight summons a Guardian Angel that grants immunity from physical damage.
 
