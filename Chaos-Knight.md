@@ -18,7 +18,7 @@ Throws a mysterious bolt of energy at the target unit. It stuns for a random dur
 **Cast Point**: 0.4  
 **Stun min**: 1/1/1/2/2/2  
 **Stun max**: 2/3/4/4/5/5 (Talent 4/5/6/6/7/7)  
-**Damage min**: 60/90/120/150/200/400  
+**Damage min**: 60/90/120/150/180/210  
 **Damage max**: 180/210/240/270/420/570   
 
 \---
@@ -32,7 +32,7 @@ Pierces Spell Immunity: No
 
 Teleports you, any images you have and the target unit to a point along the line between the two of you. Slows the target's movement and attack speed.
 
-**Cast Range**: 475/550/625/700/900/1200  
+**Cast Range**: 475/550/625/700/800/1000  
 **Cast Point**: 0.3  
 **Pull Distance**: 250/300/350/400/600/900  
 **Movement Speed Slow**: 15%/25%/35%/45%/55%/65%  
@@ -45,7 +45,7 @@ Teleports you, any images you have and the target unit to a point along the line
 Ability: Passive  
 Affects: Enemies  
 Pierces Spell Immunity: Yes  
-7/6/5/4/3.7/3.4 cooldown (Talent 5/4/3/2/1.7/1.4)  
+7/6/5/4/4/4 cooldown (Talent 5/4/3/2/2/2)  
 
 Chaos Knight's attacks deal a critical strike of varying strength, in addition to a lifesteal for 50%/55%/60%/65%/90%/115% of the damage.
 
@@ -58,7 +58,7 @@ Chaos Knight's attacks deal a critical strike of varying strength, in addition t
 ### R: Phantasm
 Ability: No Target (_Aghanim's Scepter_: Target Unit)  
 Affects: Self (_Aghanim's Scepter_: Allied Heroes)  
-125/200/275/475/675 mana || 80 cooldown (_Aghanim's Scepter_: 70)  
+125/200/275/475/675 mana || 90 cooldown (_Aghanim's Scepter_: 80)  
 
 Summons several phantasmal copies of the Chaos Knight from alternate dimensions. The phantasms deal 50%/75%/100%/110%/120% damage, but take 260% damage.
 
