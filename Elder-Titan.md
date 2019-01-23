@@ -15,9 +15,9 @@ Elder Titan and his Astral Spirit both stomp the ground, damaging and knocking n
 **Channel Time**: 1.3  
 **Cast Point**: 0.4  
 **Radius**: 500  
-**Physical Damage**: 70/100/130/160/610/1060 (Talent 170/200/230/260/710/1160)  
-**Magical Damage**: 70/100/130/160/610/1060 (Talent 170/200/230/260/710/1160)  
-**Wake Up Damage Threshold**: 50/100/150/200/300/400 (Talent 650/700/750/800/900/1000)  
+**Physical Damage**: 70/100/130/160/420/840 (Talent 170/200/230/260/520/940)  
+**Magical Damage**: 70/100/130/160/420/840 (Talent 170/200/230/260/520/940)  
+**Wake Up Damage Threshold**: 50/100/150/200/400/600 (Talent 650/700/750/800/1000/1200)  
 **Initial Stun Duration**: 0.2  
 **Sleep Duration**: 2/3/4/5/5.5/6  
 
