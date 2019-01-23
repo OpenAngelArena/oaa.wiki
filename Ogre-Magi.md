@@ -99,7 +99,7 @@ Blasts an enemy unit with a wave of fire, dealing damage and stunning the target
 +275 Fireblast Damage | <p align="center">25 | +75 Movement Speed
 +40 Bloodlust AS | <p align="center">20 | +40 Strength
 +300 Health | <p align="center">15 | +90 Damage
-+100 Cast Range | <p align="center">10 | +10 Strength
++100 Cast Range | <p align="center">10 | +15% Magic Resistance
 
 ## Trivia
 * Currently none, for now.
