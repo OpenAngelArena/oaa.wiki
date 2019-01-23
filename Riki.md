@@ -7,7 +7,7 @@
 ### Q: Smoke Screen
 Ability: Target Area  
 Affects: Enemies  
-90 mana || 17/15/13/11/11/11 cooldown  
+90 mana || 17/15/13/11/10/9 cooldown  
 
 Throws down a smoke bomb, silencing enemies, and causing them to miss most attacks, as well as slowing movement.
 
@@ -60,9 +60,9 @@ Riki phases out of the world while striking random enemy heroes from behind in a
 
 **Cast Range**: 0 (_Aghanim's Scepter_: 1000)  
 **Cast Point**: 0.3  
-**Max Channel Time**: 3/4/5/6/7 (_Aghanim's Scepter_: 4/5/6/7/8)  
+**Max Channel Time**: 3/4/5/5.5/6 (_Aghanim's Scepter_: 5/6/7/7.5/8)  
 **Radius**: 450 (Talent 750)  
-**Attack Interval**: 0.6/0.55/0.5/0.5/0.5  
+**Attack Interval**: 0.6/0.55/0.5/0.45/0.4  
 **Note**:  
 - _Aghanim's Scepter_ Effect: Allows Riki to hide in an allied hero for the duration, duration also increased.
 
@@ -71,7 +71,7 @@ Riki phases out of the world while striking random enemy heroes from behind in a
 ---|---|---
 Cloak and Dagger<br>Doesn't Reveal | <p align="center">25 | +300 Tricks of the Trade AoE
 +700 Blink Strike Cast Range | <p align="center">20 | +0.20 Backstab Multiplier
--7s Smoke Screen Cooldown | <p align="center">15 | +20% Critical Strike (1.5x)
+-5s Smoke Screen Cooldown | <p align="center">15 | +20% Critical Strike (1.5x)
 +8 Agility | <p align="center">10 | +6 Health Regen
 
 ## Trivia
