@@ -1,4 +1,4 @@
-Anti-Mage is an melee agility hero who, as the name says, has abilities that tortures spellcasters.
+**Anti-Mage** is an melee agility hero who, as the name says, has abilities that tortures spellcasters.
 
 ## Difference from vanilla
 * Base Attack Time reduced from 1.4 to 1.5
@@ -15,7 +15,7 @@ Pierces Spell Immunity: No
 
 Burns an opponent's mana on each attack. Mana Break deals 50% of the mana burned as damage to the target.
 
-**Mana Burnt per Hit**: 28/40/52/64/96/134  
+**Mana Burnt per Hit**: 28/40/52/64/88/124  
 **Mana Burnt as Damage**: 50%  
 
 \---
