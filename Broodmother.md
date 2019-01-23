@@ -23,10 +23,10 @@ Broodmother injects her young into an enemy unit, dealing damage. The spiderling
 **Note**:  
 
 - Brief stat of spiderlings and spiderlite  
-Spiderlings HP: 280 (Talent 630)  
-Spiderlings Damage: 14-16 (Talent 34‒36)  
-Spiderlite HP: 100 (Talent 450)  
-Spiderlite Damage: 9-10 (Talent 29-30)  
+Spiderlings HP: 380 (Talent 1080)  
+Spiderlings Damage: 14-16 (Talent 64‒66)  
+Spiderlite HP: 200 (Talent 900)  
+Spiderlite Damage: 9-10 (Talent 59-60)  
 
 \---
 
@@ -39,9 +39,9 @@ Spins a large web that grants Broodmother a passive movement speed increase, giv
 
 **Cast Range**: 1000  
 **Cast Point**: 0.4  
-**Number of Web Charges**: 2/4/6/8/12/28  
+**Number of Web Charges**: 2/4/6/8/12/16  
 **Max Amount of Webs**: 6/8/10/12/14/16  
-**Health Regen Bonus**: 3/5/7/9/19/29  
+**Health Regen Bonus**: 3/6/9/12/22/35  
 **Move Speed Bonus**: 25%/40%/55%/70%/90%/120%  
 **Note**:  
 
@@ -79,10 +79,10 @@ A violent lust for vital fluids increases Broodmother's attack damage and gives 
 ## Talents
 <br> | Talents | <br>
 ---|---|---
-+350 Spiders Health | <p align="center">25 | +60 Insatiable Hunger <br> Damage/Lifesteal 
-+50 Attack Speed | <p align="center">20 | +20 Spiders Damage 
++700 Spiders Health | <p align="center">25 | +60 Insatiable Hunger <br> Damage/Lifesteal 
++50 Attack Speed | <p align="center">20 | +50 Spiders Damage 
 +45 Damage | <p align="center">15 | 20% Cooldown<br> Reduction 
-+200 Health | <p align="center">10 | +75 Spawn Spiderlings<br> Damage 
++200 Health | <p align="center">10 | +100 Spawn Spiderlings<br> Damage 
 
 ## Trivia
 * Currently none, for now.
