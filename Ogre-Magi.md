@@ -34,7 +34,7 @@ Dispellable: Yes
 
 Drenches the target and another random unit in volatile chemicals, causing it to burst into flames. The target is in immense pain, taking damage and moving more slowly.
 
-**Cast Range**: 700/800/900/1000/1150/1250  
+**Cast Range**: 700/800/900/1000/1100/1200  
 **Second Target Search Radius**: 900/1000/1100/1200/1350/1450  
 **Cast Point**: 0.45  
 **Multicast Radius**: 0 (<u>Ultimate</u>: 1600)  
@@ -42,7 +42,7 @@ Drenches the target and another random unit in volatile chemicals, causing it to
 **Number of Targets**: 2  
 **Damage per Second**: 26/34/42/50/90/130  
 **Move Speed Slow**: 30%/32%/34%/36%/40%/45%  
-**Duration**: 5/6/7/8/11/15  
+**Duration**: 5/6/7/8/10/15  
 
 \---
 
