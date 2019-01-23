@@ -46,7 +46,8 @@ Pierces Spell Immunity: Yes
 
 After moving 300 units your next attack is a critical strike and pushes your target 300 units. If you push the enemy into a cliff, tree or enemy hero, they get slowed and the knockback stops.
 
-**Proc Distance/Knockback Distance**: 300  
+**Proc Distance**: 300  
+**Knockback Distance**: 400  
 **Knockback Speed**: 1200  
 **Critical Damage**: 120%/130%/140%/150%/160%/175%  
 **Movement Slow**: 15%/20%/25%/30%/35%/45%  
@@ -67,10 +68,10 @@ Pierces Spell Immunity: Yes
 
 CHANNELED - Sohei becomes invulnerable, randomly attacking all targets in the AoE, one at the time with the intention of pushing them back into the AoE. Each attack triggers Momentum. Ends after either duration or attacks run out.
 
-**Radius**: 400 (Talent 600)  
+**Radius**: 325 (Talent 600)  
 **Attacks**: 4/8/12/16/20  
-**Max Duration**: 4/6/8/10/12  
-**Attack Interval**: 0.6  
+**Max Duration**: 2/3/4/5/6  
+**Attack Interval**: 0.3  
 **Note**:  
 - Momentum if learned and toggled off will be toggled on automatically when Flurry of Blows is casted.
 - Flurry of Blows grants sohei vision in the radius.
