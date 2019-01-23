@@ -2,6 +2,7 @@
 
 ## Difference to vanilla
 * Max amount of Spin Web rescaled.
+* Talent changes for balance.
 
 ## Abilities
 ### Q: Spawn Spiderlings
