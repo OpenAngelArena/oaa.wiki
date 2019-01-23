@@ -11,13 +11,13 @@ Affects: Enemies
 Damage Type: Magical  
 Pierces Spell Immunity: No  
 Dispellable: Yes  
-40/35/30/25/20/15 mana  
+40/35/30/25/22/20 mana || 6/4/2/0/0/0 cooldown  
 
 Intensifies Viper's venom, adding an effect to his normal attack that slows attack and movement speed while dealing damage over time based on how low the target is.
 
 **Cast Range**: 600  
-**Damage per Missing HP Percentage**: 0.25/0.5/0.75/1/2/8  
-**Move Speed Slow**: 25%/30%/35%/40%/40%/40%  
+**Damage per Missing HP Percentage**: 0.25/0.5/0.75/1/2/6  
+**Move Speed Slow**: 25%/30%/35%/40%/45%/50%  
 **Attack Speed Slow**: 25/30/35/40/65/90  
 **Duration**: 3  
 
@@ -63,7 +63,6 @@ Ability: Target Unit
 Affects: Enemies  
 Damage Type: Magical  
 Pierces Spell Immunity: Yes  
-Dispellable: No  
 125/175/250/550/875 mana (_Aghanim's Scepter_: 125) || 50/40/30/30/30 cooldown (_Aghanim's Scepter_: 10)  
 
 Viper slows the targeted enemy unit's movement and attack speed while also dealing poison damage over time. The slowing effect reduces over the duration of the poison.
@@ -76,12 +75,13 @@ Viper slows the targeted enemy unit's movement and attack speed while also deali
 **Duration**: 5  
 **Note**:  
 - If the level 25 talent is taken, Viper Strike silences.
+- Silence can be dispelled with strong dispels.
 
 ## Talents
 <br> | Talents | <br>
 ---|---|---
 +120 Damage | <p align="center">25 | Viper Strike Silences
-+4 Mana Regen | <p align="center">20 | +100 Viper Strike DPS
++8 Mana Regen | <p align="center">20 | +100 Viper Strike DPS
 +6 Corrosive Skin Stats | <p align="center">15 | +100 Attack Range
 8% Spell Lifesteal | <p align="center">10 | +20 Attack Speed
 
