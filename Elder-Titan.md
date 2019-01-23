@@ -34,11 +34,11 @@ Elder Titan sends forth his Astral Spirit, damaging any units it passes through.
 **Cast Range**: 1200  
 **Cast Point**: 0.4  
 **Damage Radius**: 275  
-**Damage**: 50/90/120/150/300/550  
+**Damage**: 50  
 **Move Speed Bonus per Creep**: 1%  
 **Move Speed Bonus per Hero**: 7%  
 **Max Move Speed Bonus**: 40%  
-**Attack Damage Bonus per Creep**: 6/9/12/15/21/39  
+**Attack Damage Bonus per Creep**: 6/9/12/15/18/21  
 **Attack Damage Bonus per Hero**: 15/30/60/80/100/210 (Talent 45/60/75/90/120/240)  
 **Armor Bonus per Creep**: 0.5  
 **Armor Bonus per Hero**: 1.5/3/4.5/6/7.5/9  
