@@ -57,7 +57,7 @@ Ability: No Target
 Affects: Enemies  
 Pierces Spell Immunity: No  
 Dispellable: Yes  
-125/175/225/275/350 mana || 140/130/120/80/70 cooldown  
+125/175/225/275/350 mana || 80 cooldown  
 
 Night Stalker smothers the sun and summons instant darkness, so that he might use his powers at their fullest. Night Stalker gains flight and bonus damage during this time. Has 900 unobstructed vision.
 
