@@ -1,7 +1,6 @@
 **Zharvakko**, the **Witch Doctor**, is a ranged intelligence hero whose skills has everything he needs to help their allies chase then end their enemies, also provides healing.
 
 ## Difference to vanilla
-* Death Ward attack damage rescaled.
 * Talent changes for balance.
 
 ## Abilities
@@ -47,7 +46,7 @@ Affects: Enemy Heroes
 Damage Type: Magical  
 Pierces Spell Immunity: No  
 Dispellable: No  
-105/110/115/120/130/170 mana || 50/40/30/20/20/20 cooldown  
+105/110/115/120/130/200 mana || 50/40/30/20/20/19 cooldown  
 
 Curses all enemy Heroes in a small area, causing them to take a set amount of damage each second, as well as bursts of damage every 4 seconds based on how much health they have lost since the curse began.
 
@@ -73,7 +72,7 @@ Summons a deadly ward to attack enemy heroes within 700 range. Lasts a maximum o
 **Cast Range**: 600  
 **Cast Point**: 0.35  
 **Max Channel Time**: 8  
-**Death Ward Attack Damage**: 60/120/200/700/1200 (Talent 760/820/900/1400/1900)  
+**Death Ward Attack Damage**: 75/125/175/700/1200 (Talent 760/820/900/1400/1900)  
 **Death Ward Attack Range**: 700 (Talent 825)  
 **Bounce Distance**: 0 (_Aghanim's Scepter_: 650)  
 **Number of Bounces**: 0 (_Aghanim's Scepter_: 4)  
@@ -83,9 +82,9 @@ Summons a deadly ward to attack enemy heroes within 700 range. Lasts a maximum o
 ## Talents
 <br> | Talents | <br>
 ---|---|---
-+700 Death Ward<br>Damage | <p align="center">25 | +1.5% Max Health<br>Voodoo Restoration
++600 Death Ward<br>Damage | <p align="center">25 | +1.5% Max Health<br>Voodoo Restoration
 +1 Maledict Tick | <p align="center">20 | +125 Death Ward<br>Attack Range
-+8 Intelligence | <p align="center">15 | +2 Cask Bounces
++20 Intelligence | <p align="center">15 | +2 Cask Bounces
 +5 Armor | <p align="center">10 | +75 Damage
 
 ## Trivia
