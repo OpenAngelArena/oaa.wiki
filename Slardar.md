@@ -32,11 +32,11 @@ Slams the ground, stunning and damaging nearby enemy land units. After the stun,
 
 **Cast Point**: 0.35  
 **Radius**: 350  
-**Damage**: 75/125/175/225/475/725  
+**Damage**: 80/140/200/260/520/800  
 **Move Speed Slow**: 20%/25%/30%/35%/45%/55%  
 **Attack Speed Slow**: 20  
 **Stun Duration**: 1 (Talent 2.5)  
-**Slow Duration**: 3/4/5/6/6/6  
+**Slow Duration**: 3/4/5/6/7/8  
 
 \---
 
@@ -45,7 +45,7 @@ Ability: Passive
 Affects: Enemies  
 Damage Type: Physical  
 Pierces Spell Immunity: Yes  
-1.65 cooldown  
+1.5 cooldown  
 
 Grants a chance that an attack will do bonus damage and stun an enemy. The duration is doubled against creeps.
 
