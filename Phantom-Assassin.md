@@ -1,7 +1,7 @@
 **Mortred**, the **Phantom Assassin**, is a melee agility hero who can strike enemies down with her critical blow.
 
 ## Difference to vanilla
-* No notable changes.
+* Blur vanish duration decreased.
 
 ## Abilities
 ### Q: Stifling Dagger
@@ -45,15 +45,15 @@ Teleports to a unit, friendly or enemy, and grants bonus attack speed while atta
 ### E: Blur
 Ability: No Target/Passive  
 Affects: Self  
-50 mana || 60/55/50/45/40/30 cooldown  
+50 mana || 35 cooldown  
 
 Phantom Assassin focuses inward, increasing her ability to evade enemy attacks. Can be activated to blur her body, causing her to be impossible to see until near enemy heroes.
 
 **Cast Point**: 0.4  
 **Evasion**: 20%/30%/40%/50%/60%/75% (Talent 45%/55%/65%/75%/85%/100%)  
-**Vanish Dispel Radius**: 600
-**Vanish Dispel Delay**: 0.75
-**Vanish Duration**: 25
+**Vanish Dispel Radius**: 600  
+**Vanish Dispel Delay**: 0.75  
+**Vanish Duration**: 5/10/15/20/25/30  
 
 \---
 
