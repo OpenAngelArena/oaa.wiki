@@ -77,7 +77,7 @@ Heals all allied heroes on the map as well as all units under Chen's control.
 +400 Hand of God Heal | <p align="center">25 | +4 Holy Persuasion<br>Max Units
 +1000 Holy Persuasion<br>Minimum Health | <p align="center">20 | +350 Health
 -10s Divine Favor<br>Cooldown | <p align="center">15 | +7 Armor
-+200 Cast Range | <p align="center">10 | +25 Movement Speed 
++200 Cast Range | <p align="center">10 | +35 Movement Speed 
 
 ## Trivia
 * Currently none, for now.
