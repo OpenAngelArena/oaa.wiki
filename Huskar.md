@@ -9,13 +9,13 @@ Ability: No Target
 Affects: Enemies  
 Damage Type: Magical  
 Dispellable: Yes  
-75/100/125/150/255/425 mana || 18/16/14/12/10/10 cooldown  
+75/100/125/150/255/310 mana || 18/16/14/12/10/10 cooldown  
 
 In a fiery rage, knocks all nearby enemies away from Huskar to a fixed distance, dealing damage and disarming them.
 
 **Cast Point**: 0.2  
 **Radius**: 500  
-**Damage**: 100/155/210/265/320/530  
+**Damage**: 100/155/210/265/485/705  
 **Knockback Distance**: 550  
 **Knockback Duration**: 0.6  
 **Disarm Duration**: 1.75/2.5/3.25/4/4.75/5.5  
