@@ -1,12 +1,14 @@
 ** Lore
-/There is no established lore for this boss yet./
+/Ambriel./
 
 ** Stats
 |Health|Armor|Magic Resistance|Damage|Tier|
-|__|__|__|__|2|
-*Shield*: This boss takes almost no damage from the front and sides, but its back is exposed.
+|5000|28|-50%|1500|2|
+*Bulwark Shield*: This boss takes almost no damage from the front and sides, but its back is exposed.
+
+*Shield Crash*: Every time something attempts to damage Shielder, he has a chance to jump in place, deal damage to enemies around him, and reduce their attack damage.
 
 ** Strategy
-One person should tank the boss while the others attack from behind.
+One person should tank the boss while the others damage him from behind.
 
 ** Notes
