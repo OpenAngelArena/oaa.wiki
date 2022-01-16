@@ -2,8 +2,8 @@
 /To be decided./
 
 ** Stats
-|Health|Armor|Magic Resistance|Damage|Tier|Notes|
-|2500|25|-50%|1000|1|__|
+|Health|Armor|Magic Resistance|Damage|Tier|
+|2500|25|-50%|1000|1|
 Has Geostrike ability.
 
 ** Notes
