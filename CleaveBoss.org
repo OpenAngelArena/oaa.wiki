@@ -1,0 +1,10 @@
+** Lore
+/To be decided./
+
+** Stats
+|Health|Armor|Magic Resistance|Damage|Tier|
+|2500|25|-50%|1150|1|
+Has Greate Cleave, Unslowable Attack Speed and True Strike.
+
+** Notes
+/Has BAT of 2.0 and base attack speed of 75./
