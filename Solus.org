@@ -1,0 +1,12 @@
+** Lore
+/To be decided./
+
+** Stats
+|Health|Armor|Magic Resistance|Damage|Tier|
+|2500|25|-50%|1250|1|
+Has Kraken Shell ability.
+
+** Notes
+/Has BAT of 1.0 and base attack speed of 100./
+
+/Desolate ability has been removed./
