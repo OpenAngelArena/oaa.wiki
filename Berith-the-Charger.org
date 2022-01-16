@@ -1,10 +1,15 @@
 ** Lore
- /Currently being reworked/
+/Immortal being that survives without a head. Despite not having an ability to see he can somewhat still react to the source of damage/
 
 ** Stats
 |Health|Armor|Magic Resistance|Damage|Tier|
-|__|__|__|__|3|
+|5000|28|-50%|1500|2|
 *Raging Charge*: Berith focuses his rage into a single devastating charge, dealing massive damage to anyone in the way. If he strikes one of the pillars scattered around the arena he will be stunned and take more damage for a short time. As his health gets lower he charges more often.
 
+*Super Armor*: Charger reduces all incoming damage by 96% if not stunned by a pillar. 
+
 ** Strategy
-Simply stand in front of one of the pillars and move out of the way when he charges, then attack while he is stunned.
+Simply stand in front (or inside) of one of the pillars and move out of the way when he charges, then attack while he is stunned.
+
+** Notes
+/Charger cannot be interrupted during Charge./
