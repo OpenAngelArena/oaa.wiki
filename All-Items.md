@@ -85,3 +85,5 @@
 [[Spectaquila]]   
 [[Observer Ward]]  
 [[Sentry Ward]]  
+[[Covfefe]]  
+[[Divine Reflection Shard]]  
