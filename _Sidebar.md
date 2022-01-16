@@ -1,5 +1,6 @@
 * [Home](https://github.com/OpenAngelArena/oaa/wiki)
 * [Changelog](Changelog)
+* [Heroes](Heroes)
 * [Bosses](List-of-Bosses-in-OAA)
   * [Roshan](https://github.com/OpenAngelArena/oaa/wiki/Roshan)
   * [Skelly](https://github.com/OpenAngelArena/oaa/wiki/Skelly)
