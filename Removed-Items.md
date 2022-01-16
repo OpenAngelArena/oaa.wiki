@@ -6,8 +6,10 @@
 [[Refresher Core]]  
 [[Sentry Ward]]  
 [[Shroud of Shadows]]  
+[[Siege Mode]]  
 [[Skull Basher]]  
 [[Spectaquila]]   
 [[Staquila]]  
+[[Urn of Sorcery]]  
 
 
