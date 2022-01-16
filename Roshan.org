@@ -16,4 +16,6 @@
 The strategies used in Dota 2 to defeat Roshan are basically unchanged in Open Angel Arena.
 
 ** Notes
-Most abilities that don't work on Dota 2 Roshan work on OAA Roshan.
+/Most abilities that don't work on Dota 2 Roshan work on OAA Roshan./
+
+/Roshan doesn't have Disable Resistance./
