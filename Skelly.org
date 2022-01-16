@@ -1,0 +1,10 @@
+** Lore
+/To be decided./
+
+** Stats
+|Health|Armor|Magic Resistance|Damage|Tier|Notes|
+|2500|25|-50%|1000|1|__|
+Has Geostrike ability.
+
+** Notes
+/Juxtapose ability has been removed./
