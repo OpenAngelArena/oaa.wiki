@@ -1,5 +1,5 @@
 ** Lore
-/To be decided./
+/Battle Fury./
 
 ** Stats
 |Health|Armor|Magic Resistance|Damage|Tier|
