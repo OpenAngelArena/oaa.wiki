@@ -100,6 +100,4 @@ Some heroes are removed due to multiple bugs it produces, cause of lags, or bala
 Some bugs are solved while some are inevitable, balancing has been made and some go through the removal filter, but those who causes lags are very hard to be solved since it involves the server too, so they faced the eventual removal.  
 
 Heroes that are currently removed from the gamemode are:  
-[[Meepo]]  
-[[Monkey King]]  
-[[Phantom Lancer]]  
+None
