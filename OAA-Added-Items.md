@@ -1,4 +1,3 @@
-[[A Sacred Skull]]  
 [[Bubble Orb]]  
 [[Blade of Judecca]]  
 [[Dagger of Moriah]]  
@@ -14,7 +13,6 @@
 [[Martyr's Mail]]  
 [[Pull Staff]]  
 [[Reduction Orb]]  
-[[Reflection Shard]]  
 [[Regeneration Crystal]]  
 [[Satanic Core]]  
 [[Silver Staff]]  
