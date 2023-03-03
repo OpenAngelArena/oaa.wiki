@@ -1,4 +1,4 @@
-[[A Sacred Skull]]
+[[A Sacred Skull]]  
 [[Charge BKB]]  
 [[Covfefe]]  
 [[Divine Reflection Shard]]  
