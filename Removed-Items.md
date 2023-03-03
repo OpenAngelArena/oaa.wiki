@@ -6,6 +6,7 @@
 [[Observer Ward]]  
 [[Reflection Shard]]  
 [[Refresher Core]]  
+[[Ring of Aquila]]  
 [[Sentry Ward]]  
 [[Shroud of Shadows]]  
 [[Siege Mode]]  
