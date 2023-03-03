@@ -1,4 +1,4 @@
-There are currently 115 Heroes available as 2 are created from scratch, 113 are from vanilla, while 3 from vanilla are temporarily removed.
+There are currently 125 Heroes available as 2 are created from scratch, 123 are from vanilla.
 
 ## Difference to vanilla
 * Every abilities are added 2 skill points (Invoker has 7 additional skill points to each Quas, Wex, and Exort).  
@@ -8,6 +8,7 @@ There are currently 115 Heroes available as 2 are created from scratch, 113 are 
   * Invoker gets an ability point every level until everything is maxed out.
 * Talents leveling remain unchanged as it is still 10, 15, 20, 25 and select either left or right.
   * However, XP or gold per minute talents are changed for better stats as they don't help too much at late game. 
+* You can't take talents at levels 27, 28, 29 and 30.
 * Expect few skill rework or number changes in abilities/talents for the sake of balance.
 * More details are left in the heroes, which only shows difference the hero progress from 1-25 in vanilla and 1-25 in the gamemode.
 
