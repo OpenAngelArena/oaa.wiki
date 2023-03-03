@@ -18,7 +18,6 @@
 [[Buckler]]  
 [[Urn of Shadows]]  
 [[Tranquil Boots]]  
-[[Ring of Aquila]]  
 [[Medallion of Courage]]  
 [[Arcane Boots]]  
 [[Drum of Endurance]]  
